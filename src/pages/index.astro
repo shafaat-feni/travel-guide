@@ -9,12 +9,14 @@ const allDestinations = await getCollection('destinations', ({ data }) => !data.
 const allGuides = await getCollection('guides', ({ data }) => !data.draft);
 
 const featuredDestinations = allDestinations.slice(0, 3);
-const recentGuides = allGuides.sort((a, b) => b.data.publishDate.getTime() - a.data.publishDate.getTime()).slice(0, 3);
+const recentGuides = allGuides
+  .sort((a, b) => b.data.publishDate.getTime() - a.data.publishDate.getTime())
+  .slice(0, 3);
 ---
 
 <BaseLayout 
-  title="Independent Travel Planning & Safety Guide"
-  description="Practical, trustworthy travel planning advice for visiting Bangladesh safely, legally, and comfortably. Visa requirements, transport, and itineraries."
+  title="Bangladesh Travel Guide | Destinations, Transport & Travel Planning"
+  description="Independent travel planning guide for international visitors to Bangladesh. Practical advice on visas, airport arrival, transport, destinations, customs, and safety."
 >
   <!-- Hero Section -->
   <section class="hero-section">
@@ -23,7 +25,7 @@ const recentGuides = allGuides.sort((a, b) => b.data.publishDate.getTime() - a.d
         <span class="hero-badge">Independent Travel Publication</span>
         <h1 class="hero-title">Experience Bangladesh With Confidence</h1>
         <p class="hero-subtitle">
-          Your trusted independent resource for navigating visas, airport arrivals, transport, safety, and cultural highlights across Bangladesh.
+          Bangladesh Travel Guide provides independent, practical information for international visitors planning a journey across the country. Use our resources to understand entry requirements, airport arrivals, intercity transportation, accommodation considerations, regional destinations, local customs, and essential safety guidance.
         </p>
         <div class="hero-actions">
           <a href="/plan-your-trip/" class="btn btn-primary">Start Planning Your Trip</a>
@@ -33,49 +35,73 @@ const recentGuides = allGuides.sort((a, b) => b.data.publishDate.getTime() - a.d
     </div>
   </section>
 
+  <!-- Understanding Travel in Bangladesh -->
+  <section class="section editorial-section">
+    <div class="container content-narrow">
+      <div class="section-header">
+        <h2 class="section-title">Discover Bangladesh: What Travellers Should Know</h2>
+        <p class="section-subtitle">How geography, seasons, and local infrastructure shape an itinerary here.</p>
+      </div>
+      <div class="editorial-prose">
+        <p>
+          Bangladesh packs remarkable geographical variety into a compact landscape. Much of the country is shaped by the extensive Ganges–Brahmaputra–Meghna delta system, where wide waterways, wetlands, and fertile plains define daily life and regional transit. Along the southern coast lie long sandy beaches and the Sundarbans mangrove forest, while the northeast is known for tea-growing landscapes and seasonal haor wetlands. In the southeast, forested hills rise above the coastal plain, and scattered across the country are archaeological ruins, mosques, temples, and heritage towns that reflect centuries of South Asian history.
+        </p>
+        <p>
+          Travelling in major cities feels very different from exploring rural or coastal regions. Dense urban centres offer wider access to ride-sharing apps, international hotels, ATMs, and railway hubs, though traffic congestion frequently extends journey times. Once you leave primary urban corridors for remote wetlands, hill tracts, or river islands, infrastructure becomes more basic, English is less commonly spoken, and advance planning for transport and accommodation matters far more.
+        </p>
+        <p>
+          Understanding local transport options is central to building a realistic itinerary. Depending on the route, visitors combine domestic flights, intercity trains, long-distance buses, and river launches. Road conditions and travel durations can change quickly, especially during the monsoon season when heavy rainfall, humidity, and seasonal flooding affect low-lying roads, ferry crossings, and outdoor excursions. Conversely, the cooler winter months generally offer easier transit and more comfortable sightseeing conditions.
+        </p>
+        <p>
+          Visitors can make their journeys more comfortable by learning about local customs and everyday social practices before arrival. Clothing expectations may vary between cities, religious sites, and beach destinations, so it is sensible to dress appropriately for each setting. Photography should be approached respectfully, particularly around individuals, religious buildings, and private property. Visitors should also consider how major religious observances and public holidays may affect business hours, transport arrangements, and access to certain services.
+        </p>
+      </div>
+    </div>
+  </section>
+
   <!-- Start Planning Hubs -->
   <section class="section planning-section">
     <div class="container">
       <div class="section-header">
-        <h2 class="section-title">Plan Your Journey</h2>
-        <p class="section-subtitle">Essential guides to prepare for your entry and stay in Bangladesh.</p>
+        <h2 class="section-title">Prepare for Your Trip to Bangladesh</h2>
+        <p class="section-subtitle">Sorting out logistics early prevents arrival delays, payment issues, and unnecessary transit stress once you land.</p>
       </div>
 
       <div class="planning-grid">
         <a href="/plan-your-trip/bangladesh-visa/" class="planning-card">
           <span class="planning-icon" aria-hidden="true">🛂</span>
-          <h3>Visa & Entry</h3>
-          <p>Requirements, Visa on Arrival rules, and application resources.</p>
+          <h3>Visa &amp; Entry</h3>
+          <p>Check eligibility rules, compare advance visas with Visa on Arrival options, and prepare supporting entry documents.</p>
         </a>
 
         <a href="/plan-your-trip/dhaka-airport-arrival-guide/" class="planning-card">
           <span class="planning-icon" aria-hidden="true">✈️</span>
           <h3>Airport Arrival</h3>
-          <p>Navigating Hazrat Shahjalal International Airport (DAC).</p>
+          <p>Follow step-by-step guidance for immigration, customs, currency desks, and onward transfers at Dhaka’s main airport.</p>
         </a>
 
         <a href="/plan-your-trip/money-and-currency/" class="planning-card">
           <span class="planning-icon" aria-hidden="true">💱</span>
-          <h3>Money & ATMs</h3>
-          <p>Currency exchange, Bangladeshi Taka, cards, and cash tips.</p>
+          <h3>Money &amp; ATMs</h3>
+          <p>Learn how to handle Bangladeshi Taka, locate reliable ATMs, and decide when to rely on cash versus cards.</p>
         </a>
 
         <a href="/plan-your-trip/sim-cards-and-esims/" class="planning-card">
           <span class="planning-icon" aria-hidden="true">📱</span>
-          <h3>SIM Cards & eSIMs</h3>
-          <p>Staying connected with local mobile networks upon arrival.</p>
+          <h3>SIM Cards &amp; eSIMs</h3>
+          <p>Compare local mobile registration steps and eSIM options so you can use maps and ride-hailing apps immediately.</p>
         </a>
 
         <a href="/plan-your-trip/transport-in-bangladesh/" class="planning-card">
           <span class="planning-icon" aria-hidden="true">🚆</span>
           <h3>Transport</h3>
-          <p>Trains, ride-sharing apps, domestic flights, and river travel.</p>
+          <p>Understand how intercity trains, buses, ride-sharing apps, river launches, and domestic flights fit into your route.</p>
         </a>
 
         <a href="/bangladesh-travel-safety/" class="planning-card">
           <span class="planning-icon" aria-hidden="true">🛡️</span>
-          <h3>Safety & Security</h3>
-          <p>Official advisories, health precautions, and emergency contacts.</p>
+          <h3>Safety &amp; Security</h3>
+          <p>Review official advisory guidance, everyday health precautions, local scam awareness, and emergency contact details.</p>
         </a>
       </div>
     </div>
@@ -85,8 +111,10 @@ const recentGuides = allGuides.sort((a, b) => b.data.publishDate.getTime() - a.d
   <section class="section destinations-section">
     <div class="container">
       <div class="section-header">
-        <h2 class="section-title">Major Destinations</h2>
-        <p class="section-subtitle">From the mangrove forests of the Sundarbans to the tea gardens of Sylhet.</p>
+        <h2 class="section-title">Explore Bangladesh’s Diverse Destinations</h2>
+        <p class="section-subtitle">
+          Discover beaches and coastal destinations, mangrove forests and wildlife habitats, forested hills and tea gardens, historical and cultural attractions, and expansive rivers and wetlands.
+        </p>
       </div>
 
       {featuredDestinations.length > 0 ? (
@@ -105,16 +133,20 @@ const recentGuides = allGuides.sort((a, b) => b.data.publishDate.getTime() - a.d
         </div>
       ) : (
         <div class="editorial-placeholder">
-          <p>Destination guides are currently being compiled from verified research. Check back soon or visit our <a href="/destinations/">Destinations Hub</a>.</p>
+          <p>Destination guides are currently being compiled from verified research. Check back soon or browse our <a href="/destinations/">Destinations Hub</a>.</p>
         </div>
       )}
+
+      <div class="section-cta">
+        <a href="/destinations/" class="btn btn-outline">Explore All Destinations</a>
+      </div>
     </div>
   </section>
 
   <!-- Notice / Safety Banner -->
-  <section class="container">
+  <section class="container notice-wrapper">
     <NoticeBox type="caution" title="Important Planning Note">
-      Travel requirements, visa regulations, and transport schedules in Bangladesh can change. Always verify critical information directly with official government portals or your country's diplomatic mission before booking travel.
+      Visa regulations, entry procedures, transport schedules, and regional travel advisories in Bangladesh can change without prior notice. Always verify critical requirements directly with the relevant official government authorities, airlines, or your country’s diplomatic mission before finalizing bookings.
     </NoticeBox>
   </section>
 
@@ -124,7 +156,9 @@ const recentGuides = allGuides.sort((a, b) => b.data.publishDate.getTime() - a.d
       <div class="container">
         <div class="section-header">
           <h2 class="section-title">Latest Planning Guides</h2>
-          <p class="section-subtitle">Freshly researched articles to answer your specific travel questions.</p>
+          <p class="section-subtitle">
+            Detailed articles designed to answer specific logistical, cultural, and route-planning questions before and during your trip.
+          </p>
         </div>
         <div class="cards-grid">
           {recentGuides.map((guide) => (
@@ -139,6 +173,9 @@ const recentGuides = allGuides.sort((a, b) => b.data.publishDate.getTime() - a.d
             />
           ))}
         </div>
+        <div class="section-cta">
+          <a href="/plan-your-trip/" class="btn btn-outline">View All Travel Planning Guides</a>
+        </div>
       </div>
     </section>
   )}
@@ -146,9 +183,12 @@ const recentGuides = allGuides.sort((a, b) => b.data.publishDate.getTime() - a.d
   <!-- Editorial Transparency Footer Section -->
   <section class="section transparency-section">
     <div class="container content-narrow">
-      <h2>Our Editorial Standard</h2>
+      <h2>Our Editorial Standard &amp; Independence</h2>
       <p>
-        Bangladesh Travel Guide is an independent information publication. We prioritize official government sources, civil aviation data, and verified travel practices to ensure our readers receive accurate, unbiased guidance. Read more about our <a href="/editorial-policy/">Editorial Standards</a> and <a href="/about/">About Us</a>.
+        Bangladesh Travel Guide is an independent travel information publication dedicated to helping international visitors plan thoughtfully and safely. We compile practical guidance using authoritative public references—including official government portals, civil aviation resources, and diplomatic travel advisories. Articles are reviewed and updated when relevant information changes or when corrections are needed.
+      </p>
+      <p>
+        Our editorial content is maintained independently of commercial partnerships. Where the website includes affiliate links or advertising, those relationships are kept strictly separate from our travel guidance and do not influence the accuracy or neutrality of the information we publish. Learn more about how we research and maintain this site on our <a href="/editorial-policy/">Editorial Policy</a> and <a href="/about/">About Us</a> pages.
       </p>
     </div>
   </section>
@@ -189,7 +229,7 @@ const recentGuides = allGuides.sort((a, b) => b.data.publishDate.getTime() - a.d
   .hero-subtitle {
     font-size: 1.0625rem;
     color: #cbd5e1;
-    line-height: 1.6;
+    line-height: 1.65;
     margin-bottom: var(--spacing-xl);
   }
 
@@ -213,6 +253,7 @@ const recentGuides = allGuides.sort((a, b) => b.data.publishDate.getTime() - a.d
     width: 100%;
     max-width: 280px;
     text-align: center;
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
   }
 
   .btn-primary {
@@ -236,6 +277,17 @@ const recentGuides = allGuides.sort((a, b) => b.data.publishDate.getTime() - a.d
     color: #ffffff;
   }
 
+  .btn-outline {
+    background-color: transparent;
+    color: var(--color-primary-dark);
+    border: 1px solid var(--color-border);
+  }
+
+  .btn-outline:hover {
+    border-color: var(--color-primary);
+    background-color: var(--color-surface);
+  }
+
   .section {
     padding: var(--spacing-2xl) 0;
   }
@@ -243,18 +295,36 @@ const recentGuides = allGuides.sort((a, b) => b.data.publishDate.getTime() - a.d
   .section-header {
     text-align: center;
     margin-bottom: var(--spacing-xl);
+    max-width: 720px;
+    margin-left: auto;
+    margin-right: auto;
   }
 
   .section-title {
     font-family: var(--font-heading);
-    font-size: 1.75rem;
+    font-size: 2rem;
     color: var(--color-primary-dark);
     margin-bottom: var(--spacing-xs);
   }
 
   .section-subtitle {
-    font-size: 1rem;
+    font-size: 1.025rem;
     color: var(--color-text-muted);
+    line-height: 1.55;
+  }
+
+  .editorial-section {
+    background-color: var(--color-surface);
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .editorial-prose {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+    font-size: 1.0625rem;
+    line-height: 1.75;
+    color: var(--color-text);
   }
 
   .planning-grid {
@@ -295,13 +365,23 @@ const recentGuides = allGuides.sort((a, b) => b.data.publishDate.getTime() - a.d
   .planning-card p {
     font-size: 0.875rem;
     color: var(--color-text-muted);
-    line-height: 1.4;
+    line-height: 1.5;
   }
 
   .cards-grid {
     display: grid;
     grid-template-columns: 1fr;
     gap: var(--spacing-lg);
+  }
+
+  .section-cta {
+    margin-top: var(--spacing-xl);
+    text-align: center;
+  }
+
+  .notice-wrapper {
+    margin-top: var(--spacing-md);
+    margin-bottom: var(--spacing-md);
   }
 
   .editorial-placeholder {
@@ -329,7 +409,12 @@ const recentGuides = allGuides.sort((a, b) => b.data.publishDate.getTime() - a.d
   .transparency-section p {
     font-size: 0.9375rem;
     color: var(--color-text-muted);
-    line-height: 1.6;
+    line-height: 1.65;
+    margin-bottom: var(--spacing-md);
+  }
+
+  .transparency-section p:last-child {
+    margin-bottom: 0;
   }
 
   @media (min-width: 640px) {
@@ -342,6 +427,13 @@ const recentGuides = allGuides.sort((a, b) => b.data.publishDate.getTime() - a.d
     .planning-grid {
       grid-template-columns: repeat(2, 1fr);
     }
+    .checklist-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    .checklist-item {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
     .cards-grid {
       grid-template-columns: repeat(2, 1fr);
     }
@@ -349,6 +441,9 @@ const recentGuides = allGuides.sort((a, b) => b.data.publishDate.getTime() - a.d
 
   @media (min-width: 1024px) {
     .planning-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+    .checklist-grid {
       grid-template-columns: repeat(3, 1fr);
     }
     .cards-grid {

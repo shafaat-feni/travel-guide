@@ -1,8 +1,8 @@
 ---
-title: "Bangladesh Tourist Visa Requirements & Visa on Arrival Guide"
+title: "Bangladesh Tourist Visa: Requirements, Application Process & Visa on Arrival"
 description: "Find out how to get a Bangladesh tourist visa, apply online, check Visa on Arrival eligibility, prepare required documents, and confirm fees using official sources."
 publishDate: 2026-10-20
-updatedDate: 2026-10-21
+updatedDate: 2026-12-28
 draft: false
 category: "Plan Your Trip"
 tags: ["Bangladesh tourist visa", "Bangladesh visa requirements", "Bangladesh visa on arrival", "visa application", "immigration", "entry requirements"]
@@ -10,215 +10,516 @@ sources:
   - title: "Bangladesh Online MRV Portal"
     url: "https://visa.gov.bd/"
     publisher: "Government of Bangladesh"
-    accessedDate: "2026-10-21"
+    accessedDate: "2026-12-28"
   - title: "Visa on Arrival in Bangladesh — Special Branch"
     url: "https://voa.specialbranch.gov.bd/public/voa-info.html"
     publisher: "Bangladesh Police, Special Branch"
-    accessedDate: "2026-10-21"
+    accessedDate: "2026-12-28"
   - title: "Visa on Arrival General Instructions — Special Branch"
     url: "https://voa.specialbranch.gov.bd/public/voa-instructions.html"
     publisher: "Bangladesh Police, Special Branch"
-    accessedDate: "2026-10-21"
+    accessedDate: "2026-12-28"
   - title: "Department of Immigration and Passports"
     url: "https://dip.gov.bd/"
     publisher: "Government of Bangladesh"
-    accessedDate: "2026-10-21"
+    accessedDate: "2026-12-28"
   - title: "Bangladesh International Travel Information"
     url: "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Bangladesh.html"
     publisher: "U.S. Department of State"
-    accessedDate: "2026-10-21"
-seoTitle: "Bangladesh Tourist Visa Requirements & Visa on Arrival"
+    accessedDate: "2026-12-28"
+seoTitle: "Bangladesh Tourist Visa: Requirements, Application Process & Visa on Arrival"
 seoDescription: "Check Bangladesh tourist visa requirements, online application steps, Visa on Arrival eligibility, required documents, fees, and official government links before travelling."
 ---
 
-Planning a trip to Bangladesh starts with confirming which visa or entry permission applies to your passport. **Bangladesh tourist visa requirements depend on your nationality, where you apply, your travel purpose, and the current rules in force.** Do not assume that a visa is available on arrival simply because you hold a Western passport or have visited Bangladesh before.
+Planning a visit to Bangladesh? Understanding the country's visa requirements should be one of the first steps in preparing your journey. Whether you intend to explore the historic streets of Dhaka, visit the beaches of Cox's Bazar, discover the Sundarbans, or experience the tea-growing landscapes of Sylhet, you should establish your entry requirements before booking your trip.
 
-For the safest plan, confirm the latest requirements with a Bangladesh embassy, high commission, or consulate responsible for your country, and use the official government websites linked below. Visa rules and fees can change, and an airline may refuse boarding if your documents do not meet entry requirements.
+Bangladesh offers several visa arrangements for foreign visitors, including advance tourist visas and a Visa on Arrival (VoA) facility for eligible travellers. However, the rules are not identical for every nationality. Your passport, country of residence, departure location, travel purpose, and the presence of a Bangladesh diplomatic mission in the relevant country can all affect which arrangement is available to you.
 
-## Quick answer: Do you need a visa to visit Bangladesh?
+This guide explains how to determine whether you need a visa, how to apply for a tourist visa before travelling, who may qualify for a Visa on Arrival, what documents to prepare, and what to expect when entering Bangladesh. It also provides links to official government application systems so that you can verify the latest requirements before departure.
 
-Many international tourists need a visa before travelling to Bangladesh. Some travellers may qualify for a **Visa on Arrival (VoA)**, while others may be eligible for a different arrangement or exemption. Eligibility is not determined by nationality alone in every case; the country from which you travel and whether Bangladesh has a resident diplomatic mission there can also matter.
+**Important:** Visa eligibility, fees, documentation, and immigration procedures can change. The information below is based on published Bangladesh government guidance available on 28 December 2026. Your responsible Bangladesh embassy, high commission, consulate, or immigration authority remains the final source for your individual circumstances.
 
-Use these official resources before booking non-refundable travel:
+## 1. Do You Need a Visa to Visit Bangladesh?
 
-- <a href="https://visa.gov.bd/" target="_blank" rel="noopener noreferrer">Bangladesh Online MRV Portal</a> — online forms and visa application guidance.
-- <a href="https://voa.specialbranch.gov.bd/public/voa-info.html" target="_blank" rel="noopener noreferrer">Bangladesh Special Branch: Visa on Arrival informationa</a> — published VoA eligibility categories and requirements.
-- <a href="https://dip.gov.bd/" target="_blank" rel="noopener noreferrer">Bangladesh Department of Immigration and Passports</a> — immigration and passport authority information.
-- The Bangladesh diplomatic mission responsible for your place of residence — for advice on your nationality, application location, required documents, and current fees.
+Most foreign visitors need an appropriate visa or other recognised entry permission to enter Bangladesh. However, the exact requirement depends on the traveller's nationality and circumstances.
 
-If your eligibility is unclear, **apply for an advance visa or obtain written guidance from the relevant Bangladesh mission before departure** rather than relying on being allowed to board or enter.
+There are three important arrangements to understand:
 
-## 1. Bangladesh tourist visa: advance application
+- **Advance tourist visa:** A visa obtained through a Bangladesh embassy, high commission, consulate, or other authorised visa office before departure.
+- **Visa on Arrival (VoA):** A facility through which certain eligible travellers can apply for a visa at an authorised Bangladesh port of entry, subject to immigration approval.
+- **No Visa Required (NVR):** A separate facility that may be available to eligible people of Bangladeshi origin and their qualifying family members. It should not be confused with an ordinary tourist visa or a general visa exemption.
 
-An advance tourist visa is generally the more predictable option when you can apply through a Bangladesh diplomatic mission before travelling. It allows you to address document questions before reaching the airport, although a visa does not remove the need to satisfy immigration requirements on arrival.
+Do not assume that you qualify for Visa on Arrival simply because you hold a US, UK, Canadian, Australian, or European passport. Bangladesh's published rules include specific eligibility conditions, and nationality alone may not settle the question.
 
-### How to apply for a Bangladesh tourist visa
+### How to determine which visa arrangement applies to you
 
-1. **Check the correct application route.** Visit the <a href="https://visa.gov.bd/" target="_blank" rel="noopener noreferrer">official Bangladesh Online MRV Portal</a> and check whether online applications are supported for the country and mission where you intend to apply. The online form is part of the process; it does not necessarily mean the application is completed entirely online.
-2. **Complete the application accurately.** Enter your personal details, passport information, travel purpose, and proposed stay exactly as shown in your travel documents. Use an email address you can access.
-3. **Print the completed application.** Follow the portal's current instructions. The official portal says applicants should print the completed form and submit it with the required documents to the relevant visa office or Bangladesh mission.
-4. **Prepare the supporting documents.** The exact list can vary by mission and applicant. Check the mission's current checklist before attending or sending your application.
-5. **Submit the application and passport as instructed.** Follow the mission's appointment, submission, and passport-return procedures. Do not send your passport to an address that you have not verified through an official source.
-6. **Pay the applicable fee using the instructed method.** Fees vary by nationality and visa category, and may be affected by reciprocal arrangements. Check the current official fee list and local mission instructions rather than relying on an old fee quoted on a travel website.
-7. **Wait for the decision and check the issued visa.** Before booking or departing, confirm the visa's validity dates, permitted entries, and any conditions. Processing times vary, so allow enough time and avoid assuming that a particular date is guaranteed.
+Before making travel arrangements, establish the following:
 
-**<a href="https://visa.gov.bd/" target="_blank" rel="noopener noreferrer">Official application portal:</a>**
+1. Which country issued your passport?
+2. Where do you normally reside?
+3. From which country will you travel to Bangladesh?
+4. What is the purpose of your visit?
+5. Does Bangladesh have a resident embassy or consulate in the country concerned?
+6. Which airport or other entry point will you use?
 
-### Documents commonly requested for a tourist visa
+These details can make a difference to your eligibility for Visa on Arrival.
 
-The definitive checklist is the one issued by the Bangladesh mission handling your application. Depending on your circumstances, you may be asked for:
+The safest approach is to contact the Bangladesh diplomatic mission responsible for your place of residence and explain your nationality, departure location, and travel purpose. If you cannot establish that you qualify for Visa on Arrival, arrange an advance visa instead.
 
-- A valid passport and copies of relevant passport pages.
-- A completed visa application form and photographs that meet the mission's specifications.
-- A travel itinerary or proposed arrival and departure dates.
-- Return or onward travel details.
-- Hotel booking information or the address and details of a host in Bangladesh.
-- Evidence of sufficient funds for the planned visit.
-- A short explanation of the purpose of travel and planned activities.
-- Additional documents requested by the mission for your nationality or circumstances.
+You can begin by checking the <a href="https://visa.gov.bd/" target="_blank" rel="noopener noreferrer">Bangladesh Online MRV Portal</a> and the <a href="https://voa.specialbranch.gov.bd/public/voa-info.html" target="_blank" rel="noopener noreferrer">Bangladesh Special Branch Visa on Arrival information page</a>.
 
-These are preparation points, not a guarantee that every item is required in every case. Do not purchase non-refundable flights or accommodation solely because you have submitted an application. Check the mission's instructions about whether reservations must be confirmed and what evidence it accepts.
+## 2. Applying for a Bangladesh Tourist Visa Before Departure
 
-### Bangladesh tourist visa fees and processing time
+For travellers who need a visa in advance, applying through a Bangladesh diplomatic mission is generally the more predictable approach.
 
-There is no single fee or processing time that applies to every foreign tourist. The amount may depend on your passport country, visa type, number of entries, and the relevant reciprocal fee arrangement. The official <a href="https://visa.gov.bd/" target="_blank" rel="noopener noreferrer">Bangladesh Online MRV Portal</a> publishes a country-based fee table, but you should also confirm the amount and payment method with the mission where you will apply.
+An advance visa allows you to complete the visa application process before arriving at the airport. It also gives you an opportunity to address document requirements and questions about your application before departure.
 
-Apply well ahead of your intended departure. If your travel date is approaching and you have not received your passport or visa, contact the responsible mission through its official contact details. Avoid relying on unofficial agents who promise guaranteed approval or unusually fast processing.
+Bangladesh provides an official online application system known as the Machine Readable Visa (MRV) portal.
 
-## 2. Bangladesh Visa on Arrival (VoA): who may qualify?
+### Step-by-step Bangladesh tourist visa application
 
-Bangladesh operates a Visa on Arrival facility for certain categories of travellers at designated points of entry. The official <a href="https://voa.specialbranch.gov.bd/public/voa-info.html" target="_blank" rel="noopener noreferrer">Bangladesh Special Branch guidance</a> describes eligibility that can depend on nationality, the presence of a Bangladesh embassy or mission in the country concerned, and the purpose and circumstances of travel.
+**1. Identify the appropriate Bangladesh visa office.** First, identify the Bangladesh embassy, high commission, or consulate responsible for processing applications from your country or place of residence. Not every diplomatic mission necessarily follows identical application procedures. Some may require appointments, while others may have specific arrangements for submitting documents and passports. Check the mission's official website for its latest instructions.
 
-The published categories include certain travellers from countries where Bangladesh has no resident embassy or mission, and nationals of specified countries arriving from a country without a resident Bangladesh embassy or consulate. Other categories may include eligible tourists from European countries, certain foreign nationals of Bangladeshi origin and their family members, and specific official, business, or investment visitors who can provide the required supporting documents.
+**2. Complete the online visa application.** Visit the <a href="https://visa.gov.bd/" target="_blank" rel="noopener noreferrer">Bangladesh Online MRV Portal</a> and select the appropriate application option. The portal allows applicants to complete visa application forms online. You will generally need:
+   - A valid email address.
+   - Your passport information.
+   - Personal and residential details.
+   - Your proposed travel information.
+   - An address in Bangladesh.
+   - A recent photograph in the format requested by the portal, where applicable.
 
-The official guidance lists the United States, Canada, Australia, New Zealand, Russia, China, Japan, Singapore, Malaysia, South Korea, several Middle Eastern countries, Turkey, Brunei, and European countries among categories that may qualify under stated conditions. **This list should not be treated as an unconditional guarantee for every passport holder or every itinerary.** Rules and implementation can differ by circumstance and may change.
+   Enter your information carefully. Your name, passport number, nationality, and other personal details should correspond exactly with your passport. The portal supports several application categories, including new visas, visa extensions, No Visa Required applications, and On Arrival Visa applications.
 
-Before relying on VoA, confirm all of the following with the official guidance or the Bangladesh mission responsible for you:
+**3. Print your completed application.** An important point that many applicants misunderstand is that completing the online MRV form does not necessarily complete the entire visa application process. According to the official portal, applicants must print the completed application form and submit it, together with the required supporting documents and applicable fee, to the relevant visa office or Bangladesh diplomatic mission. Therefore, do not assume that submitting the online form automatically results in an electronic tourist visa.
 
-- Whether your passport nationality is covered.
-- Whether your country of departure or transit affects eligibility.
-- Whether your travel purpose is permitted under the facility.
-- Whether you need to apply or register through the official VoA system before travel.
-- Which airport or port you may use to enter and depart.
-- Which documents and payment method are currently accepted.
+**4. Prepare the supporting documents.** Check the current document checklist issued by the Bangladesh mission handling your application. The required documents may differ according to nationality, visa category, travel purpose, and individual circumstances.
 
-The official Special Branch page states that a VoA may be granted for a **maximum of 30 days as a single-entry visa**. The actual permission granted is subject to the immigration authority's decision at the port of entry.
+**5. Submit your application.** Follow the responsible mission's instructions regarding appointments, application submission, passport handling, and payment. Some missions may accept applications through particular submission arrangements, while others may require applicants to attend in person. Only use contact details and submission addresses published by the official diplomatic mission.
 
-### Can US, UK, Canadian, Australian, or European tourists get a Bangladesh Visa on Arrival?
+**6. Pay the applicable visa fee.** The visa fee depends on the applicant's nationality, visa category, number of entries, and applicable fee arrangements. Use the <a href="https://visa.gov.bd/" target="_blank" rel="noopener noreferrer">official MRV fee information</a> as a starting point, then confirm the actual amount and payment method with the mission processing your application.
 
-Some travellers from these countries may qualify, but you should not rely on nationality alone. Official Bangladesh guidance sets out conditions, including circumstances involving the country from which the traveller arrives and whether Bangladesh has a resident diplomatic mission there. The rules can also distinguish between tourism and other travel purposes.
+**7. Wait for the decision.** Processing times vary. Applications may require additional documents, clarification, or further examination. Once your application has been approved, check the issued visa carefully before travelling. In particular, verify:
+   - Your name and passport details.
+   - Visa validity dates.
+   - Permitted duration of stay.
+   - Number of permitted entries.
+   - Any additional conditions printed on the visa.
 
-If you hold a US, UK, Canadian, Australian, New Zealand, or European passport, check the latest <a href="https://voa.specialbranch.gov.bd/public/voa-info.html" target="_blank" rel="noopener noreferrer">Special Branch Visa on Arrival rules</a> and ask the relevant Bangladesh mission to confirm your specific case. Obtain an advance visa if required or if you cannot establish that you qualify for VoA.
+Once your visa arrangements are underway, it is worth preparing for the practical aspects of your arrival. International visitors arriving in Dhaka should familiarise themselves with the immigration process, baggage collection, customs procedures, currency exchange facilities, and onward transport options before their flight. Our [Dhaka Airport Arrival Guide](/plan-your-trip/dhaka-airport-arrival-guide/) explains what to expect after landing at Hazrat Shahjalal International Airport.
 
-### Is Visa on Arrival guaranteed?
+## 3. Documents Required for a Bangladesh Tourist Visa
 
-No. Meeting a published eligibility category does not guarantee admission. The immigration officer reviews the traveller's passport, supporting documents, purpose of visit, and compliance with the applicable rules. A traveller may be asked for additional information or refused a visa or entry.
+There is no single supporting-document checklist that applies identically to every foreign tourist. The Bangladesh diplomatic mission responsible for your application determines which documents are required. Nevertheless, preparing the following information in advance can make the process easier.
 
-A Visa on Arrival is therefore not a substitute for checking requirements before departure. If you need certainty before purchasing flights, contact the relevant Bangladesh mission and consider applying for a visa in advance.
+| Document | Why it may be required |
+|---|---|
+| **Valid passport** | Establishes your identity and nationality. |
+| **Completed visa application** | Provides your personal and travel information. |
+| **Recent passport photograph** | Used for identification and visa processing. |
+| **Travel itinerary** | Explains your proposed journey and travel dates. |
+| **Return or onward ticket** | May help establish your intended departure arrangements. |
+| **Accommodation information** | Identifies where you intend to stay in Bangladesh. |
+| **Financial evidence** | May demonstrate that you can support yourself during your visit. |
+| **Invitation or host information** | May be relevant when staying with friends, relatives, or an inviting organisation. |
+| **Additional supporting documents** | May be requested according to your nationality or circumstances. |
 
-## 3. Bangladesh Visa on Arrival requirements and documents
+These are commonly relevant preparation documents, not a universal mandatory checklist. For example, a tourist staying in a hotel may be asked for accommodation details, while someone visiting relatives may need to provide information about their host. Likewise, the requirements for an applicant travelling independently may differ from those for someone travelling as part of an organised tour.
 
-The official Special Branch guidance lists the following core requirements for VoA applicants. Prepare printed copies where practical, and verify whether additional documents apply to your situation.
+Before purchasing non-refundable flights or accommodation, check whether your visa office requires confirmed bookings or accepts proposed travel arrangements. Do not assume that the same documentation rules apply at every Bangladesh diplomatic mission.
 
-- **Valid passport:** Carry the passport you will use to enter Bangladesh. Check its remaining validity against your airline's requirements and the instructions issued by the relevant Bangladesh mission; do not assume that one passport-validity rule applies to every traveller.
-- **Return or onward ticket:** The official VoA guidance requires a return ticket for a short-term stay. Keep the booking confirmation accessible and make sure your intended departure is consistent with the proposed visit.
-- **Evidence of your travel purpose and accommodation:** Carry hotel booking details or the address and contact details of your host, plus an itinerary or invitation documents where relevant. Immigration may ask where you will stay and what you intend to do.
-- **Evidence of sufficient funds:** The official Special Branch guidance states that travellers, except those travelling on government duty, should have at least **US$500 in cash or a credit card**. Carry a practical way to demonstrate that you can support yourself during the visit.
-- **Visa fee in accepted foreign currency:** The published VoA instructions state that the fee is paid at the point of entry in cash, in US dollars, euros, or pounds sterling. Check the current amount and accepted payment arrangements before flying.
-- **Additional documents when applicable:** Business, investment, official, or Bangladeshi-origin family cases may require invitation letters, official clearances, or proof of origin. Tourist applicants may be asked for further supporting information.
+## 4. Bangladesh Tourist Visa Fees and Processing Time
 
-Keep these documents together in your hand luggage rather than in checked baggage. See our [Dhaka Airport Arrival Guide](/plan-your-trip/dhaka-airport-arrival-guide/) for practical arrival planning, and our [Money in Bangladesh guide](/plan-your-trip/money-and-currency/) for information about cash, cards, and access to local currency.
+Visa fees are among the most frequently misunderstood aspects of international travel. Bangladesh does not have one universal tourist visa fee that can safely be quoted for every foreign applicant.
 
-## 4. Bangladesh Visa on Arrival fee: how much should you prepare?
+The amount may differ according to:
 
-The official Special Branch VoA instructions currently state a standard fee of **US$50, excluding any applicable processing fees**, payable in cash at the designated Sonali Bank PLC counter. The instructions also indicate that fees may be set differently by the authorities, and official diplomatic guidance notes that fee exemptions or reciprocal arrangements can apply in some cases.
+- Your passport nationality.
+- The type of visa requested.
+- Whether you need single, re-entry, or multiple-entry permission.
+- Applicable reciprocal arrangements.
+- The diplomatic mission processing your application.
 
-Treat US$50 as the published standard reference, not a promise that every traveller will pay exactly that amount. Verify the current fee for your nationality and situation before departure. Bring suitable cash in an accepted currency and do not assume that a bank counter or airport payment desk will accept a credit card.
+The official <a href="https://visa.gov.bd/" target="_blank" rel="noopener noreferrer">Bangladesh Online MRV Portal</a> publishes a country-based fee table showing different amounts and currencies for different nationalities and entry categories. For example, the published table includes different fee amounts for applicants from the United States, United Kingdom, Canada, Australia, and other countries. These figures should not be treated as a universal tourist visa price. Confirm the amount directly with your responsible Bangladesh mission before paying.
 
-Do not confuse the VoA fee with the advance tourist visa fee. Advance visa fees vary by nationality and application location; check the <a href="https://visa.gov.bd/" target="_blank" rel="noopener noreferrer">official visa portal's fee information</a> and your local Bangladesh mission.
+Visa expenses are only one part of your travel budget. Before travelling, consider how you will access Bangladeshi taka, whether international bank cards will be useful, and how much cash you may need for your initial expenses. Our [Money and Currency in Bangladesh](/plan-your-trip/money-and-currency/) guide explains the local currency, cash exchange, ATMs, and payment arrangements for foreign visitors.
 
-## 5. Do you need to apply online before arriving for Visa on Arrival?
+### How long does a Bangladesh tourist visa take?
 
-Bangladesh has an official <a href="https://voa.specialbranch.gov.bd/public/voa-instructions.html" target="_blank" rel="noopener noreferrer">Special Branch Visa on Arrival online system</a> that describes account registration, completing traveller information, uploading documents, submitting an application, tracking its status, and downloading an acknowledgement receipt.
+There is no processing time that can be guaranteed for every application. The time required may depend on the diplomatic mission, application volume, document completeness, and whether additional verification is necessary.
 
-The existence of this system does not mean that every traveller has identical pre-arrival steps or that online submission alone guarantees approval. **Check the current official instructions for your eligibility category and follow any application or registration steps that apply to you.** If you submit an online VoA application, keep your tracking details and print the acknowledgement or approval receipt if the system provides one.
+To avoid unnecessary complications:
 
-Separately, the <a href="https://visa.gov.bd/" target="_blank" rel="noopener noreferrer">Bangladesh Online MRV Portal</a> supports online forms for several visa-related processes. It instructs applicants for advance visas to print the completed form and submit it with the required documents to the relevant visa office or Bangladesh mission. Do not assume that the advance-visa form and the Special Branch VoA system are interchangeable.
+- Start your application well before your intended departure.
+- Check whether an appointment is required.
+- Submit all requested documents together.
+- Respond promptly if the visa office requests additional information.
+- Avoid assuming that your passport will be returned by a particular date unless the mission confirms it.
 
-## 6. What happens at Dhaka airport if you use Visa on Arrival?
+If your departure date is approaching, contact the responsible mission rather than relying on processing estimates from unofficial websites or travel agents.
 
-If your itinerary and eligibility have been confirmed and you arrive at Hazrat Shahjalal International Airport (DAC), follow the airport signs and current instructions for Visa on Arrival. The official Special Branch instructions describe the general sequence as paying the fee at the designated Sonali Bank PLC counter, collecting the payment receipt, completing the VoA process at the appropriate desk, and then proceeding to immigration.
+## 5. Bangladesh Visa on Arrival: Who Is Eligible?
 
-Allow extra time in your arrival schedule. Queues, document checks, or additional questions can delay the process, and a VoA is not guaranteed. Keep your passport, return ticket, accommodation details, proof of funds, and any required online application receipt easy to access.
+Bangladesh operates a Visa on Arrival facility for certain categories of foreign travellers. It allows eligible visitors to apply for a visa at an authorised entry point instead of completing the entire advance visa process through a Bangladesh diplomatic mission.
 
-For a step-by-step guide to the airport, transport onward, and practical arrival preparations, read our [Dhaka Airport Arrival Guide](/plan-your-trip/dhaka-airport-arrival-guide/). For broader planning, see [Plan Your Trip](/plan-your-trip/).
+However, this facility is conditional. Being a national of a country mentioned in the published eligibility guidance does not necessarily mean that every traveller holding that passport will qualify. According to the Bangladesh Police Special Branch, the main eligibility arrangements include the following.
 
-## 7. How long can you stay in Bangladesh on a tourist visa or VoA?
+### A. Travellers from countries without a resident Bangladesh diplomatic mission
 
-The permitted stay depends on the visa issued to you and the conditions recorded on it. The Special Branch guidance describes the Visa on Arrival as a maximum of 30 days, single entry; do not assume that this duration applies to every type of advance tourist visa.
+Visitors from countries where Bangladesh does not have a resident embassy or mission may qualify for Visa on Arrival, subject to the applicable conditions and immigration assessment. The official guidance also refers to nationals of countries that provide Landing Permits or Visa on Arrival facilities to Bangladeshi travellers. Applicants in this category may need to establish the necessity of travelling to Bangladesh and provide supporting information.
 
-Check the visa sticker or official approval carefully for the permitted stay, validity period, and number of entries. These dates may not mean the same thing: a visa's validity period is not necessarily the number of days you may remain in the country after entry.
+### B. Certain European tourists
 
-If you need to stay longer, contact the <a href="https://dip.gov.bd/" target="_blank" rel="noopener noreferrer">Department of Immigration and Passports</a> before your permitted stay expires and ask about the applicable extension process. Do not plan to overstay while waiting for an extension decision. Overstaying can lead to fines, delays, and immigration problems that may affect future travel.
+The published Special Branch guidance identifies tourists from European countries among the categories that may qualify for Visa on Arrival at Hazrat Shahjalal International Airport in Dhaka. The eligibility guidance also covers certain business and trade officials, prospective investors, and other specified categories.
 
-## 8. Can you enter Bangladesh more than once?
+### C. Nationals of specified countries travelling from countries without a resident Bangladesh mission
 
-Do not assume that a tourist visa or Visa on Arrival permits multiple entries. The official VoA guidance describes the facility as single entry. For an advance visa, check the number of entries printed on the issued visa and confirm how it applies to your itinerary.
+The Special Branch guidance additionally identifies citizens of the following countries as potentially eligible when travelling to Bangladesh from a country without a resident Bangladesh embassy or consulate:
 
-If you plan to leave Bangladesh during your trip and return later, clarify the correct visa type before travelling. This is especially important for itineraries that combine Bangladesh with nearby countries. A single-entry visa may no longer be usable after you leave Bangladesh, even if its original validity dates have not passed.
+- United States
+- Canada
+- Australia
+- New Zealand
+- Russia
+- China
+- Japan
+- Singapore
+- Malaysia
+- South Korea
+- United Arab Emirates
+- Saudi Arabia
+- Qatar
+- Kuwait
+- Oman
+- Bahrain
+- Egypt
+- Turkey
+- Brunei
+- Indonesia
 
-## 9. Passport, transit, and airline checks before departure
+The condition concerning the country from which the traveller arrives is important. Do not interpret this list as an unconditional Visa on Arrival entitlement for every passport holder.
 
-Before travelling, check your documents against the requirements of Bangladesh immigration, your airline, and any country where you will transit. Transit requirements can differ from destination-entry rules, particularly if you change airports, pass through border control, or travel on separate tickets.
+### D. Foreign nationals of Bangladeshi origin and their families
 
-Use this checklist:
+Certain foreign nationals of Bangladeshi origin, along with their spouses and children, may qualify under the published provisions. Applicants in this category should be prepared to provide evidence of Bangladeshi origin, such as relevant citizenship certificates or current or expired Bangladeshi passports, where applicable.
 
-- Confirm the visa or exemption required for your exact passport and itinerary.
-- Check passport validity and blank-page requirements with the relevant Bangladesh mission and airline.
-- Make sure your name and passport details match across your application, ticket, and other documents.
-- Keep your return or onward ticket and accommodation details accessible.
-- Carry evidence of funds and the correct visa fee if you intend to apply for VoA.
-- Print your visa, application receipt, or approval documents where applicable, and keep secure digital copies as backup.
-- Recheck official requirements shortly before departure in case of a policy change.
+### E. Business, investment, and official visitors
 
-For related practical preparation, read our guides to [money and currency](/plan-your-trip/money-and-currency/), [SIM cards and eSIMs](/plan-your-trip/sim-cards-esims/), [travel health](/bangladesh-travel-health/), and [travel safety in Bangladesh](/bangladesh-travel-safety/).
+Bangladesh also provides Visa on Arrival arrangements for certain foreign investors, exporters, and people attending government-organised seminars or symposiums. These applicants may need supporting documentation from relevant Bangladeshi authorities or organisations.
 
-## 10. Common Bangladesh visa mistakes to avoid
+Depending on the nature of the visit, this may include documentation associated with:
 
-**Assuming every Western passport qualifies for VoA.** Eligibility can depend on more than nationality. Confirm the rule for your specific circumstances before travelling.
+- Bangladesh Investment Development Authority (BIDA).
+- Bangladesh Export Processing Zones Authority (BEPZA).
+- Bangladesh Garment Manufacturers and Exporters Association (BGMEA).
+- Federation of Bangladesh Chambers of Commerce and Industry (FBCCI).
+- Relevant government ministries.
 
-**Treating online application as final approval.** Completing a form or receiving an acknowledgement is not necessarily the same as having a visa issued or being approved for entry.
+These arrangements are not interchangeable with ordinary tourist eligibility.
 
-**Using outdated fee information.** Visa fees and payment arrangements can change or differ by nationality. Check the official portal and the responsible Bangladesh mission.
+### An important warning about nationality and eligibility
 
-**Arriving without supporting documents.** Even when eligible for VoA, you may need to demonstrate the purpose of your trip, accommodation arrangements, return travel, and sufficient funds.
+Visa on Arrival rules are sometimes presented online as though all citizens of Western countries can automatically receive a visa at Dhaka airport. That is an unsafe assumption.
 
-**Booking an itinerary that requires multiple entries on a single-entry visa.** Confirm the number of entries before finalising travel between Bangladesh and other countries.
+For example, a US passport holder travelling directly from the United States and a US passport holder travelling from a third country may fall under different eligibility considerations. Similarly, European tourists may be covered by a separate provision in the published Special Branch guidance.
 
-**Relying on unofficial websites or agents.** Use government portals and official diplomatic missions for rules, fees, and application instructions. Never submit false information or forged documents.
+If your circumstances do not clearly fit an official eligibility category, contact a Bangladesh diplomatic mission before departure. An advance tourist visa is the safer option when you cannot establish your eligibility.
 
-**Waiting until the last minute.** Advance applications, passport return, or additional document requests can take time. Start early and keep a margin before departure.
+**Official reference:** <a href="https://voa.specialbranch.gov.bd/public/voa-info.html" target="_blank" rel="noopener noreferrer">Bangladesh Special Branch – Visa on Arrival Information</a>.
 
-## 11. Official Bangladesh visa resources
+## 6. Bangladesh Visa on Arrival: Required Documents
 
-Use these sources to verify current information. If a general web page and the mission responsible for your application appear to differ, contact that mission and ask for clarification before travelling.
+If you qualify for Visa on Arrival, prepare your supporting documents before leaving for Bangladesh. According to the official Special Branch information, applicants should be prepared to meet the following requirements.
 
-- <a href="https://visa.gov.bd/" target="_blank" rel="noopener noreferrer">Bangladesh Online MRV Portal</a> — online visa forms, application guidance, and published fee information.
-- <a href="https://voa.specialbranch.gov.bd/public/voa-info.html" target="_blank" rel="noopener noreferrer">Bangladesh Special Branch — Visa on Arrival information</a> — VoA eligibility categories and core requirements.
-- <a href="https://voa.specialbranch.gov.bd/public/voa-instructions.html" target="_blank" rel="noopener noreferrer">Bangladesh Special Branch — Visa on Arrival instructions</a> — online VoA system and airport process.
-- <a href="https://dip.gov.bd/" target="_blank" rel="noopener noreferrer">Department of Immigration and Passports</a> — official immigration and passport authority.
-- <a href="https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Bangladesh.html" target="_blank" rel="noopener noreferrer">U.S. Department of State — Bangladesh International Travel Information</a> — country-specific travel information for U.S. citizens. Travellers of other nationalities should also consult their own government's travel advice.
+1. **Valid passport:** Carry the passport you intend to use for entering Bangladesh. Check its validity and any applicable passport requirements with your airline and the relevant Bangladesh authorities before travelling.
+2. **Return or onward ticket:** The published guidance requires a return ticket for a short-term stay. Keep the booking confirmation accessible so that you can present it if requested.
+3. **Evidence of sufficient funds:** The Special Branch guidance states that applicants, except those travelling on government duty, should have at least **US$500 in cash or a credit card**. This is a published requirement, not a guarantee that simply carrying this amount will result in approval. You should also be prepared to explain how you intend to finance your stay.
+4. **Visa fee:** The published instructions require the visa fee to be paid at the point of entry in cash. The specified currencies include:
+   - US dollars (USD).
+   - Euros (EUR).
+   - British pounds sterling (GBP).
 
-## Bangladesh tourist visa: final checklist
+   The amount and payment arrangements should be confirmed before departure.
+5. **Accommodation and travel information:** Although individual document requirements can vary, it is sensible to carry:
+   - Your hotel reservation or accommodation address.
+   - Contact information for your host, if applicable.
+   - A basic travel itinerary.
+   - Information about the purpose and duration of your visit.
 
-Before you leave for the airport, make sure you have:
+   Immigration officers may ask questions about your intended stay and travel arrangements.
+6. **Additional supporting documents:** Depending on your eligibility category, you may need invitation letters, official clearances, evidence of Bangladeshi origin, or other supporting documents. Business and investment visitors should pay particular attention to the documentation requirements of their relevant category.
 
-- [ ] Confirmed the visa requirement for your nationality and itinerary.
-- [ ] Obtained an advance visa, or verified that you meet the current Visa on Arrival conditions.
-- [ ] Checked the current fee and payment method through official sources.
-- [ ] Prepared your passport, return or onward ticket, accommodation details, and evidence of sufficient funds.
-- [ ] Completed any required online VoA registration or application and saved the receipt or approval, if applicable.
-- [ ] Checked your visa's validity, permitted stay, and number of entries.
-- [ ] Rechecked official guidance shortly before departure.
+**Practical advice:** Keep your passport, tickets, accommodation information, financial evidence, and relevant application documents in your hand luggage. Do not place essential immigration documents in checked baggage.
 
-Visa and entry rules can change. This guide is intended to help international tourists prepare, but it is not an official immigration decision or legal advice. The final requirements are those confirmed by the Government of Bangladesh and the diplomatic mission or immigration authority responsible for your case.
+The official requirements are published on the <a href="https://voa.specialbranch.gov.bd/public/voa-info.html" target="_blank" rel="noopener noreferrer">Special Branch website</a>.
+
+## 7. Bangladesh Visa on Arrival Fee: How Much Does It Cost?
+
+The published general instructions on the Bangladesh Special Branch Visa on Arrival system refer to a standard fee of **US$50, excluding any applicable processing fees**. However, the same instructions state that the fee may be determined differently by the relevant authorities.
+
+The published payment instructions specify cash payment in US dollars, euros, or British pounds sterling at the designated Sonali Bank PLC counter.
+
+For practical planning, keep the following points in mind:
+
+- Do not confuse the Visa on Arrival fee with the advance tourist visa fee.
+- Advance visa fees vary according to nationality and application arrangements.
+- The published US$50 VoA amount should not be assumed to apply identically to every applicant.
+- Check the current amount and accepted payment arrangements before departure.
+- Carry an appropriate amount of cash in an accepted currency.
+
+The official fee information is available through the <a href="https://voa.specialbranch.gov.bd/public/voa-instructions.html" target="_blank" rel="noopener noreferrer">Special Branch Visa on Arrival instructions</a>. For advance tourist visa fees, use the <a href="https://visa.gov.bd/" target="_blank" rel="noopener noreferrer">Bangladesh Online MRV Portal</a>.
+
+## 8. Can You Apply for Bangladesh Visa on Arrival Online Before Travelling?
+
+Yes. Bangladesh has an official Special Branch online system for Visa on Arrival applications. This is separate from the general advance visa application process.
+
+The online system allows applicants to register, enter traveller information, upload supporting documents, submit an application, track its status, and obtain an acknowledgement receipt. The published application procedure includes the following steps:
+
+**Step 1: Register an account.** Visit the official <a href="https://voa.specialbranch.gov.bd/" target="_blank" rel="noopener noreferrer">Special Branch Visa on Arrival portal</a> and register using a valid email address and password.
+
+**Step 2: Verify your email address.** The system sends an activation link to your registered email address. Follow the instructions to complete registration.
+
+**Step 3: Sign in.** Log in using your registered email address and password.
+
+**Step 4: Start a Visa on Arrival application.** Select the application option from the dashboard and read the published instructions carefully.
+
+**Step 5: Select the appropriate application category.** Choose the type of Visa on Arrival that corresponds to your circumstances.
+
+**Step 6: Enter traveller information.** Complete the personal information section using the details shown in your passport. Check your entries carefully before proceeding.
+
+**Step 7: Upload supporting documents.** The published system instructions request relevant attachments, including a recent photograph and a passport biographical-page image. An invitation letter and other supporting documents may also be required, depending on the application category.
+
+**Step 8: Submit your application.** Review the information and attachments before submitting the application.
+
+**Step 9: Save your tracking information.** After submission, the system provides a tracking ID. Keep this information so that you can check your application status.
+
+**Step 10: Download the acknowledgement receipt.** Follow the portal's instructions to obtain the Visa on Arrival acknowledgement receipt. The system also describes sending an approval notification by email, with the receipt attached where applicable. Keep a printed copy of the relevant receipt or approval documentation when travelling.
+
+### Does an online application guarantee Visa on Arrival?
+
+No. Submitting an online application or receiving an acknowledgement does not automatically mean that a visa has been issued or that you will be admitted into Bangladesh.
+
+The final decision remains subject to the applicable immigration requirements and the assessment of the immigration authority. If your application is not approved or your eligibility is uncertain, contact the relevant authority before travelling.
+
+**Official application portal:** <a href="https://voa.specialbranch.gov.bd/" target="_blank" rel="noopener noreferrer">Bangladesh Special Branch Visa on Arrival System</a>.
+
+If you intend to apply for Visa on Arrival at Dhaka airport, it is also sensible to prepare your arrival arrangements in advance. Knowing where to go after landing, how to arrange transport, and where to access essential airport services can make the process considerably easier. See our [Dhaka Airport Arrival Guide](/plan-your-trip/dhaka-airport-arrival-guide/) for practical information about arriving at Hazrat Shahjalal International Airport.
+
+## 9. What Happens at Dhaka Airport When You Apply for Visa on Arrival?
+
+If you have confirmed your eligibility and arrive at Hazrat Shahjalal International Airport (DAC), you should follow the airport's current signs and instructions for the Visa on Arrival facility.
+
+The published Special Branch instructions describe a general process involving payment at the designated Sonali Bank PLC counter, collection of a payment receipt, processing at the Visa on Arrival desk, and then proceeding to immigration. The process can be understood in the following stages.
+
+**Stage 1: Locate the Visa on Arrival facility.** After leaving the aircraft, follow the airport's arrival signs and locate the designated Visa on Arrival area. If you have already submitted an online application, keep your acknowledgement receipt accessible.
+
+**Stage 2: Pay the applicable fee.** Follow the current instructions regarding payment at the designated Sonali Bank PLC counter. The published general instructions specify cash payment. Keep the payment receipt because it may be required during the subsequent visa processing.
+
+**Stage 3: Complete the Visa on Arrival formalities.** Present your passport, payment receipt, acknowledgement or approval documentation where applicable, and other supporting documents. You may be asked questions about:
+   - The purpose of your visit.
+   - How long you intend to remain in Bangladesh.
+   - Your accommodation arrangements.
+   - Your return or onward journey.
+   - Your financial arrangements.
+
+   Answer accurately and provide supporting documents when requested.
+
+**Stage 4: Proceed to immigration.** Once the Visa on Arrival process has been completed, follow the airport instructions for immigration. The immigration officer will examine your documents and determine whether the applicable entry requirements have been satisfied.
+
+**Stage 5: Collect your baggage and pass through customs.** After completing immigration formalities, collect your checked baggage and proceed through customs. Allow additional time for this process, especially if you arrive during a busy international flight period.
+
+**Important:** Airport arrangements and processing times can change. The sequence above is a general explanation of the published procedure, not a guarantee of the exact location of counters or the time required. Always follow the instructions given by airport and immigration officials.
+
+For further information about the airport, transport options, and arrival arrangements, read our [Dhaka Airport Arrival Guide](/plan-your-trip/dhaka-airport-arrival-guide/).
+
+## 10. How Long Can You Stay in Bangladesh on a Tourist Visa?
+
+The permitted duration of stay depends on the visa issued to you and the conditions attached to it. According to the Bangladesh Special Branch, a Visa on Arrival may be granted for a **maximum of 30 days as a single-entry visa**.
+
+However, you should not assume that every advance tourist visa has the same duration. The permitted stay is determined by the visa issued to the individual applicant. When you receive your visa, pay attention to three separate details:
+
+| Visa detail | What it means |
+|---|---|
+| **Valid from** | The date from which the visa can be used. |
+| **Valid until** | The last date on which the visa can be used for entry, subject to its conditions. |
+| **Permitted stay** | The maximum period you are authorised to remain in Bangladesh after entering. |
+
+These dates and conditions are not interchangeable. For example, a visa may remain valid for a particular period while allowing a shorter stay after entry. Always follow the permitted-stay conditions recorded on your visa or immigration approval.
+
+### Can you extend a Bangladesh tourist visa?
+
+If you need to remain in Bangladesh longer than your authorised stay, contact the <a href="https://dip.gov.bd/" target="_blank" rel="noopener noreferrer">Department of Immigration and Passports</a> before your permitted stay expires. Visa extensions are subject to the applicable rules and approval of the responsible authorities. The documents, fees, and procedures depend on the applicant's circumstances and visa category. Do not assume that an extension will automatically be granted.
+
+### What happens if you overstay your Bangladesh visa?
+
+Remaining in Bangladesh beyond your authorised period without the necessary permission can create immigration problems. Possible consequences include:
+
+- Overstay penalties or fines.
+- Additional immigration procedures.
+- Delays when departing Bangladesh.
+- Difficulties with future visa applications or travel.
+
+Do not rely on informal advice suggesting that overstaying for a few days is harmless or that you can simply pay a fixed amount at the airport. If your circumstances change and you cannot leave before your permitted stay expires, contact the <a href="https://dip.gov.bd/" target="_blank" rel="noopener noreferrer">Department of Immigration and Passports</a> immediately to understand the lawful options available.
+
+**Official reference:** <a href="https://dip.gov.bd/" target="_blank" rel="noopener noreferrer">Department of Immigration and Passports</a>.
+
+## 11. Can You Enter Bangladesh More Than Once on a Tourist Visa?
+
+Not every Bangladesh tourist visa allows multiple entries. The Visa on Arrival facility described by the Special Branch is a single-entry arrangement. Once you leave Bangladesh, you should not assume that the same Visa on Arrival permission can be used again.
+
+Advance tourist visas may have different entry conditions. Depending on the visa issued, an applicant may receive single-entry, re-entry, or multiple-entry permission.
+
+If your itinerary includes travel to another country during your visit and a subsequent return to Bangladesh, check the entry conditions before finalising your bookings. For example, someone planning to visit Bangladesh, travel to Nepal or India, and then return to Bangladesh must establish whether their visa permits re-entry. Check the number of entries printed on your visa and obtain clarification from the responsible Bangladesh diplomatic mission if anything is unclear.
+
+## 12. Important Things to Check Before Flying to Bangladesh
+
+Obtaining a visa is an important part of travel preparation, but there are other details worth checking before departure.
+
+### Passport validity
+
+Make sure your passport meets the validity requirements applicable to your visa and itinerary. Do not rely on a general rule found on an unrelated travel website. Check the requirements of the responsible Bangladesh mission and your airline.
+
+### Airline document checks
+
+Airlines normally conduct document checks before allowing passengers to board international flights. If your visa or Visa on Arrival eligibility is unclear, contact the airline and relevant Bangladesh authorities before travelling. An online application acknowledgement should not be treated as proof that you have been granted a visa.
+
+### Transit requirements
+
+If your journey involves a transit through another country, check that country's transit requirements separately. Some travellers may need transit permission depending on their nationality, airport, connecting flights, and whether they need to pass through immigration.
+
+### Copies of important documents
+
+Keep secure digital copies of:
+
+- Your passport.
+- Your issued visa or approval.
+- Your return or onward ticket.
+- Your accommodation information.
+- Relevant invitation letters.
+- Your Visa on Arrival application acknowledgement, if applicable.
+
+Keep the original documents accessible during your journey.
+
+### Arrival arrangements
+
+It is also worth planning how you will travel from the airport to your accommodation. You can read our [Dhaka Airport Arrival Guide](/plan-your-trip/dhaka-airport-arrival-guide/) for information about airport procedures and onward transport.
+
+### Mobile connectivity
+
+Having access to mobile internet can be particularly useful when contacting your accommodation, checking directions, communicating with drivers, and accessing travel information. You can compare the available options in our [Bangladesh SIM Cards and eSIMs](/plan-your-trip/sim-cards-esims/) Guide.
+
+### How you will travel within Bangladesh
+
+If you intend to visit several destinations, research the available transport options and realistic journey times before finalising your itinerary. Our [Bangladesh Transportation Guide](/plan-your-trip/transport-in-bangladesh/) covers the main ways to travel between cities and destinations.
+
+## 13. Common Bangladesh Visa Mistakes to Avoid
+
+Even travellers who have completed their applications can encounter difficulties if they misunderstand the visa conditions. Here are some common mistakes worth avoiding.
+
+**Assuming that every Western passport qualifies for Visa on Arrival.** Eligibility depends on the published conditions, not simply whether someone holds a passport from a Western country. Check your specific circumstances before departure.
+
+**Confusing the online application with visa approval.** Completing an online MRV form or submitting a Visa on Arrival application does not necessarily mean that your visa has been granted. Follow the applicable application procedure and obtain the required approval.
+
+**Relying on outdated visa fees.** Fees may differ according to nationality, visa type, and application location. Always consult the official fee information and your responsible Bangladesh mission.
+
+**Arriving without sufficient supporting documents.** Even if you appear to meet the eligibility requirements for Visa on Arrival, immigration officers may request evidence of your travel purpose, accommodation, return arrangements, or financial resources.
+
+**Ignoring the number of permitted entries.** A single-entry visa may no longer be usable after you leave Bangladesh. Check the entry conditions before arranging a multi-country itinerary.
+
+**Using unofficial visa agents without verification.** Be careful when dealing with individuals or organisations offering guaranteed visa approval or unusually fast processing. Use official government portals and verified diplomatic mission contact details. Never provide false information or submit fabricated documents.
+
+**Waiting until the last moment.** Visa applications may take longer than expected, particularly when additional documentation is requested. Begin the process early enough to accommodate possible delays.
+
+### Preparing for Your Trip Beyond Visa Requirements
+
+Obtaining the appropriate visa is an important step, but it is only one part of preparing for an international trip. Foreign visitors should also familiarise themselves with local customs, transportation arrangements, weather conditions, and practical safety considerations.
+
+If this is your first visit, our [Bangladesh Travel Safety Guide](/bangladesh-travel-safety/) provides information about common travel risks and precautions. You can also explore our Complete Bangladesh Travel Planning Guide to find practical information about accommodation, transportation, connectivity, money, and other arrangements.
+
+## 14. Frequently Asked Questions About Bangladesh Visas
+
+### Do all foreigners need a visa to visit Bangladesh?
+
+Most foreign visitors need an appropriate visa or other recognised entry permission. However, certain exemptions and special arrangements exist. Your nationality and circumstances determine which rules apply.
+
+### Can US citizens get a Bangladesh Visa on Arrival?
+
+US citizens are included in the nationalities identified in the Bangladesh Special Branch guidance under certain conditions, including travelling from a country without a resident Bangladesh embassy or consulate. This does not mean every US passport holder automatically qualifies. Confirm your circumstances with the relevant Bangladesh authorities before departure.
+
+### Can British citizens get a Bangladesh Visa on Arrival?
+
+British tourists may fall within the published provisions for eligible European-country visitors. However, eligibility should be checked against the current official rules and the specific circumstances of the journey. Do not assume that all British travellers will receive a Visa on Arrival.
+
+### Can Indian citizens visit Bangladesh without a visa?
+
+Indian citizens should check the visa requirements applicable to their passports and travel circumstances with the Bangladesh diplomatic mission responsible for their application. Do not assume that geographical proximity or regional travel arrangements automatically provide visa-free entry.
+
+### Can I get a Bangladesh visa at Dhaka airport?
+
+Eligible travellers may apply for Visa on Arrival at authorised entry points, including Hazrat Shahjalal International Airport in Dhaka. However, the facility is conditional, and immigration authorities retain the right to assess applications. Travellers who do not meet the applicable requirements should obtain an advance visa.
+
+### Is Bangladesh Visa on Arrival available at all airports?
+
+The official Special Branch guidance specifically identifies Hazrat Shahjalal International Airport in Dhaka for the published Visa on Arrival arrangements. It also refers to immigration decisions at ports of entry. Do not assume that every airport or land border provides identical facilities. Confirm the authorised entry point before travelling.
+
+### How much does Bangladesh Visa on Arrival cost?
+
+The published general Special Branch instructions refer to a US$50 fee, excluding applicable processing charges, with payment in cash at the designated Sonali Bank PLC counter. However, the authority may determine different fees or arrangements. Verify the current amount and payment method before departure.
+
+### Is Visa on Arrival guaranteed if I meet the eligibility conditions?
+
+No. Meeting a published eligibility category does not guarantee that a visa will be issued. The immigration officer assesses the application, supporting documents, travel purpose, and applicable entry conditions.
+
+### Can I apply for a Bangladesh tourist visa online?
+
+Yes. The <a href="https://visa.gov.bd/" target="_blank" rel="noopener noreferrer">Bangladesh Online MRV Portal</a> allows applicants to complete visa application forms online. However, the ordinary advance application process generally also requires printing the completed form and submitting it with supporting documents to the relevant visa office or Bangladesh diplomatic mission.
+
+### Can I apply for Visa on Arrival before travelling?
+
+Bangladesh operates a separate official Special Branch online system for Visa on Arrival applications. Applicants can register, submit information, upload supporting documents, and track their applications. However, online submission does not guarantee that the visa will be issued or that entry will be permitted.
+
+### How long is a Bangladesh Visa on Arrival valid?
+
+The published Special Branch guidance describes Visa on Arrival as a maximum 30-day, single-entry visa. The permitted duration and conditions should always be confirmed from the actual visa or immigration approval.
+
+### Can I extend my Bangladesh tourist visa?
+
+Visa extensions may be available subject to the applicable rules and approval of the <a href="https://dip.gov.bd/" target="_blank" rel="noopener noreferrer">Department of Immigration and Passports</a>. Contact the relevant authority before your permitted stay expires. Do not assume that an extension is automatic.
+
+### Can I leave Bangladesh and return using the same Visa on Arrival?
+
+No. The published Visa on Arrival facility is single-entry. If you intend to leave Bangladesh and return during the same trip, arrange the appropriate visa permission before travelling.
+
+### What is the difference between a tourist visa and No Visa Required (NVR)?
+
+A tourist visa is an entry permission issued for an eligible visit to Bangladesh. No Visa Required (NVR) is a separate facility for qualifying individuals, including certain people of Bangladeshi origin and their eligible family members. NVR has its own eligibility and application requirements and should not be confused with ordinary tourist entry permission.
+
+## 15. Official Bangladesh Visa Resources
+
+Visa information should always be checked against official government sources, particularly before booking flights or submitting an application. The following resources are useful starting points.
+
+1. <a href="https://visa.gov.bd/" target="_blank" rel="noopener noreferrer">Bangladesh Online MRV Portal</a> — The official Department of Immigration and Passports online application system. It provides visa application forms, application instructions, and published country-based fee information.
+2. <a href="https://voa.specialbranch.gov.bd/public/voa-info.html" target="_blank" rel="noopener noreferrer">Bangladesh Special Branch – Visa on Arrival Information</a> — The official Bangladesh Police Special Branch information page describing Visa on Arrival eligibility categories and principal requirements.
+3. <a href="https://voa.specialbranch.gov.bd/public/voa-instructions.html" target="_blank" rel="noopener noreferrer">Visa on Arrival General Instructions</a> — Provides the published online application procedure, supporting-document instructions, and general airport processing information.
+4. <a href="https://voa.specialbranch.gov.bd/" target="_blank" rel="noopener noreferrer">Special Branch Visa on Arrival Application Portal</a> — The online system for registering and submitting relevant Visa on Arrival applications.
+5. <a href="https://dip.gov.bd/" target="_blank" rel="noopener noreferrer">Department of Immigration and Passports</a> — The official government department responsible for immigration and passport-related services.
+6. <a href="https://mofa.gov.bd/" target="_blank" rel="noopener noreferrer">Ministry of Foreign Affairs, Bangladesh</a> — Useful for finding official diplomatic information and Bangladesh missions abroad.
+
+For additional travel preparation, explore our [Bangladesh Travel Health Guide](/bangladesh-travel-health/), [Transportation Guide](/plan-your-trip/transport-in-bangladesh/), and [Complete Travel Planning Directory](/plan-your-trip/).
+
+## Final Bangladesh Tourist Visa Checklist
+
+Before travelling to Bangladesh, work through the following checklist:
+
+- [ ] Confirmed which visa or entry arrangement applies to my nationality and circumstances.
+- [ ] Checked the requirements with the responsible Bangladesh embassy, high commission, or consulate.
+- [ ] Obtained an advance visa or established that I meet the current Visa on Arrival conditions.
+- [ ] Checked the current visa fee and accepted payment method.
+- [ ] Prepared my passport and supporting documents.
+- [ ] Arranged return or onward travel documentation where required.
+- [ ] Prepared accommodation details and evidence of sufficient funds.
+- [ ] Completed any required online application or registration.
+- [ ] Saved and printed the relevant application acknowledgement or approval.
+- [ ] Checked my visa's validity dates, permitted stay, and number of entries.
+- [ ] Rechecked the latest official entry requirements before departure.
+
+**A final reminder:** Bangladesh's visa and immigration requirements are determined by the relevant government authorities, not by travel websites or third-party agents. This guide is intended to help visitors understand the process and prepare their applications, but it does not constitute an official visa decision or guarantee admission. When in doubt, obtain clarification directly from the responsible Bangladesh diplomatic mission or immigration authority before travelling.
