@@ -10,7 +10,7 @@ const allGuides = await getCollection('guides', ({ data }) => !data.draft);
 
 const featuredDestinations = allDestinations.slice(0, 3);
 const recentGuides = allGuides
-  .sort((a, b) => b.data.publishDate.getTime() - a.data.publishDate.getTime())
+  .sort((a, b) => b.data.updatedDate.getTime() - a.data.updatedDate.getTime())
   .slice(0, 3);
 ---
 
@@ -127,7 +127,7 @@ const recentGuides = allGuides
               category={dest.data.category}
               image={dest.data.featuredImage}
               imageAlt={dest.data.featuredImageAlt}
-              publishDate={dest.data.publishDate}
+              updatedDate={dest.data.updatedDate}
             />
           ))}
         </div>
@@ -169,7 +169,7 @@ const recentGuides = allGuides
               category={guide.data.category}
               image={guide.data.featuredImage}
               imageAlt={guide.data.featuredImageAlt}
-              publishDate={guide.data.publishDate}
+              updatedDate={guide.data.updatedDate}
             />
           ))}
         </div>

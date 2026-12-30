@@ -1,3 +1,4 @@
+
 ---
 import BaseLayout from '@layouts/BaseLayout.astro';
 import Breadcrumbs from '@components/Breadcrumbs.astro';
@@ -6,140 +7,325 @@ import NoticeBox from '@components/NoticeBox.astro';
 import { getCollection } from 'astro:content';
 
 const guides = await getCollection('guides', ({ data }) => !data.draft);
-const sortedGuides = guides.sort((a, b) => b.data.publishDate.getTime() - a.data.publishDate.getTime());
+
+const sortedGuides = guides.sort((a, b) => {
+  const dateA = a.data.updatedDate?.getTime() ?? 0;
+  const dateB = b.data.updatedDate?.getTime() ?? 0;
+  return dateB - dateA;
+});
 
 const breadcrumbs = [
   { name: 'Plan Your Trip', path: '/plan-your-trip/' }
 ];
 ---
 
-<BaseLayout 
-  title="Plan Your Trip to Bangladesh — Visas, Transport, Money & Tips"
-  description="Practical advice for traveling to Bangladesh. Learn about visa rules, airport arrivals, money exchange, eSIMs, transport, safety, and cultural etiquette."
+<BaseLayout
+  title="Plan Your Trip to Bangladesh: Visa, Costs, Transport & Travel Tips"
+  description="Plan a trip to Bangladesh with practical guides to tourist visas, Dhaka airport arrivals, transport, money, SIM cards, travel costs, safety, health and itineraries."
 >
   <div class="container section">
     <Breadcrumbs items={breadcrumbs} />
 
+    <!-- Page Introduction -->
     <header class="hub-header">
       <h1 class="hub-title">Plan Your Trip to Bangladesh</h1>
+
       <p class="hub-subtitle">
-        Essential practical advice, official immigration rules, and logistics guidance for a seamless journey.
+        Everything you need to prepare for a trip to Bangladesh, from checking visa requirements and arranging airport transfers to budgeting, choosing transport and understanding local customs.
+      </p>
+
+      <p class="hub-intro">
+        Planning a visit to Bangladesh involves more than choosing destinations. International visitors should understand entry requirements, seasonal weather, local transport, currency, mobile connectivity and health precautions before travelling. Use the guides below to prepare for each stage of your journey.
       </p>
     </header>
 
     <!-- Essential Planning Categories -->
-    <div class="planning-categories-grid">
-      <a href="/plan-your-trip/bangladesh-visa/" class="category-card">
-        <span class="category-icon" aria-hidden="true">🛂</span>
-        <div class="category-info">
-          <h3>Visa & Entry Rules</h3>
-          <p>Online applications, Visa on Arrival (VoA) eligibility, and embassy steps.</p>
-        </div>
-      </a>
+    <section aria-label="Bangladesh travel planning guides">
+      <h2 class="section-title">Essential Travel Planning Guides</h2>
 
-      <a href="/plan-your-trip/dhaka-airport-arrival-guide/" class="category-card">
-        <span class="category-icon" aria-hidden="true">✈️</span>
-        <div class="category-info">
-          <h3>Airport Arrival (DAC)</h3>
-          <p>Navigating Hazrat Shahjalal International Airport, VoA desks, and customs.</p>
-        </div>
-      </a>
+      <div class="planning-categories-grid">
 
-      <a href="/plan-your-trip/money-and-currency/" class="category-card">
-        <span class="category-icon" aria-hidden="true">💱</span>
-        <div class="category-info">
-          <h3>Money & ATMs</h3>
-          <p>Bangladeshi Taka (BDT), foreign card ATMs, airport exchange, and tipping.</p>
-        </div>
-      </a>
+        <a href="/plan-your-trip/bangladesh-visa/" class="category-card">
+          <span class="category-icon" aria-hidden="true">🛂</span>
+          <div class="category-info">
+            <h3>Visa & Entry Rules</h3>
+            <p>
+              Tourist visa requirements, online applications, Visa on Arrival
+              eligibility and entry documents.
+            </p>
+          </div>
+        </a>
 
-      <a href="/plan-your-trip/sim-cards-and-esims/" class="category-card">
-        <span class="category-icon" aria-hidden="true">📱</span>
-        <div class="category-info">
-          <h3>SIM Cards & eSIMs</h3>
-          <p>Passport registration rules, BTRC compliance, airport booths, and 4G data.</p>
-        </div>
-      </a>
+        <a href="/plan-your-trip/dhaka-airport-arrival-guide/" class="category-card">
+          <span class="category-icon" aria-hidden="true">✈️</span>
+          <div class="category-info">
+            <h3>Airport Arrival (DAC)</h3>
+            <p>
+              Immigration, baggage collection, customs, currency exchange,
+              SIM cards and airport transfers.
+            </p>
+          </div>
+        </a>
 
-      <a href="/plan-your-trip/transport-in-bangladesh/" class="category-card">
-        <span class="category-icon" aria-hidden="true">🚆</span>
-        <div class="category-info">
-          <h3>Transport & Getting Around</h3>
-          <p>Intercity trains, domestic flights, river launches, Dhaka Metro, and rideshares.</p>
-        </div>
-      </a>
+        <a href="/plan-your-trip/money-and-currency/" class="category-card">
+          <span class="category-icon" aria-hidden="true">💱</span>
+          <div class="category-info">
+            <h3>Money & ATMs</h3>
+            <p>
+              Bangladeshi Taka, currency exchange, foreign bank cards,
+              ATMs, cash and payment advice.
+            </p>
+          </div>
+        </a>
 
-      <a href="/plan-your-trip/best-time-to-visit/" class="category-card">
-        <span class="category-icon" aria-hidden="true">🌤️</span>
-        <div class="category-info">
-          <h3>Best Time to Visit</h3>
-          <p>Seasonal weather breakdown, dry winter months, and monsoon climate advice.</p>
-        </div>
-      </a>
+        <a href="/plan-your-trip/sim-cards-and-esims/" class="category-card">
+          <span class="category-icon" aria-hidden="true">📱</span>
+          <div class="category-info">
+            <h3>SIM Cards & eSIMs</h3>
+            <p>
+              Tourist SIM registration, passport requirements, mobile
+              networks, eSIM options and data coverage.
+            </p>
+          </div>
+        </a>
 
-      <a href="/plan-your-trip/cultural-etiquette/" class="category-card">
-        <span class="category-icon" aria-hidden="true">🕌</span>
-        <div class="category-info">
-          <h3>Cultural Etiquette</h3>
-          <p>Conservative dress guidelines, temple visiting norms, and local customs.</p>
-        </div>
-      </a>
+        <a href="/plan-your-trip/transport-in-bangladesh/" class="category-card">
+          <span class="category-icon" aria-hidden="true">🚆</span>
+          <div class="category-info">
+            <h3>Transport & Getting Around</h3>
+            <p>
+              Trains, buses, domestic flights, ferries, Dhaka Metro Rail
+              and local transport options.
+            </p>
+          </div>
+        </a>
 
-      <a href="/bangladesh-travel-safety/" class="category-card">
-        <span class="category-icon" aria-hidden="true">🛡️</span>
-        <div class="category-info">
-          <h3>Safety & Security</h3>
-          <p>Official advisories, emergency numbers (999), and tourist police assistance.</p>
-        </div>
-      </a>
+        <a href="/plan-your-trip/best-time-to-visit/" class="category-card">
+          <span class="category-icon" aria-hidden="true">🌤️</span>
+          <div class="category-info">
+            <h3>Best Time to Visit</h3>
+            <p>
+              Seasonal weather, rainfall, temperatures and the best months
+              for different destinations.
+            </p>
+          </div>
+        </a>
 
-      <a href="/bangladesh-travel-health/" class="category-card">
-        <span class="category-icon" aria-hidden="true">🏥</span>
-        <div class="category-info">
-          <h3>Health Precautions</h3>
-          <p>Recommended immunizations, bottled water safety, and Dengue prevention.</p>
-        </div>
-      </a>
+        <a href="/plan-your-trip/cultural-etiquette/" class="category-card">
+          <span class="category-icon" aria-hidden="true">🕌</span>
+          <div class="category-info">
+            <h3>Cultural Etiquette</h3>
+            <p>
+              Local customs, appropriate clothing, greetings, religious-site
+              etiquette and social norms.
+            </p>
+          </div>
+        </a>
 
-      <a href="/plan-your-trip/bangladesh-travel-costs/" class="category-card">
-        <span class="category-icon" aria-hidden="true">💰</span>
-        <div class="category-info">
-          <h3>Travel Costs</h3>
-          <p>Bangladesh travel budget, hotel, food, transport, and trip cost.</p>
-        </div>
-      </a>
+        <a href="/bangladesh-travel-safety/" class="category-card">
+          <span class="category-icon" aria-hidden="true">🛡️</span>
+          <div class="category-info">
+            <h3>Safety & Security</h3>
+            <p>
+              Travel advisories, personal security, transport risks,
+              emergency contacts and regional precautions.
+            </p>
+          </div>
+        </a>
 
-      <a href="/plan-your-trip/bangladesh-travel-itineraries/" class="category-card">
-        <span class="category-icon" aria-hidden="true">🗺️</span>
-        <div class="category-info">
-          <h3>Travel Itineraries</h3>
-          <p>Sample travel itineraries, tour packages, and practical travel advices.</p>
-        </div>
-      </a>
+        <a href="/bangladesh-travel-health/" class="category-card">
+          <span class="category-icon" aria-hidden="true">🏥</span>
+          <div class="category-info">
+            <h3>Health Precautions</h3>
+            <p>
+              Vaccinations, food and water safety, mosquito-borne diseases,
+              medical facilities and travel insurance.
+            </p>
+          </div>
+        </a>
+
+        <a href="/plan-your-trip/bangladesh-travel-costs/" class="category-card">
+          <span class="category-icon" aria-hidden="true">💰</span>
+          <div class="category-info">
+            <h3>Travel Costs</h3>
+            <p>
+              Daily budgets, accommodation, food, transport, sightseeing
+              and sample trip expenses.
+            </p>
+          </div>
+        </a>
+
+        <a href="/plan-your-trip/bangladesh-travel-itineraries/" class="category-card">
+          <span class="category-icon" aria-hidden="true">🗺️</span>
+          <div class="category-info">
+            <h3>Travel Itineraries</h3>
+            <p>
+              Practical 5-day, 7-day, 10-day and 14-day routes through
+              Bangladesh.
+            </p>
+          </div>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- Step-by-Step Planning Guide -->
+    <section class="planning-steps">
+      <h2 class="section-title">How to Plan Your Bangladesh Trip</h2>
+
+      <p class="section-intro">
+        If you are visiting Bangladesh for the first time, following a
+        sensible planning order can make preparation easier. These steps
+        cover the main decisions to make before and during your journey.
+      </p>
+
+      <div class="steps-list">
+
+        <article class="planning-step">
+          <span class="step-number" aria-hidden="true">1</span>
+          <div class="step-content">
+            <h3>Check Visa Requirements and Choose Your Travel Dates</h3>
+            <p>
+              Start by checking whether you need a tourist visa, which
+              application procedure applies to your nationality and what
+              documents you should prepare. Then consider Bangladesh's
+              seasonal weather when choosing your travel dates.
+            </p>
+            <p class="step-links">
+              Read:
+              <a href="/plan-your-trip/bangladesh-visa/">Bangladesh Visa Guide</a>
+              <span aria-hidden="true"> · </span>
+              <a href="/plan-your-trip/best-time-to-visit/">Best Time to Visit Bangladesh</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="planning-step">
+          <span class="step-number" aria-hidden="true">2</span>
+          <div class="step-content">
+            <h3>Estimate Your Budget and Prepare Your Money</h3>
+            <p>
+              Work out how much you may need for accommodation, meals,
+              transportation and sightseeing. Understand the local currency,
+              where to exchange money and how international bank cards
+              and ATMs work.
+            </p>
+            <p class="step-links">
+              Read:
+              <a href="/plan-your-trip/bangladesh-travel-costs/">Bangladesh Travel Costs</a>
+              <span aria-hidden="true"> · </span>
+              <a href="/plan-your-trip/money-and-currency/">Money and Currency Guide</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="planning-step">
+          <span class="step-number" aria-hidden="true">3</span>
+          <div class="step-content">
+            <h3>Prepare for Your Arrival in Bangladesh</h3>
+            <p>
+              Before flying, familiarise yourself with airport immigration,
+              baggage collection, customs procedures and onward transfers.
+              You should also consider how you will access mobile data
+              and stay connected after arrival.
+            </p>
+            <p class="step-links">
+              Read:
+              <a href="/plan-your-trip/dhaka-airport-arrival-guide/">Dhaka Airport Arrival Guide</a>
+              <span aria-hidden="true"> · </span>
+              <a href="/plan-your-trip/sim-cards-and-esims/">SIM Cards and eSIMs</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="planning-step">
+          <span class="step-number" aria-hidden="true">4</span>
+          <div class="step-content">
+            <h3>Arrange Transport and Understand Local Conditions</h3>
+            <p>
+              Bangladesh has several ways to travel between cities and
+              destinations, including trains, buses, domestic flights and
+              river services. Compare the available options and allow
+              sufficient time for journeys. Review local customs, health
+              precautions and travel safety advice as well.
+            </p>
+            <p class="step-links">
+              Read:
+              <a href="/plan-your-trip/transport-in-bangladesh/">Transport in Bangladesh</a>
+              <span aria-hidden="true"> · </span>
+              <a href="/plan-your-trip/cultural-etiquette/">Cultural Etiquette</a>
+              <span aria-hidden="true"> · </span>
+              <a href="/bangladesh-travel-safety/">Travel Safety</a>
+              <span aria-hidden="true"> · </span>
+              <a href="/bangladesh-travel-health/">Travel Health</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="planning-step">
+          <span class="step-number" aria-hidden="true">5</span>
+          <div class="step-content">
+            <h3>Build a Realistic Travel Itinerary</h3>
+            <p>
+              Finally, decide which destinations you want to visit and
+              organise them into a realistic route. Consider travel times,
+              the length of your stay and the type of experiences you want
+              from Bangladesh.
+            </p>
+            <p class="step-links">
+              Read:
+              <a href="/plan-your-trip/bangladesh-travel-itineraries/">Bangladesh Travel Itineraries</a>
+              and explore our
+              <a href="/destinations/">Bangladesh destination guides</a>.
+            </p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Official Verification Notice -->
+    <div class="verification-notice">
+      <NoticeBox type="info" title="Verify Important Travel Information">
+        Immigration policies, visa-on-arrival eligibility, entry fees and
+        other official requirements can change. Always verify critical
+        regulations with the relevant Bangladesh government authorities
+        or your country's diplomatic mission before departure.
+      </NoticeBox>
     </div>
 
-    <!-- Notice Box -->
-    <NoticeBox type="info" title="Official Verification Advisory">
-      Immigration policies, visa-on-arrival rules, and entry fees change periodically. Always verify critical entry regulations directly with official government portals or your country's diplomatic mission prior to departure.
-    </NoticeBox>
+    <!-- Automatically Updated Article Listing -->
+    <section class="hub-articles-section">
+      <h2 class="section-title">All Bangladesh Travel Planning Guides</h2>
 
-    <!-- All Articles Listing Grid -->
-    <div class="hub-articles-section">
-      <h2 class="section-title">All Travel Planning Guides</h2>
+      <p class="section-intro">
+        Explore our detailed guides for practical information about
+        travelling in Bangladesh. Articles cover entry requirements,
+        transportation, budgeting, health, safety and other important
+        arrangements for international visitors.
+      </p>
+
       <div class="cards-grid">
         {sortedGuides.map((guide) => (
-          <ArticleCard 
+          <ArticleCard
             title={guide.data.title}
             description={guide.data.description}
-            url={guide.slug === 'bangladesh-travel-safety' ? '/bangladesh-travel-safety/' : guide.slug === 'bangladesh-travel-health' ? '/bangladesh-travel-health/' : `/plan-your-trip/${guide.slug}/`}
+            url={
+              guide.slug === 'bangladesh-travel-safety'
+                ? '/bangladesh-travel-safety/'
+                : guide.slug === 'bangladesh-travel-health'
+                  ? '/bangladesh-travel-health/'
+                  : `/plan-your-trip/${guide.slug}/`
+            }
             category={guide.data.category}
             image={guide.data.featuredImage}
             imageAlt={guide.data.featuredImageAlt}
-            publishDate={guide.data.publishDate}
+            updatedDate={guide.data.updatedDate}
           />
         ))}
       </div>
-    </div>
+    </section>
+
   </div>
 </BaseLayout>
 
@@ -147,7 +333,7 @@ const breadcrumbs = [
   .hub-header {
     margin-bottom: var(--spacing-xl);
     text-align: center;
-    max-width: 720px;
+    max-width: 820px;
     margin-left: auto;
     margin-right: auto;
   }
@@ -156,13 +342,37 @@ const breadcrumbs = [
     font-family: var(--font-heading);
     font-size: 2.25rem;
     color: var(--color-primary-dark);
-    margin-bottom: var(--spacing-xs);
+    margin-bottom: var(--spacing-sm);
   }
 
   .hub-subtitle {
-    font-size: 1.125rem;
+    font-size: 1.025rem;
     color: var(--color-text-muted);
     line-height: 1.6;
+    margin-bottom: var(--spacing-lg, 1.75rem);
+  }
+
+  .hub-intro {
+    font-size: 1.0625rem;
+    line-height: 1.75;
+    color: var(--color-text);
+    max-width: 760px;
+    margin: 0 auto;
+	text-align: left;
+  }
+
+  .section-title {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    color: var(--color-primary-dark);
+    margin-bottom: var(--spacing-md);
+  }
+
+  .section-intro {
+    color: var(--color-text-muted);
+    line-height: 1.7;
+    margin-bottom: var(--spacing-lg);
+    max-width: 850px;
   }
 
   .planning-categories-grid {
@@ -190,33 +400,108 @@ const breadcrumbs = [
     border-color: var(--color-primary);
   }
 
+  .category-card:focus-visible {
+    outline: 3px solid var(--color-primary);
+    outline-offset: 3px;
+  }
+
   .category-icon {
     font-size: 2rem;
     flex-shrink: 0;
+    line-height: 1.3;
   }
 
   .category-info h3 {
     font-family: var(--font-heading);
     font-size: 1.125rem;
     color: var(--color-primary-dark);
-    margin-bottom: 2px;
+    margin-bottom: 4px;
   }
 
   .category-info p {
     font-size: 0.875rem;
     color: var(--color-text-muted);
-    line-height: 1.4;
+    line-height: 1.55;
   }
 
+  /* Step-by-step planning section */
+  .planning-steps {
+    margin-top: var(--spacing-2xl);
+    margin-bottom: var(--spacing-2xl);
+  }
+
+  .steps-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+  }
+
+  .planning-step {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--spacing-md);
+    padding: var(--spacing-md);
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+  }
+
+  .step-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: var(--color-primary);
+    color: #fff;
+    font-weight: 700;
+    font-size: 1rem;
+  }
+
+  .step-content {
+    min-width: 0;
+  }
+
+  .step-content h3 {
+    font-family: var(--font-heading);
+    font-size: 1.125rem;
+    color: var(--color-primary-dark);
+    margin-bottom: var(--spacing-xs);
+  }
+
+  .step-content p {
+    font-size: 0.9375rem;
+    line-height: 1.7;
+    color: var(--color-text-muted);
+    margin-bottom: var(--spacing-sm);
+  }
+
+  .step-content .step-links {
+    color: var(--color-text);
+    margin-bottom: 0;
+  }
+
+  .step-links a {
+    color: var(--color-primary-dark);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .step-links a:hover {
+    color: var(--color-primary);
+  }
+
+  .verification-notice {
+    margin-top: var(--spacing-xl);
+    margin-bottom: var(--spacing-2xl);
+  }
+
+  /* Article listing */
   .hub-articles-section {
     margin-top: var(--spacing-2xl);
-  }
-
-  .section-title {
-    font-family: var(--font-heading);
-    font-size: 1.5rem;
-    color: var(--color-primary-dark);
-    margin-bottom: var(--spacing-md);
   }
 
   .cards-grid {
@@ -229,6 +514,7 @@ const breadcrumbs = [
     .planning-categories-grid {
       grid-template-columns: repeat(2, 1fr);
     }
+
     .cards-grid {
       grid-template-columns: repeat(2, 1fr);
     }
@@ -238,8 +524,35 @@ const breadcrumbs = [
     .planning-categories-grid {
       grid-template-columns: repeat(3, 1fr);
     }
+
     .cards-grid {
       grid-template-columns: repeat(3, 1fr);
+    }
+  }
+
+  @media (max-width: 480px) {
+    .hub-title {
+      font-size: 1.9rem;
+    }
+
+    .planning-step {
+      gap: var(--spacing-sm);
+      padding: var(--spacing-sm);
+    }
+
+    .step-number {
+      width: 32px;
+      height: 32px;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .category-card {
+      transition: none;
+    }
+
+    .category-card:hover {
+      transform: none;
     }
   }
 </style>

@@ -37,7 +37,7 @@ Bangladesh offers several visa arrangements for foreign visitors, including adva
 
 This guide explains how to determine whether you need a visa, how to apply for a tourist visa before travelling, who may qualify for a Visa on Arrival, what documents to prepare, and what to expect when entering Bangladesh. It also provides links to official government application systems so that you can verify the latest requirements before departure.
 
-**Important:** Visa eligibility, fees, documentation, and immigration procedures can change. The information below is based on published Bangladesh government guidance available on 28 December 2026. Your responsible Bangladesh embassy, high commission, consulate, or immigration authority remains the final source for your individual circumstances.
+**Important:** *Visa eligibility, fees, documentation, and immigration procedures can change. Your responsible Bangladesh embassy, high commission, consulate, or immigration authority remains the final source for your individual circumstances.*
 
 ## 1. Do You Need a Visa to Visit Bangladesh?
 

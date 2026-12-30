@@ -140,7 +140,7 @@ const isPlanTripActive = currentPath.startsWith('/plan-your-trip');
             </li>
             <li role="none">
               <a href="/plan-your-trip/transport-in-bangladesh/" class={`dropdown-link ${isActive('/plan-your-trip/transport-in-bangladesh/') ? 'active' : ''}`} role="menuitem">
-                Transport & Getting Around
+                Transportation
               </a>
             </li>
             <li role="none">
@@ -248,9 +248,9 @@ const isPlanTripActive = currentPath.startsWith('/plan-your-trip');
           <li><a href="/plan-your-trip/best-time-to-visit/" class={`mobile-sublink ${isActive('/plan-your-trip/best-time-to-visit/') ? 'active' : ''}`}>Best Time to Visit</a></li>
           <li><a href="/plan-your-trip/money-and-currency/" class={`mobile-sublink ${isActive('/plan-your-trip/money-and-currency/') ? 'active' : ''}`}>Money & ATMs</a></li>
           <li><a href="/plan-your-trip/sim-cards-and-esims/" class={`mobile-sublink ${isActive('/plan-your-trip/sim-cards-and-esims/') ? 'active' : ''}`}>SIM Cards & eSIMs</a></li>
-          <li><a href="/plan-your-trip/transport-in-bangladesh/" class={`mobile-sublink ${isActive('/plan-your-trip/transport-in-bangladesh/') ? 'active' : ''}`}>Transport & Getting Around</a></li>
+          <li><a href="/plan-your-trip/transport-in-bangladesh/" class={`mobile-sublink ${isActive('/plan-your-trip/transport-in-bangladesh/') ? 'active' : ''}`}>Transportation</a></li>
           <li><a href="/plan-your-trip/cultural-etiquette/" class={`mobile-sublink ${isActive('/plan-your-trip/cultural-etiquette/') ? 'active' : ''}`}>Cultural Etiquette</a></li>
-          <li><a href="/plan-your-trip/bangladesh-travel-costs" class={`mobile-sublink ${isActive('/plan-your-trip/bangladesh-travel-costs/') ? 'active' : ''}`}>Travel Costs</a></li>
+          <li><a href="/plan-your-trip/bangladesh-travel-costs/" class={`mobile-sublink ${isActive('/plan-your-trip/bangladesh-travel-costs/') ? 'active' : ''}`}>Travel Costs</a></li>
           <li><a href="/plan-your-trip/bangladesh-travel-itineraries/" class={`mobile-sublink ${isActive('/plan-your-trip/bangladesh-travel-itineraries/') ? 'active' : ''}`}>Bangladesh Itineraries</a></li>
         </ul>
       </li>
@@ -397,15 +397,29 @@ const isPlanTripActive = currentPath.startsWith('/plan-your-trip');
     margin-top: 0.75rem;
     opacity: 0;
     visibility: hidden;
+    pointer-events: none;
     transform: translateY(-8px);
     transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
     z-index: 1010;
   }
 
+  /* Invisible hover bridge so moving diagonally from nav link to menu never drops hover */
+  .dropdown-menu::before {
+    content: '';
+    position: absolute;
+    top: -0.75rem;
+    left: 0;
+    right: 0;
+    height: 0.75rem;
+    background: transparent;
+  }
+
   .nav-item:hover .dropdown-menu,
+  .nav-item:focus-within .dropdown-menu,
   .nav-item.open .dropdown-menu {
     opacity: 1;
     visibility: visible;
+    pointer-events: auto;
     transform: translateY(0);
   }
 
@@ -546,6 +560,8 @@ const isPlanTripActive = currentPath.startsWith('/plan-your-trip');
 
 <script>
   document.addEventListener('DOMContentLoaded', () => {
+    const CLOSE_DELAY_MS = 220;
+
     // 1. Mobile Main Menu Toggle
     const mobileMenuToggle = document.getElementById('mobileMenuToggle');
     const mobileNav = document.getElementById('mobileNav');
@@ -562,39 +578,70 @@ const isPlanTripActive = currentPath.startsWith('/plan-your-trip');
       });
     }
 
-    // 2. Desktop Dropdown Behavior (Hover, Focus, Keyboard)
+    // 2. Desktop Dropdown Behavior (Hover with grace delay, Focus, Keyboard)
     const desktopDropdownItems = document.querySelectorAll<HTMLElement>('.nav-item.has-dropdown');
+    const closeTimers = new WeakMap<HTMLElement, number>();
+
+    const clearCloseTimer = (item: HTMLElement) => {
+      const existing = closeTimers.get(item);
+      if (existing !== undefined) {
+        window.clearTimeout(existing);
+        closeTimers.delete(item);
+      }
+    };
+
+    const setDropdownState = (item: HTMLElement, open: boolean) => {
+      item.classList.toggle('open', open);
+      item.querySelector<HTMLButtonElement>('.dropdown-toggle')?.setAttribute('aria-expanded', String(open));
+    };
 
     desktopDropdownItems.forEach((item) => {
       const toggleBtn = item.querySelector<HTMLButtonElement>('.dropdown-toggle');
 
       const openDropdown = () => {
-        item.classList.add('open');
-        toggleBtn?.setAttribute('aria-expanded', 'true');
+        clearCloseTimer(item);
+        desktopDropdownItems.forEach((other) => {
+          if (other !== item) {
+            clearCloseTimer(other);
+            setDropdownState(other, false);
+          }
+        });
+        setDropdownState(item, true);
       };
 
-      const closeDropdown = () => {
-        item.classList.remove('open');
-        toggleBtn?.setAttribute('aria-expanded', 'false');
+      const scheduleClose = () => {
+        clearCloseTimer(item);
+        const timerId = window.setTimeout(() => {
+          setDropdownState(item, false);
+        }, CLOSE_DELAY_MS);
+        closeTimers.set(item, timerId);
       };
 
       toggleBtn?.addEventListener('click', (e) => {
         e.preventDefault();
         const isOpen = item.classList.contains('open');
+        clearCloseTimer(item);
         if (isOpen) {
-          closeDropdown();
+          setDropdownState(item, false);
         } else {
-          desktopDropdownItems.forEach(other => other.classList.remove('open'));
           openDropdown();
         }
       });
 
       item.addEventListener('mouseenter', openDropdown);
-      item.addEventListener('mouseleave', closeDropdown);
+      item.addEventListener('mouseleave', scheduleClose);
+      item.addEventListener('focusin', openDropdown);
+      item.addEventListener('focusout', (e: FocusEvent) => {
+        const nextTarget = e.relatedTarget as Node | null;
+        if (!nextTarget || !item.contains(nextTarget)) {
+          scheduleClose();
+        }
+      });
 
       item.addEventListener('keydown', (e: KeyboardEvent) => {
         if (e.key === 'Escape') {
-          closeDropdown();
+          clearCloseTimer(item);
+          setDropdownState(item, false);
           toggleBtn?.focus();
         }
       });
@@ -604,8 +651,8 @@ const isPlanTripActive = currentPath.startsWith('/plan-your-trip');
       const target = e.target as Node;
       desktopDropdownItems.forEach((item) => {
         if (!item.contains(target)) {
-          item.classList.remove('open');
-          item.querySelector('.dropdown-toggle')?.setAttribute('aria-expanded', 'false');
+          clearCloseTimer(item);
+          setDropdownState(item, false);
         }
       });
     });

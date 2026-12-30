@@ -6,12 +6,12 @@ interface Props {
   category?: string;
   image?: string;
   imageAlt?: string;
-  publishDate?: Date;
+  updatedDate?: Date;
 }
 
-const { title, description, url, category, image, imageAlt, publishDate } = Astro.props;
+const { title, description, url, category, image, imageAlt, updatedDate } = Astro.props;
 
-const formattedDate = publishDate ? new Date(publishDate).toLocaleDateString('en-US', {
+const formattedDate = updatedDate ? new Date(updatedDate).toLocaleDateString('en-US', {
   year: 'numeric',
   month: 'short',
   day: 'numeric'
@@ -38,7 +38,7 @@ const formattedDate = publishDate ? new Date(publishDate).toLocaleDateString('en
       <a href={url} class="card-link">{title}</a>
     </h3>
     <p class="card-description">{description}</p>
-    {formattedDate && <time class="card-date" datetime={publishDate?.toISOString()}>{formattedDate}</time>}
+    {formattedDate && <time class="card-date" datetime={updatedDate?.toISOString()}>{formattedDate}</time>}
   </div>
 </article>
 

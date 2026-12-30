@@ -1,221 +1,385 @@
 ---
-title: "Transport in Bangladesh: Trains, Flights, Ferries & Rideshares"
-description: "Plan journeys around Bangladesh with practical advice on intercity trains, domestic flights, buses, river launches, Dhaka Metro Rail, rideshares and local transport."
+title: "Transport in Bangladesh: Trains, Flights, Buses, Ferries & Local Travel"
+description: "A practical guide to transport in Bangladesh for international visitors, covering train tickets, domestic flights, intercity buses, river launches, Dhaka Metro Rail, rideshares and road safety."
 publishDate: 2026-10-19
-updatedDate: 2026-10-21
+updatedDate: 2026-12-30
 draft: false
 category: "Plan Your Trip"
-tags: ["transport", "trains", "domestic flights", "buses", "ferries", "Dhaka Metro", "rideshares"]
+tags: ["transport in Bangladesh", "Bangladesh trains", "domestic flights", "intercity buses", "river launches", "Dhaka Metro Rail", "rideshares", "travel safety"]
+seoTitle: "Getting Around Bangladesh: Trains, Flights, Buses & Transport Tips"
+seoDescription: "Find out how to get around Bangladesh by train, domestic flight, bus, river launch, metro and rideshare. Includes ticket advice, practical safety tips and official booking links."
 sources:
   - title: "Bangladesh Railway"
     url: "https://railway.gov.bd/"
     publisher: "Bangladesh Railway"
-    accessedDate: "2026-10-21"
+    accessedDate: "2026-12-30"
   - title: "Bangladesh Railway E-Ticketing"
     url: "https://eticket.railway.gov.bd/"
     publisher: "Bangladesh Railway"
-    accessedDate: "2026-10-21"
+    accessedDate: "2026-12-30"
+  - title: "Dhaka Mass Transit Company Limited"
+    url: "https://dmtcl.gov.bd/"
+    publisher: "DMTCL"
+    accessedDate: "2026-12-30"
   - title: "Dhaka Transport Coordination Authority"
     url: "https://dtca.gov.bd/"
-    publisher: "Dhaka Transport Coordination Authority"
-    accessedDate: "2026-10-21"
+    publisher: "DTCA"
+    accessedDate: "2026-12-30"
+  - title: "Bangladesh Inland Water Transport Authority"
+    url: "https://biwta.gov.bd/"
+    publisher: "BIWTA"
+    accessedDate: "2026-12-30"
   - title: "Biman Bangladesh Airlines"
     url: "https://www.biman-airlines.com/"
     publisher: "Biman Bangladesh Airlines"
-    accessedDate: "2026-10-21"
-seoTitle: "Getting Around Bangladesh: Trains, Flights, Buses & Uber"
-seoDescription: "A practical guide to transport in Bangladesh for tourists, including train tickets for foreign visitors, domestic flights, buses, ferries, Dhaka Metro Rail and rideshares."
+    accessedDate: "2026-12-30"
+  - title: "US-Bangla Airlines"
+    url: "https://us-banglaairlines.com/"
+    publisher: "US-Bangla Airlines"
+    accessedDate: "2026-12-30"
+  - title: "Air Astra"
+    url: "https://www.airastra.com/"
+    publisher: "Air Astra"
+    accessedDate: "2026-12-30"
+  - title: "Bangladesh travel advice: safety and security"
+    url: "https://www.gov.uk/foreign-travel-advice/bangladesh/safety-and-security"
+    publisher: "UK Foreign, Commonwealth & Development Office"
+    accessedDate: "2026-12-30"
+  - title: "Bangladesh travel advice"
+    url: "https://travel.gc.ca/destinations/bangladesh"
+    publisher: "Government of Canada"
+    accessedDate: "2026-12-30"
+  - title: "Bangladesh travel advisory"
+    url: "https://travel.state.gov/en/international-travel/travel-advisories/bangladesh.html"
+    publisher: "US Department of State"
+    accessedDate: "2026-12-30"
 ---
 
-Getting around Bangladesh can be straightforward when you choose transport to suit the distance, schedule and comfort level. Trains and intercity buses connect many major towns, domestic flights save time on longer routes, and river launches are an important part of travel in the delta. In Dhaka, the metro can avoid road congestion on its route, while rideshares and rickshaws are useful for shorter journeys.
+Getting around Bangladesh is possible by several modes of transport, but the best option depends on your route, budget, available time and comfort level. Intercity trains connect many major cities, domestic flights can save time on longer journeys, and buses serve a wide range of destinations. Passenger launches remain important on some river routes, while Dhaka Metro Rail, rideshare services, taxis, CNG auto-rickshaws and cycle rickshaws help visitors move around towns and cities.
 
-Travel times can vary considerably because of traffic, weather, road conditions, service changes and public holidays. Build a buffer into your itinerary, especially when connecting to an international flight or a prepaid tour.
+The experience can be different from travelling in countries with highly predictable schedules and road conditions. Traffic congestion, weather, public holidays, service changes and occasional disruption can all affect journey times. Avoid planning tight connections, especially when travelling to an international flight or a prepaid tour.
+
+This guide explains the main transport options and how to choose and use them. Schedules, fares, routes, ticket rules and service availability can change, so confirm details with the relevant operator before departure.
 
 ## Which transport should you choose?
 
-- **For major intercity routes:** Compare trains and reputable coach services; choose the one that best fits your timetable and comfort needs.
-- **For long distances with limited time:** Check domestic flights, including airport transfer time and baggage rules.
-- **For Dhaka city travel:** Use the metro where stations suit your route, and consider app-based rides or taxis for the first and last mile.
-- **For southern river routes:** Passenger launches may be a practical option, but check the current schedule and cabin availability directly.
-- **For short neighbourhood trips:** Cycle rickshaws and auto-rickshaws are common; agree on the fare or confirm the metered/app fare before setting off.
+| Transport | Often useful for | Points to consider |
+|---|---|---|
+| Intercity train | Major routes between cities served by rail | Check the route, class, station and current ticket availability. |
+| Domestic flight | Longer journeys when time is limited | Include airport transfers, check-in time and baggage rules in your comparison. |
+| Intercity coach | Reaching cities and towns not convenient by rail | Operator quality, road conditions, terminal location and journey time vary. |
+| River launch or ferry | Selected southern and river-connected routes | Confirm the vessel, route and departure directly; do not board an overloaded craft. |
+| Dhaka Metro Rail | Journeys along the operating MRT Line 6 corridor | Useful only when stations suit both ends of your journey. |
+| Rideshare or taxi | City journeys and airport transfers | Verify the vehicle and driver; availability differs by location. |
+| CNG or cycle rickshaw | Short local journeys | Agree on the fare or confirm the booking arrangement before travelling. |
+| Private car with driver | Flexible or multi-stop road journeys | Use a reputable provider and allow generous time for traffic. |
+
+For many visitors, a combination works best: a train or flight for the main intercity journey, followed by a local taxi or rideshare at the destination.
 
 ## Intercity trains in Bangladesh
 
-Bangladesh Railway connects Dhaka with destinations including Chattogram, Sylhet, Srimangal, Rajshahi and Cox's Bazar, although the available routes, stops and schedules vary. Trains can be a comfortable way to travel, and air-conditioned seats are worth considering for longer journeys.
+Bangladesh Railway operates intercity services connecting Dhaka with destinations such as Chattogram, Sylhet, Srimangal, Rajshahi and Cox's Bazar, among others. The exact routes, stops, frequency and available classes depend on the train and may change.
 
-### Which train class should you book?
+Trains can be a practical way to travel between major centres. On longer journeys, an air-conditioned seat may make the trip more comfortable, while overnight services can reduce the need to arrange a hotel for that night. However, do not assume that every route has a daily service or that every train offers the same facilities.
 
-The names and availability of classes vary by train. Common options can include:
+### Train classes and choosing a seat
 
-- **Shovan / Shovon Chair:** Non-air-conditioned seating classes, depending on the service.
-- **First Class or First Class Chair:** Availability and configuration depend on the train.
-- **AC Chair / Snigdha:** Air-conditioned seating options on services where offered.
-- **AC berth or sleeper accommodation:** Available on some overnight services; check the exact train and class before booking.
+Class names and availability vary by train. Options shown on particular services may include:
 
-Do not assume that every train offers every class. Review the class description, departure station, arrival station and date on the booking system before paying.
+- **Shovan or Shovon Chair:** Non-air-conditioned seating, depending on the service.
+- **First Class or First Class Chair:** Availability and seating arrangements vary.
+- **Snigdha or AC Chair:** Air-conditioned seating options on services where offered.
+- **AC berth or sleeper accommodation:** Available on selected overnight trains, not on every route.
 
-### How foreign tourists can book train tickets
+Use the class information shown for the exact train and date when booking. Check whether the ticket is for a seat or berth, and confirm the departure and arrival stations before payment.
 
-Start with the official <a href="https://eticket.railway.gov.bd/" target="_blank" rel="noopener noreferrer">Bangladesh Railway e-ticketing portal</a>. Registration and verification requirements can change, and some online steps may require a Bangladeshi mobile number or local verification. If you cannot complete registration as a foreign visitor, contact Bangladesh Railway or ask at an official station ticket counter about the current procedure for international passengers.
+### How to book train tickets
 
-For in-person booking, visit the relevant station ticket office early and bring your **original passport**. At Dhaka's Kamalapur Railway Station, ask station staff to direct you to the appropriate ticket or reservation counter for foreign passengers. Availability is not guaranteed, particularly during public holidays and busy travel periods.
+The safest starting point is the official <a href="https://eticket.railway.gov.bd/" target="_blank" rel="noopener noreferrer">Bangladesh Railway e-ticketing portal</a>. Bangladesh Railway also identifies its official ticketing channels, including the Rail Sheba app and authorised station counters. Avoid buying tickets through unknown social-media pages, personal accounts or unofficial intermediaries. The railway has warned passengers about scams involving unauthorised sellers and online ticket offers.
+
+For international visitors, online registration or identity-verification steps may not always be straightforward. Check the current instructions on the official portal. If you cannot complete the process, contact Bangladesh Railway or ask staff at an official station ticket counter about the current procedure for foreign passport holders. Do not assume that a third-party seller can solve a registration problem legitimately.
+
+For in-person enquiries, take your original passport and ask uniformed railway staff to direct you to the appropriate ticket counter. Ticket availability is not guaranteed, particularly around Eid, major public holidays and popular travel periods.
 
 Practical booking tips:
 
-1. Book as early as the official system allows, especially for popular routes and holiday dates.
-2. Enter names and travel details carefully and keep the booking confirmation accessible.
-3. Confirm the exact departure station; some routes may use stations other than the one you expect.
-4. Arrive at the station with time to locate your platform and coach.
-5. Keep your passport and ticket or booking reference available for inspection.
-6. Check for schedule changes before leaving for the station.
+1. Check the official timetable and availability before finalising your wider itinerary.
+2. Book through the official portal, the official Rail Sheba app or an authorised ticket counter.
+3. Enter passenger details exactly as requested and keep your ticket or booking reference accessible.
+4. Confirm the departure station and arrival station. Do not rely only on a route name.
+5. Arrive early enough to find the correct platform and coach.
+6. Keep your passport and ticket available for inspection.
+7. Check for service notices before leaving for the station.
+8. Do not share passwords, one-time passcodes or sensitive identity information with ticket sellers.
 
-Official information: <a href="https://railway.gov.bd/" target="_blank" rel="noopener noreferrer">Bangladesh Railway website</a>.
+Official information: <a href="https://railway.gov.bd/" target="_blank" rel="noopener noreferrer">Bangladesh Railway</a> and its <a href="https://eticket.railway.gov.bd/" target="_blank" rel="noopener noreferrer">e-ticketing portal</a>.
 
-Our destination guides can help you plan onward travel to [Dhaka](/destinations/dhaka-travel-guide/), [Sylhet](/destinations/sylhet-travel-guide/), [Srimangal](/destinations/srimangal-travel-guide/), [Chattogram hill tracts](Chattogram-hill-tracts) and [Cox's Bazar](/destinations/cox-s-bazar-travel-guide/).
+### Popular rail journeys for visitors
+
+Rail services can be useful for journeys between Dhaka and Chattogram, Sylhet, Srimangal and Cox's Bazar, subject to the current timetable and ticket availability. Check the exact train, station and travel date rather than assuming a route operates at a particular time.
+
+For destination planning, see our guides to [Dhaka](/destinations/dhaka-travel-guide/), [Chattogram](/destinations/chattogram-travel-guide/), [Sylhet](/destinations/sylhet-travel-guide/), [Srimangal](/destinations/srimangal-travel-guide/) and [Cox's Bazar](/destinations/cox-s-bazar-travel-guide/).
 
 ## Domestic flights
 
-Flying can save substantial time on longer journeys, but the total journey includes getting to the airport, check-in, security and transfers at the destination. Compare the full door-to-door time and price with rail or road travel before booking.
+Flying can save considerable time on longer journeys, particularly when you have a short visit or want to avoid a lengthy road or rail trip. Dhaka is the main hub for domestic air travel. Depending on current airline schedules, domestic services may connect the capital with destinations including Chattogram, Cox's Bazar, Sylhet, Jashore, Saidpur, Rajshahi and Barishal.
 
-Bangladesh's domestic flight network and schedules can change. Routes from Dhaka may serve destinations such as Cox's Bazar, Chattogram, Sylhet, Saidpur, Rajshahi, Jashore and Barishal, depending on the airline and current schedule.
+Routes and frequencies are not fixed. Airlines may adjust schedules, suspend routes or change departure times, so check the date-specific booking results rather than relying on an old route list.
 
-Check routes and fares directly with the airlines:
+You can check current services directly with:
+
 - <a href="https://www.biman-airlines.com/" target="_blank" rel="noopener noreferrer">Biman Bangladesh Airlines</a>
-- <a href="https://us-banglaairlines.com/domestic-destination" target="_blank" rel="noopener noreferrer">US-Bangla Airlines — domestic destinations</a>
+- <a href="https://us-banglaairlines.com/" target="_blank" rel="noopener noreferrer">US-Bangla Airlines</a>
 - <a href="https://www.airastra.com/" target="_blank" rel="noopener noreferrer">Air Astra</a>
 
-Before booking, verify baggage allowance, change and cancellation conditions, airport terminal details and the time you need to arrive. Domestic schedules may be affected by weather or operational changes, so avoid planning a tight same-day connection to an international departure.
+Before purchasing a ticket, compare the full journey rather than the flight duration alone. Include the time and cost of getting to the airport, check-in and security, baggage collection and onward transport at the destination.
 
-If you are arriving internationally through Dhaka, see our [Dhaka Airport Arrival Guide](/plan-your-trip/dhaka-airport-arrival-guide/). For beach travel, compare flights and road options in our [Cox's Bazar guide](/destinations/cox-s-bazar-travel-guide/).
+Check these details before booking:
+
+- Checked and cabin baggage allowances.
+- Name and identity-document requirements.
+- Change, cancellation and refund conditions.
+- The airport and terminal shown on your booking.
+- The airline's recommended airport arrival time.
+- Whether the flight leaves enough time for your onward connection.
+
+Weather and operational conditions can cause delays or cancellations. If you are connecting to an international flight, avoid relying on a very short domestic-to-international connection. When the international departure is important, consider travelling to Dhaka the previous day.
+
+If you are arriving internationally through Hazrat Shahjalal International Airport, read our [Dhaka Airport Arrival Guide](/plan-your-trip/dhaka-airport-arrival-guide/). For onward travel to the coast, see our [Cox's Bazar Travel Guide](/destinations/cox-s-bazar-travel-guide/).
 
 ## Intercity buses and coaches
 
-Buses are an important way to travel between cities and towns, and some routes offer air-conditioned coaches. Comfort, journey time, luggage policies and safety standards vary by operator and service.
+Buses reach many places that are not directly served by rail, and they can offer a practical alternative when train tickets are unavailable or the timetable does not suit your plans. On major routes, operators may offer both air-conditioned and non-air-conditioned services. Facilities, driving standards, comfort, luggage arrangements and journey times vary considerably.
 
-Tips for choosing a coach:
-- Book through the operator's official channel or a reputable ticketing service.
-- Confirm the departure terminal and boarding point; it may be outside the city centre.
-- Check whether the fare includes air conditioning, luggage and any service fees.
-- Choose a reputable operator and avoid overcrowded vehicles.
-- For overnight journeys, keep valuables and travel documents with you rather than in accessible luggage compartments.
-- Allow extra time for road congestion, especially when travelling into or out of Dhaka.
+A bus ticket may show a terminal or boarding point outside the area where you are staying. Confirm the exact location before booking and allow time to reach it. In large cities, traffic can make the transfer to a bus terminal lengthy.
 
-Road journeys can take much longer than a map estimate suggests. During major holidays, demand rises and congestion can be severe. If you have a fixed appointment, tour departure or flight, consider travelling the previous day.
+### Choosing and booking a bus
+
+- Use a recognised operator's own booking channel or a reputable ticketing service.
+- Check the operator, coach type, departure time and exact boarding point.
+- Confirm luggage allowances and whether any service fee is added.
+- Read the fare conditions for changes, cancellations and missed departures.
+- Prefer a reputable service with a clearly identified operator and vehicle.
+- Avoid overcrowded buses and do not travel on the roof.
+- Keep your passport, phone, money and essential medication with you rather than in luggage stored separately.
+
+Road journeys can take much longer than a simple map estimate suggests. Congestion around Dhaka, roadworks, weather, accidents and holiday traffic can cause substantial delays. For an important appointment, tour departure or flight, leave a generous buffer or travel the previous day.
+
+Some foreign travel advisories warn of road-safety and personal-security risks on public transport, particularly on overnight journeys. Review current advice from your own government and make a route-specific decision. For additional precautions, see our [Bangladesh Travel Safety Guide](/bangladesh-travel-safety/).
 
 ## River transport and passenger launches
 
-Bangladesh's rivers are central to local transport, particularly in the southern delta. Passenger launches operate on selected routes from terminals such as Sadarghat in Dhaka to destinations including Barishal and other river towns. Routes, departure times and vessel types vary, so check the current service before making plans.
+Rivers are an important part of Bangladesh's geography and transport network. Passenger launches and ferries operate on selected routes, particularly in the southern delta. Dhaka's Sadarghat terminal is a major departure point for river journeys, including services towards Barishal and other river destinations. Routes, operators, vessel types and departure schedules vary.
 
-For an overnight journey, a private cabin may provide more privacy and space than shared seating. Confirm exactly what is included, how the cabin is secured and how boarding works. Buy tickets from the operator or an authorized ticket office, and be wary of unofficial touts.
+An overnight launch can be an interesting way to travel, and some services offer private cabins as well as shared seating. However, do not choose a vessel based only on photographs or the promise of a comfortable cabin. Confirm the operator, route, departure time, ticket and boarding point directly.
 
-For a safer trip:
-- Check current departure information directly with the operator or terminal.
+### Practical advice for launch journeys
+
+- Buy tickets from the operator or an authorised ticket office and keep the receipt.
+- Confirm the destination and departure terminal; similar route names can cause confusion.
 - Arrive early enough to identify the correct vessel and boarding point.
-- Keep your passport, phone, money and other valuables secure.
+- Ask where your cabin or seat is and how boarding is organised.
+- Keep your passport, phone, cash and valuables secure.
 - Follow crew instructions and use designated boarding areas.
-- Do not travel on an overloaded vessel or ignore safety directions.
-- Expect limited mobile coverage on some stretches of river; download maps and save key details before departure.
+- Check that life-saving equipment is available and accessible.
+- Do not board a vessel that appears dangerously overcrowded or unseaworthy.
+- Avoid travelling on open decks in severe weather and follow any instruction to move to a safer area.
+- Save your destination address and essential information offline in case mobile coverage is weak.
 
-River services can be affected by weather, river conditions and operational changes. Do not assume that a service runs daily or that a timetable found online is current.
+River services may be affected by fog, storms, strong currents, water levels and operational changes. A timetable found on an old website or social-media post may no longer be accurate. Check with the operator or terminal close to the travel date.
+
+For general information about inland water transport, visit the <a href="https://biwta.gov.bd/" target="_blank" rel="noopener noreferrer">Bangladesh Inland Water Transport Authority (BIWTA)</a>. Official information does not replace checking the condition and safety arrangements of the specific vessel you plan to board.
+
+The river terminals and routes can also be part of a wider destination journey. If you are planning a visit to the mangrove forest, read our [Sundarbans Travel Guide](/destinations/sundarbans-travel-guide/) and confirm boat arrangements with an established tour operator.
 
 ## Dhaka Metro Rail
 
-Dhaka Metro Rail's MRT Line 6 is useful for journeys along its operating corridor, connecting northern parts of the city with areas farther south, including Motijheel. It can be faster and more predictable than road transport when both ends of your journey are near stations. It will not serve every neighbourhood, so you may need a rickshaw, taxi or rideshare for the first or last part of the trip.
+Dhaka Metro Rail's MRT Line 6 is useful for journeys along its operating corridor, linking Uttara in the north with areas farther south, including Farmgate and Motijheel. For journeys that begin and end near stations, the metro can be more predictable than travelling the same distance by road during heavy congestion.
 
-Check current operating hours, station access, fares, ticket options and service notices before travelling. These details may change. Follow station rules, queue at ticket machines or counters, and allow time for security and entry procedures during busy periods.
+It does not serve every neighbourhood or attraction. You may need a rickshaw, taxi or rideshare for the first or last part of your journey. Check the station locations against your actual destination before choosing the metro.
 
-Official information is available through the <a href="https://dtca.gov.bd/" target="_blank" rel="noopener noreferrer">Dhaka Transport Coordination Authority</a>. For a city-specific overview, see our [Dhaka travel guide](/destinations/dhaka-travel-guide/).
+### Using the metro as a visitor
+
+- Check the latest operating hours and service notices before travelling.
+- Confirm the station you need and the best exit for your destination.
+- Check current fares and ticketing options through official information.
+- Allow time for station entry, ticket purchase and security procedures.
+- Follow station signs and staff instructions.
+- Keep your ticket or travel credential available as required.
+- Be especially attentive to your belongings in crowded stations and trains.
+
+Operating hours, fares, ticketing arrangements and service availability can change. Do not rely on an old timetable or assume the last train will operate at the same time every day.
+
+For updates, check the <a href="https://dmtcl.gov.bd/" target="_blank" rel="noopener noreferrer">Dhaka Mass Transit Company Limited (DMTCL)</a> and the <a href="https://dtca.gov.bd/" target="_blank" rel="noopener noreferrer">Dhaka Transport Coordination Authority (DTCA)</a>. Our [Dhaka Travel Guide](/destinations/dhaka-travel-guide/) provides more city-specific information.
 
 ## Rideshares, taxis and local transport
 
+For short journeys within cities, visitors can choose from app-based rides, taxis, CNG auto-rickshaws, cycle rickshaws and local buses. The best option depends on the neighbourhood, distance, traffic and time of day.
+
 ### App-based rideshares
 
-App-based services such as Uber operate in parts of Bangladesh, with availability depending on the city, location and time. Check the app before relying on a service for a specific journey.
+Services such as Uber operate in parts of Bangladesh, but coverage and vehicle options vary by city and location. Check the app for availability before relying on it for a particular journey. A local SIM or working data connection can make booking and communicating with a driver easier; see our [SIM Cards and eSIMs Guide](/plan-your-trip/sim-cards-and-esims/).
 
-- Confirm the pickup point and destination in the app before starting.
-- Match the vehicle and driver details to the booking.
-- Use the in-app fare estimate and payment options where available.
-- Share trip details with someone you trust if that makes you more comfortable.
-- Avoid accepting unsolicited offers from people claiming to be your booked driver.
+For a safer pickup:
 
-A working mobile connection makes rideshare apps easier to use. Read our [SIM Cards & eSIMs guide](/plan-your-trip/sim-cards-and-esims/) for connectivity options.
+- Confirm the vehicle registration, make and model against the app.
+- Check the driver's details and photograph before getting in.
+- Wait in a well-lit, reasonably busy pickup location where possible.
+- Make sure the driver has the correct destination.
+- Do not accept a ride from someone who approaches you and claims to be your booked driver without verifying the booking.
+- Use the app's trip-sharing or safety features where available.
+- Check the available payment methods; do not assume every driver accepts cards or digital payment.
 
-### Taxis and auto-rickshaws
+### Taxis
 
-Taxis and auto-rickshaws can be useful where app-based rides are unavailable. Confirm the fare or agree on how the meter will be used before the journey begins. If you are unsure about a price, ask your hotel or host what a reasonable fare range might be.
-
-### Cycle rickshaws
-
-Cycle rickshaws are common for short journeys in many neighbourhoods, but they are not suitable for every road or long-distance trip. Agree on the fare before you depart, carry smaller banknotes where possible, and avoid riding on major roads where traffic conditions make it unsafe.
-
-Read our [Money and Currency Guide](/plan-your-trip/money-and-currency/) for practical advice on carrying cash and paying for everyday services.
+Taxis may be available at airports, hotels and in some city areas. Where possible, use a recognised taxi service or arrange a car through your accommodation. Confirm the fare, meter arrangement or booking price before starting. If you are arriving at an airport, read our [Dhaka Airport Arrival Guide](/plan-your-trip/dhaka-airport-arrival-guide/) for onward-transfer planning.
 
 ### CNG auto-rickshaws
 
-Three-wheeled compressed natural gas (CNG) auto-rickshaws are common in many areas. Fares may be negotiated or governed by local arrangements, so agree on the price and destination before starting. Traffic, weather and local restrictions can affect journey time.
+CNG auto-rickshaws are three-wheeled motor vehicles commonly used for local journeys. Some fares are negotiated, while arrangements can vary by location. Agree on the destination and fare before departure if the price is not being set through a clear meter or app booking.
+
+Use extra caution in heavy traffic and avoid getting into a vehicle that appears overloaded or poorly maintained. For longer or unfamiliar journeys, a reputable car service may be a more comfortable option.
+
+### Cycle rickshaws
+
+Cycle rickshaws are common for short trips in many neighbourhoods. They can be useful on local roads where motor vehicles are moving slowly, but they are not suitable for every route and offer little protection in a collision.
+
+Agree on the fare before setting off. Avoid using cycle rickshaws on major roads or in conditions where surrounding traffic makes the journey unsafe. Carry small banknotes for short local trips; our [Money and Currency Guide](/plan-your-trip/money-and-currency/) explains practical ways to manage cash.
+
+### Local buses
+
+City buses can be inexpensive, but routes, stops and boarding arrangements may be difficult for a first-time visitor to understand. Vehicles can be crowded, and service quality varies. If you use a local bus, confirm the route with a reliable local source, keep valuables secure and avoid boarding a vehicle that is dangerously overcrowded.
+
+## Hiring a private car with a driver
+
+For some visitors, especially those travelling with family, carrying luggage or visiting several places in one day, a private car with a professional driver can be the most convenient road option. It can also reduce the difficulty of negotiating unfamiliar routes and arranging multiple local rides.
+
+Arrange the service through a reputable company, established tour operator or accommodation provider. Before confirming, ask:
+
+- What vehicle type is included?
+- Is the driver included in the quoted price?
+- Are fuel, tolls, parking and driver accommodation included?
+- How many hours or kilometres are covered?
+- What happens if the journey takes longer than expected?
+- Is the vehicle insured and properly maintained?
+- Can the provider confirm the driver's identity and contact details?
+
+Get the agreed itinerary and total price in writing. Do not assume a quoted daily rate includes every expense.
 
 ## Driving yourself in Bangladesh
 
-Self-driving is not the easiest option for many first-time visitors. Traffic can be dense, road behaviour may feel unfamiliar, and driving rules, licensing requirements and insurance conditions must be understood before renting a vehicle. If you want a private road journey, hiring a car with a professional driver through a reputable provider or your accommodation may be less stressful.
+Self-driving is generally challenging for visitors who are unfamiliar with local traffic conditions. Roads can be busy, traffic behaviour may feel unpredictable, and driving standards vary. Parking, navigation, road signs and congestion can add further complications.
 
-Do not drive unless you have the correct legal authorization and insurance for Bangladesh. Avoid riding a motorcycle or scooter without the appropriate licence, protective equipment and experience with local traffic.
+If you intend to drive, confirm the current Bangladeshi licensing requirements, whether an International Driving Permit is required for your circumstances, and whether your rental agreement and insurance cover you. Obtain the necessary documents before driving. Do not assume that a foreign driving licence alone is sufficient.
 
-## Transport safety and planning tips
+Motorcycles and scooters require particular caution. Do not ride without the correct licence, suitable insurance, a properly fitted helmet and experience handling local traffic. Check your travel-insurance policy carefully: some policies exclude motorcycle use or impose engine-size and helmet conditions.
 
-- **Keep essential items with you.** Carry your passport or an appropriate secure copy, ticket details, phone and payment method where you can access them safely.
-- **Use official booking channels.** Confirm train, flight, coach and launch details before paying.
-- **Allow a time buffer.** Traffic and service disruptions can make journey times unpredictable.
-- **Check the weather.** Heavy rain, flooding, fog and storms may affect roads, ferries and flights.
-- **Keep valuables discreet.** Avoid displaying cash, phones or expensive equipment unnecessarily in crowded terminals.
-- **Use seat belts where fitted.** Avoid overcrowded vehicles and never feel obliged to board a vessel or vehicle that appears unsafe.
-- **Plan for weak connectivity.** Save booking references, accommodation addresses and offline maps before leaving.
-- **Ask for help from official staff.** At stations, airports and terminals, use information desks or uniformed staff rather than unsolicited intermediaries.
+For most first-time visitors, a reputable car-and-driver arrangement is a less stressful option than self-driving.
 
-For wider advice on personal security and common travel risks, read our [Bangladesh Travel Safety Guide](/bangladesh-travel-safety/). If you are still planning your itinerary, start with our [Plan Your Trip guide](/plan-your-trip/).
+## Transport safety: what visitors should know
+
+Transport safety deserves careful consideration. Government travel advisories for Bangladesh identify risks involving road accidents, driving standards, overcrowding, theft and some public-transport services. Conditions differ by route and operator, so do not treat every journey as equally risky. Check current official advice and use judgement when choosing how and when to travel.
+
+Practical precautions include:
+
+- **Avoid unnecessary road travel after dark.** Road conditions, visibility and driving behaviour can make night journeys more difficult.
+- **Choose reputable operators.** Use identifiable transport companies and official ticketing channels rather than informal sellers.
+- **Do not board overcrowded vehicles or vessels.** Wait for a safer option if a bus, launch or ferry appears overloaded.
+- **Use seat belts where provided.** Wear a properly fitted helmet on any motorcycle journey, and consider avoiding motorcycle taxis if you are not comfortable with the risks.
+- **Keep valuables secure.** Keep your passport, phone, money and essential medication with you.
+- **Verify rideshare details.** Match the driver and vehicle to the app before entering.
+- **Be cautious at terminals.** Confirm the correct platform, gate, vessel or boarding point with official staff.
+- **Allow extra time.** Traffic, weather, protests, public holidays and operational disruptions can affect services.
+- **Check local conditions.** Heavy rain, flooding, fog and storms can disrupt road, rail, air and river travel.
+- **Keep important details offline.** Save your accommodation address, ticket details, emergency contacts and maps before leaving.
+
+Avoid demonstrations and large gatherings, which can cause sudden road closures and transport disruption. If unrest or a major incident is reported along your route, follow local authorities' instructions and your government's current travel advice.
+
+For broader information about regional conditions, crime prevention and emergency contacts, read our [Bangladesh Travel Safety Guide](/bangladesh-travel-safety/).
+
+## Planning journeys between popular destinations
+
+Transport choices depend on the route and current services. Use these destination guides to plan the places you want to visit, then check the available trains, flights, coaches or local transfers for your dates.
+
+- [Dhaka Travel Guide](/destinations/dhaka-travel-guide/) — city transport, neighbourhoods and arrival planning.
+- [Chattogram Travel Guide](/destinations/chattogram-travel-guide/) — reaching and exploring the port city.
+- [Chattogram Hill Tracts Travel Guide](/destinations/chattogram-hill-tracts/) — check current access rules and security advice before planning travel.
+- [Cox's Bazar Travel Guide](/destinations/cox-s-bazar-travel-guide/) — compare flight and road options for the coast.
+- [Sylhet Travel Guide](/destinations/sylhet-travel-guide/) — plan the journey to the tea-growing region.
+- [Srimangal Travel Guide](/destinations/srimangal-travel-guide/) — consider rail and road options for the tea gardens.
+- [Sundarbans Travel Guide](/destinations/sundarbans-travel-guide/) — understand the onward journey and boat arrangements.
+
+The Hill Tracts require particular care: check current government travel advice, local restrictions and any permit requirements before making arrangements. Do not assume that a route or destination is accessible simply because transport is available.
 
 ## Frequently asked questions
 
-### Is train travel a good option for tourists in Bangladesh?
+### What is the best way to travel between cities in Bangladesh?
 
-It can be a comfortable and practical option on routes served by suitable trains. Book through official channels, check the class and station details carefully, and allow time for possible delays.
+There is no single best option for every route. Trains can be practical on established rail corridors, buses reach many destinations, and domestic flights can save time on longer journeys. Compare the current timetable, total journey time, fare, comfort and safety considerations before choosing.
 
 ### Can foreign tourists book Bangladesh train tickets online?
 
-Start with the official e-ticketing portal, but be aware that registration or verification may require a Bangladeshi mobile number or other local steps. If you cannot complete the process, ask Bangladesh Railway or an official station counter about the current procedure for foreign passengers.
+Start with the official Bangladesh Railway e-ticketing portal and follow its current registration and identity-verification instructions. If you cannot complete the process as a foreign passport holder, contact Bangladesh Railway or ask at an official station counter about the current procedure. Avoid unofficial social-media sellers and never share your password or one-time passcode.
+
+### Are trains in Bangladesh comfortable?
+
+Comfort depends on the train, class, route and condition of the service. Air-conditioned seating may be preferable for longer journeys, while some overnight trains offer berth accommodation. Check the exact class and facilities shown for your train before booking.
 
 ### Is Uber available in Bangladesh?
 
-Uber is available in some areas, but service coverage and vehicle options vary by city and time. Check the app for current availability at your pickup location.
+Uber operates in parts of Bangladesh, but availability and vehicle options vary by location and time. Check the app for your pickup point and verify the driver and vehicle before boarding.
 
-### Is Dhaka Metro Rail useful for visitors?
+### Does Dhaka have a metro system?
 
-Yes, if the origin and destination are near stations on the operating line. It can help avoid road congestion, but you may need another transport option to reach stations or continue from them.
+Yes. MRT Line 6 serves a corridor between Uttara and Motijheel, with stations along the route. It is useful when your journey begins and ends near operating stations. Check current operating hours, fares and service notices through official sources.
 
-### Should I take a domestic flight or a train?
+### Is it better to fly or take a train to Cox's Bazar?
 
-Compare total travel time, fare, schedule, luggage rules and your onward plans. Flights can save time over long distances, while trains may be more convenient or economical on some routes. Schedules and prices change, so check current options before deciding.
+It depends on your budget, schedule and preferred travel experience. A flight can reduce travel time, while rail or road travel may suit travellers with more time or different departure preferences. Compare current services and include airport transfers or station transfers in your calculation.
 
-### Is river travel safe?
+### Are overnight buses and launches recommended?
 
-Safety depends on the vessel, weather, route and operating conditions. Use reputable services, follow crew instructions, avoid overloaded vessels and check current conditions before departure.
+They may be convenient for some routes, but conditions and safety standards vary. Review current travel advice, choose a reputable operator, keep valuables with you and avoid overcrowded or poorly maintained vehicles and vessels. If you are uncomfortable with an overnight journey, consider travelling during daylight or using another mode.
 
-## Official transport links
+### Should I hire a car and driver?
 
-- <a href="https://railway.gov.bd/" target="_blank" rel="noopener noreferrer">Bangladesh Railway</a>
-- <a href="https://eticket.railway.gov.bd/" target="_blank" rel="noopener noreferrer">Bangladesh Railway e-ticketing portal</a>
-- <a href="https://dtca.gov.bd/" target="_blank" rel="noopener noreferrer">Dhaka Transport Coordination Authority</a>
-- <a href="https://www.biman-airlines.com/" target="_blank" rel="noopener noreferrer">Biman Bangladesh Airlines</a>
-- <a href="https://us-banglaairlines.com/domestic-destination" target="_blank" rel="noopener noreferrer">US-Bangla Airlines domestic destinations</a>
-- <a href="https://www.airastra.com/" target="_blank" rel="noopener noreferrer">Air Astra</a>
+A private car with a professional driver can be convenient for multi-stop trips, families and visitors unfamiliar with local roads. Use a reputable provider and confirm the vehicle, driver, inclusions, insurance and total price before departure.
+
+### How much extra time should I allow for transport?
+
+There is no reliable universal buffer because traffic and service conditions vary. Allow generous extra time for airport connections, tours and important appointments. For a critical international flight, avoid relying on a long road journey immediately before departure.
+
+## Official transport resources
+
+Use these sources to check current services and booking information:
+
+- <a href="https://railway.gov.bd/" target="_blank" rel="noopener noreferrer">Bangladesh Railway</a> — railway notices and official information.
+- <a href="https://eticket.railway.gov.bd/" target="_blank" rel="noopener noreferrer">Bangladesh Railway e-ticketing portal</a> — online train ticket booking.
+- <a href="https://dmtcl.gov.bd/" target="_blank" rel="noopener noreferrer">Dhaka Mass Transit Company Limited</a> — Dhaka Metro Rail information and notices.
+- <a href="https://dtca.gov.bd/" target="_blank" rel="noopener noreferrer">Dhaka Transport Coordination Authority</a> — transport planning and coordination information.
+- <a href="https://biwta.gov.bd/" target="_blank" rel="noopener noreferrer">Bangladesh Inland Water Transport Authority</a> — inland water transport authority information.
+- <a href="https://www.biman-airlines.com/" target="_blank" rel="noopener noreferrer">Biman Bangladesh Airlines</a> — flight schedules and booking.
+- <a href="https://us-banglaairlines.com/" target="_blank" rel="noopener noreferrer">US-Bangla Airlines</a> — flight schedules and booking.
+- <a href="https://www.airastra.com/" target="_blank" rel="noopener noreferrer">Air Astra</a> — flight schedules and booking.
+- <a href="https://www.gov.uk/foreign-travel-advice/bangladesh/safety-and-security" target="_blank" rel="noopener noreferrer">UK Foreign, Commonwealth & Development Office: Bangladesh safety advice</a> — transport and personal-security considerations.
+- <a href="https://travel.gc.ca/destinations/bangladesh" target="_blank" rel="noopener noreferrer">Government of Canada: Bangladesh travel advice</a> — road and public-transport safety information.
+- <a href="https://travel.state.gov/en/international-travel/travel-advisories/bangladesh.html" target="_blank" rel="noopener noreferrer">US Department of State: Bangladesh travel advisory</a> — current travel and transport-related advice.
+
+Official portals are useful starting points, but they may not show every operator or provide real-time information for every journey. Confirm details with the service provider before travelling.
 
 ## Before you travel: transport checklist
 
-- [ ] Compare transport options and check current schedules.
-- [ ] Book popular trains, flights and holiday-period journeys early where possible.
+- [ ] Compare train, flight, bus and river options for each major journey.
+- [ ] Check the current timetable, route and ticket availability.
+- [ ] Book through an official or recognised channel.
+- [ ] Confirm the exact departure station, terminal, airport or pickup point.
+- [ ] Check baggage allowances and ticket change or cancellation rules.
 - [ ] Save tickets, booking references and accommodation addresses offline.
-- [ ] Confirm the correct departure station, terminal or pickup point.
-- [ ] Keep your phone charged and arrange mobile data or offline navigation.
-- [ ] Allow extra time for traffic, weather and delays.
-- [ ] Keep valuables secure and use official booking or ticket counters.
+- [ ] Keep your passport, phone, money and essential medication secure.
+- [ ] Arrange mobile data or download offline maps.
+- [ ] Allow extra time for traffic, weather and possible service disruption.
+- [ ] Check current government travel advice before travelling to sensitive or restricted areas.
 
-For related planning advice, continue to our [Dhaka Airport Arrival Guide](/plan-your-trip/dhaka-airport-arrival-guide/), [SIM Cards & eSIMs guide](/plan-your-trip/sim-cards-and-esims/), [Money and Currency Guide](/plan-your-trip/money-and-currency/) and [Bangladesh Travel Safety Guide](/bangladesh-travel-safety/).
+For the rest of your preparations, continue to our [Dhaka Airport Arrival Guide](/plan-your-trip/dhaka-airport-arrival-guide/), [SIM Cards and eSIMs Guide](/plan-your-trip/sim-cards-and-esims/), [Money and Currency Guide](/plan-your-trip/money-and-currency/), [Bangladesh Travel Safety Guide](/bangladesh-travel-safety/) and [Plan Your Trip hub](/plan-your-trip/).
+
+**Important:** Bangladesh Travel Guide is an independent travel-information publication and is not affiliated with or endorsed by the Government of Bangladesh or any transport operator. Transport services, timetables, fares, regulations and safety conditions can change. Always confirm important details with the relevant operator or authority before departure.
