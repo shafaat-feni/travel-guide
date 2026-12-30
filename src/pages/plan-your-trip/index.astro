@@ -320,7 +320,7 @@ const breadcrumbs = [
             category={guide.data.category}
             image={guide.data.featuredImage}
             imageAlt={guide.data.featuredImageAlt}
-            updatedDate={guide.data.updatedDate}
+			updatedDate={guide.data.updatedDate ?? guide.data.publishDate}
           />
         ))}
       </div>
