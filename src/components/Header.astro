@@ -51,16 +51,16 @@ const isPlanTripActive = currentPath.startsWith('/plan-your-trip');
                 Cox's Bazar
               </a>
             </li>
+			<li role="none">
+              <a href="/destinations/saint-martins-island-travel-guide/" class={`dropdown-link ${isActive('/destinations/saint-martins-island-travel-guide/') ? 'active' : ''}`} role="menuitem">
+                Saint Martin's Island
+              </a>
+            </li>
             <li role="none">
               <a href="/destinations/sundarbans-travel-guide/" class={`dropdown-link ${isActive('/destinations/sundarbans-travel-guide/') ? 'active' : ''}`} role="menuitem">
                 Sundarbans
               </a>
-            </li>
-            <li role="none">
-              <a href="/destinations/chattogram-hill-tracts/" class={`dropdown-link ${isActive('/destinations/chattogram-hill-tracts/') ? 'active' : ''}`} role="menuitem">
-                Chattogram Hill Tracts
-              </a>
-            </li>
+			 </li>
             <li role="none">
               <a href="/destinations/dhaka-travel-guide/" class={`dropdown-link ${isActive('/destinations/dhaka-travel-guide/') ? 'active' : ''}`} role="menuitem">
                 Dhaka
@@ -79,6 +79,11 @@ const isPlanTripActive = currentPath.startsWith('/plan-your-trip');
             <li role="none">
               <a href="/destinations/chattogram-travel-guide/" class={`dropdown-link ${isActive('/destinations/chattogram-travel-guide/') ? 'active' : ''}`} role="menuitem">
                 Chattogram
+              </a>
+            </li>
+			<li role="none">
+              <a href="/destinations/chattogram-hill-tracts/" class={`dropdown-link ${isActive('/destinations/chattogram-hill-tracts/') ? 'active' : ''}`} role="menuitem">
+                Chattogram Hill Tracts
               </a>
             </li>
             <li role="none">
@@ -126,6 +131,11 @@ const isPlanTripActive = currentPath.startsWith('/plan-your-trip');
             <li role="none">
               <a href="/plan-your-trip/best-time-to-visit/" class={`dropdown-link ${isActive('/plan-your-trip/best-time-to-visit/') ? 'active' : ''}`} role="menuitem">
                 Best Time to Visit
+              </a>
+            </li>
+			<li role="none">
+              <a href="/plan-your-trip/accommodation-in-bangladesh/" class={`dropdown-link ${isActive('/plan-your-trip/accommodation-in-bangladesh/') ? 'active' : ''}`} role="menuitem">
+                Accommodation
               </a>
             </li>
             <li role="none">
@@ -215,13 +225,14 @@ const isPlanTripActive = currentPath.startsWith('/plan-your-trip');
         </div>
         <ul class="mobile-submenu">
           <li><a href="/destinations/cox-s-bazar-travel-guide/" class={`mobile-sublink ${isActive('/destinations/cox-s-bazar-travel-guide/') ? 'active' : ''}`}>Cox's Bazar</a></li>
-          <li><a href="/destinations/sundarbans-travel-guide/" class={`mobile-sublink ${isActive('/destinations/sundarbans-travel-guide/') ? 'active' : ''}`}>Sundarbans</a></li>
-          <li><a href="/destinations/chattogram-hill-tracts/" class={`mobile-sublink ${isActive('/destinations/chattogram-hill-tracts/') ? 'active' : ''}`}>Chattogram Hill Tracts</a></li>
-          <li><a href="/destinations/dhaka-travel-guide/" class={`mobile-sublink ${isActive('/destinations/dhaka-travel-guide/') ? 'active' : ''}`}>Dhaka</a></li>
+          <li><a href="/destinations/saint-martins-island-travel-guide/" class={`mobile-sublink ${isActive('/destinations/saint-martins-island-travel-guide/') ? 'active' : ''}`}>Saint Martin's Island</a></li>
+		  <li><a href="/destinations/sundarbans-travel-guide/" class={`mobile-sublink ${isActive('/destinations/sundarbans-travel-guide/') ? 'active' : ''}`}>Sundarbans</a></li>
+		  <li><a href="/destinations/dhaka-travel-guide/" class={`mobile-sublink ${isActive('/destinations/dhaka-travel-guide/') ? 'active' : ''}`}>Dhaka</a></li>
           <li><a href="/destinations/sylhet-travel-guide/" class={`mobile-sublink ${isActive('/destinations/sylhet-travel-guide/') ? 'active' : ''}`}>Sylhet</a></li>
           <li><a href="/destinations/srimangal-travel-guide/" class={`mobile-sublink ${isActive('/destinations/srimangal-travel-guide/') ? 'active' : ''}`}>Srimangal</a></li>
           <li><a href="/destinations/chattogram-travel-guide/" class={`mobile-sublink ${isActive('/destinations/chattogram-travel-guide/') ? 'active' : ''}`}>Chattogram</a></li>
-          <li><a href="/destinations/bangladesh-historical-places/" class={`mobile-sublink ${isActive('/destinations/bangladesh-historical-places/') ? 'active' : ''}`}>Historical sites</a></li>
+          <li><a href="/destinations/chattogram-hill-tracts/" class={`mobile-sublink ${isActive('/destinations/chattogram-hill-tracts/') ? 'active' : ''}`}>Chattogram Hill Tracts</a></li>
+		  <li><a href="/destinations/bangladesh-historical-places/" class={`mobile-sublink ${isActive('/destinations/bangladesh-historical-places/') ? 'active' : ''}`}>Historical sites</a></li>
         </ul>
       </li>
 
@@ -246,6 +257,7 @@ const isPlanTripActive = currentPath.startsWith('/plan-your-trip');
           <li><a href="/plan-your-trip/bangladesh-visa/" class={`mobile-sublink ${isActive('/plan-your-trip/bangladesh-visa/') ? 'active' : ''}`}>Visa & Entry Rules</a></li>
           <li><a href="/plan-your-trip/dhaka-airport-arrival-guide/" class={`mobile-sublink ${isActive('/plan-your-trip/dhaka-airport-arrival-guide/') ? 'active' : ''}`}>Airport Arrival (DAC)</a></li>
           <li><a href="/plan-your-trip/best-time-to-visit/" class={`mobile-sublink ${isActive('/plan-your-trip/best-time-to-visit/') ? 'active' : ''}`}>Best Time to Visit</a></li>
+          <li><a href="/plan-your-trip/accommodation-in-bangladesh/" class={`mobile-sublink ${isActive('/plan-your-trip/accommodation-in-bangladesh/') ? 'active' : ''}`}>Best Time to Visit</a></li>
           <li><a href="/plan-your-trip/money-and-currency/" class={`mobile-sublink ${isActive('/plan-your-trip/money-and-currency/') ? 'active' : ''}`}>Money & ATMs</a></li>
           <li><a href="/plan-your-trip/sim-cards-and-esims/" class={`mobile-sublink ${isActive('/plan-your-trip/sim-cards-and-esims/') ? 'active' : ''}`}>SIM Cards & eSIMs</a></li>
           <li><a href="/plan-your-trip/transport-in-bangladesh/" class={`mobile-sublink ${isActive('/plan-your-trip/transport-in-bangladesh/') ? 'active' : ''}`}>Transportation</a></li>

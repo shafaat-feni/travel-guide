@@ -1,178 +1,263 @@
 ---
-title: "Chattogram (Chittagong) Travel Guide: City Sights, History & Practical Tips"
-description: "Plan a visit to Chattogram, also widely known internationally as Chattogram. Discover city attractions, museums, historic landmarks, local transport, accommodation areas and practical advice."
+title: "Chattogram (Chittagong) Travel Guide: Things to Do, Attractions & Tips"
+description: "Plan a visit to Chattogram, also searched for as Chittagong. Explore city attractions, museums, Patenga Beach, Foy's Lake, transport, hotels and practical travel tips."
 publishDate: 2026-10-25
+updatedDate: 2026-12-31
 draft: false
 category: "Destinations"
 region: "Southeastern Bangladesh (Chattogram District)"
 bestTimeToVisit: "November to February"
 featuredImage: "/images/destinations/chattogram-city.webp"
-featuredImageAlt: "View across Chattogram city toward its busy lifestyle and urban landscape"
+featuredImageAlt: "View across Chattogram city toward its busy urban landscape and surrounding hills"
 sources:
+  - title: "Bangladesh Gazette: English spelling correction of five district names"
+    url: "https://www.dpp.gov.bd/upload_file/gazettes/26175_59471.pdf"
+    publisher: "Government of Bangladesh"
+    accessedDate: "2026-12-31"
   - title: "Chattogram District Administration: Tourist Spots"
     url: "https://chattogram.gov.bd/en/site/view/tourist_spot"
     publisher: "Government of Bangladesh"
-    accessedDate: "2026-10-25"
-  - title: "Bangladesh Tourism Board: Beautiful Bangladesh"
-    url: "https://beautifulbangladesh.gov.bd/"
+    accessedDate: "2026-12-31"
+  - title: "Ethnological Museum: Winter Schedule"
+    url: "https://ethnologicalmuseum.chittagong.gov.bd/pages/notices/6abcf58d87c9d135162c840f"
     publisher: "Government of Bangladesh"
-    accessedDate: "2026-10-25"
-  - title: "Commonwealth War Graves Commission"
-    url: "https://www.cwgc.org/"
+    accessedDate: "2026-12-31"
+  - title: "Shah Amanat International Airport"
+    url: "https://ops.caab.gov.bd/index.php/group-menu-content/12/96"
+    publisher: "Civil Aviation Authority of Bangladesh"
+    accessedDate: "2026-12-31"
+  - title: "Foy's Lake Concord"
+    url: "https://foyslake.com/"
+    publisher: "Foy's Lake Concord"
+    accessedDate: "2026-12-31"
+  - title: "Why are there war graves in Bangladesh?"
+    url: "https://www.cwgc.org/media/4i1jc1yl/bangladesh-chittagong-school-visit-resource-v3.pdf"
     publisher: "Commonwealth War Graves Commission"
-    accessedDate: "2026-10-25"
-seoTitle: "Chattogram (Chittagong) Travel Guide: Things to Do & Tips"
-seoDescription: "Explore Chattogram, Bangladesh—also called Chattogram. Find city attractions, museums, historic sites, transport advice, where to stay and practical visitor tips."
+    accessedDate: "2026-12-31"
+  - title: "Nature, heritage make Ctg promising tourism destination"
+    url: "https://www.bssnews.net/tourism/429108"
+    publisher: "Bangladesh Sangbad Sangstha"
+    accessedDate: "2026-12-31"
+seoTitle: "Chattogram (Chittagong) Travel Guide: Attractions & Things to Do"
+seoDescription: "Explore Chattogram, Bangladesh—also known as Chittagong. Find the best city attractions, Patenga Beach, Foy's Lake, museums, transport options, where to stay and practical travel advice."
 ---
 
-**Chattogram**, also widely known internationally by its former English name **Chittagong**, is a major port city in southeastern Bangladesh. It is an important commercial centre with a long maritime history, busy markets, religious landmarks, museums and pockets of green space among its built-up neighbourhoods.
+**Chattogram**, officially written that way in Bangladesh, is still widely searched and listed internationally as **Chittagong**. It is the country's principal seaport and a major commercial city in the southeast, set around the Karnaphuli River and close to the Bay of Bengal. Its character is a mix of busy port activity, historic neighbourhoods, religious landmarks, museums and green hills.
 
-Travellers may see either spelling on airline tickets, booking platforms, railway information and older travel references. When searching for transport or accommodation, try both **Chattogram** and **Chittagong** to find the widest range of results. This guide focuses on the city itself: its urban attractions, local transport, accommodation and practical planning. It does not cover nearby regions as separate destinations.
+If you are looking for hotels, flights, tours or transport, search using both **Chattogram** and **Chittagong**. Many international booking platforms, older guidebooks and travel listings continue to use the familiar older spelling. Both names refer to the same city; the airport is Shah Amanat International Airport (IATA code: **CGP**).
 
-## Best Things to Do in Chattogram
+This guide focuses on the city of Chattogram itself. The Chittagong Hill Tracts are a separate destination, with different landscapes, travel arrangements and local considerations. See our [Chattogram Hill Tracts guide](/destinations/chattogram-hill-tracts/) if you are planning to visit the hill districts.
+
+## Chattogram or Chittagong? Which name should you use?
+
+Bangladesh officially corrected the English spelling of the district name from **Chittagong** to **Chattogram** in 2018, aligning it more closely with the Bengali pronunciation. Government and many local institutions now use Chattogram, but the older spelling remains common in international search results and commercial travel databases.
+
+For practical planning:
+
+- Search **Chattogram** on official Bangladesh government, airport and local information websites.
+- Also search **Chittagong** on international hotel, flight and tour-booking platforms if the first search returns few results.
+- Use both spellings when comparing hotel locations, transport tickets and reviews.
+- Look for **CGP** when identifying flights to Shah Amanat International Airport.
+- Do not confuse Chittagong/Chattogram city with the Chittagong Hill Tracts, which is a separate region.
+
+The guide uses “Chattogram” as the current city name and “Chittagong” where it helps travellers recognise older listings and common search terms.
+
+## Best things to do in Chattogram
+
+Chattogram is a large working city rather than a compact sightseeing destination. Attractions are spread across different neighbourhoods, so plan visits by area and allow extra time for traffic.
 
 ### 1. Visit the Chattogram Ethnological Museum
 
-Located in the Agrabad area, the Ethnological Museum introduces visitors to the cultures, traditions and ways of life of different communities in Bangladesh. It is a useful stop for travellers who want context for the country's cultural diversity rather than only visiting outdoor attractions.
+The Chattogram Ethnological Museum is one of the city's most worthwhile cultural stops. Located in Agrabad, the Ethnological Museum introduces visitors to the lifestyles, traditions, clothing, crafts and cultural heritage of different communities in Bangladesh. It offers useful context for understanding the country's cultural diversity.
 
-Check opening days, hours, entry arrangements and photography rules before visiting, as these details can change. Allow time to reach Agrabad in city traffic, and check whether the museum will be open on your planned day.
+Opening schedules vary by season and may change around public holidays. The museum published a winter timetable for October 2026 to March 2027, but check its latest notice before travelling. Allow time for city traffic and confirm photography rules and entry arrangements at the museum.
+
+Official information: <a href="https://ethnologicalmuseum.chittagong.gov.bd/" target="_blank" rel="noopener noreferrer">Chattogram Ethnological Museum</a>.
 
 ### 2. Pay your respects at Chattogram War Cemetery
 
-The Chattogram War Cemetery commemorates Commonwealth service personnel who died during the Second World War and is maintained as a place of remembrance. The cemetery is quiet and carefully kept; visitors should behave respectfully, follow posted instructions and avoid disturbing people who have come to pay their respects.
+The Chattogram War Cemetery is a Commonwealth war cemetery maintained as a place of remembrance. It commemorates people who died during the Second World War, when Chattogram (then widely known as Chittagong) was an important military base supporting operations near the Burma front.
 
-Check visitor access and opening arrangements with the relevant cemetery authority before travelling. This is a memorial site, not an entertainment attraction, so plan a calm, considerate visit.
+The cemetery is a quiet, carefully maintained memorial rather than an ordinary tourist attraction. Walk respectfully, avoid disturbing visitors and follow any instructions from the cemetery staff. Check current visiting arrangements before making a special journey.
+
+Background information is available from the <a href="https://www.cwgc.org/" target="_blank" rel="noopener noreferrer">Commonwealth War Graves Commission</a>.
 
 ### 3. Spend time at Foy's Lake
 
-Foy's Lake is a man-made lake in the city's hilly northern area. The lake and its surroundings are used for leisure, and a privately managed amusement park operates in the wider area. It can suit visitors looking for a break from museums and city streets.
+Foy's Lake is a man-made lake surrounded by low hills in the northern part of the city. The wider complex includes a privately operated amusement park, rides and leisure facilities, making it a popular option for families and visitors who want a break from urban sightseeing.
 
-Confirm the current entry arrangements, operating hours and separate charges for activities before setting out. If you are visiting mainly for the scenery, check what areas are accessible without purchasing amusement-park activities.
+Check the official website for current opening hours, ticket categories and activity charges. Entry to the amusement area and individual activities may be priced separately, and some rides can be unavailable for maintenance.
+
+Official information and tickets: <a href="https://foyslake.com/" target="_blank" rel="noopener noreferrer">Foy's Lake Concord</a>.
 
 ### 4. See the city from Batali Hill
 
-Batali Hill, in the Tigerpass area, is known as a city viewpoint. The climb and surrounding roads may be steep, so wear shoes with good grip and avoid attempting the walk in heavy rain or during the hottest part of the day. Views can be affected by haze, weather and urban development.
+Batali Hill, near the Tigerpass area, is known for its elevated views over parts of Chattogram. It offers a different perspective on the city's hills, buildings and busy streets.
 
-Check local access and conditions before going, and do not enter restricted land or climb unsafe slopes. If you visit near sunset, arrange your return transport in advance rather than relying on finding a vehicle immediately.
+The slopes and access roads can be steep. Wear shoes with a good grip, avoid the climb in heavy rain or extreme heat, and use only safe, publicly accessible routes. Views depend on weather, haze and local conditions. If visiting late in the day, plan your return transport in advance.
 
-### 5. Explore the historic city centre around Laldighi and the Court Building
+### 5. Explore the old city around Laldighi and Anderkilla
 
-Laldighi and the historic Court Building area offer a glimpse of Chattogram's older civic centre and colonial-era urban history. This is best approached as a short, self-guided walk through a busy part of the city rather than a large, formal monument complex.
+The Laldighi and Anderkilla area gives visitors a glimpse of Chattogram's older urban centre. Anderkilla Shahi Jame Mosque is a prominent Mughal-era religious landmark, while nearby streets reflect the city's long history as a trading and port settlement.
 
-Government offices and nearby streets remain working urban spaces. Be considerate around official buildings, check signs about photography and access, and avoid blocking entrances. Traffic and pedestrian conditions can be challenging, so allow extra time to cross roads safely.
+This is an active part of the city, not a pedestrian heritage park. Visit outside prayer times where appropriate, dress modestly, ask before taking photographs and avoid blocking entrances. The nearby Court Building area and historic civic streets can be included in a short walk, but government buildings remain working offices with their own access rules.
 
 ### 6. Visit the Bayazid Bostami Shrine
 
-The shrine associated with Bayazid Bostami is an important religious site in Chattogram. Visitors should dress modestly, speak quietly, follow instructions from caretakers and ask before taking photographs of worshippers or restricted areas. Access to particular spaces may depend on local rules and religious observances.
+The shrine associated with Bayazid Bostami is an important religious site in the city and attracts worshippers and visitors. It is best approached as a place of religious significance rather than a conventional sightseeing stop.
 
-### 7. Visit Patenga Sea Beach for an urban waterfront outing
+Dress modestly, speak quietly, follow the caretakers' instructions and ask before photographing people or restricted areas. The pond at the complex is also known for its turtles; do not feed, touch or disturb the animals.
 
-Patenga is a well-known waterfront area at the southern edge of Chattogram, near the mouth of the Karnaphuli River and the Bay of Bengal. Many visitors come in the late afternoon for the sea air and views. The area can become crowded, particularly on weekends and public holidays.
+### 7. Visit Patenga Sea Beach
 
-This is an urban waterfront outing rather than a remote beach escape. Check weather and local conditions, keep valuables secure in crowded areas, follow safety signs and do not enter the water where conditions or warnings make swimming unsafe. Food stalls and facilities vary, so carry essentials you may need.
+Patenga is Chattogram's best-known urban waterfront, near the mouth of the Karnaphuli River and the Bay of Bengal. Visitors often come in the late afternoon for the sea breeze, views and sunset atmosphere. The beach and promenade can be busy, particularly on weekends and holidays.
 
-### 8. Learn about the port city's maritime role
+Patenga is an urban seaside outing, not a quiet resort beach. Conditions, facilities and the amount of open public space can change. Follow local safety signs, keep valuables secure in crowded areas and do not swim where conditions or warnings make entering the water unsafe. Check local conditions before travelling, especially after heavy rain or rough weather.
 
-Chattogram's identity is closely tied to its port and the Karnaphuli River. The port is a working industrial and shipping area, not a general visitor attraction, and access to operational facilities is restricted. Enjoy public views only from lawful, accessible locations; do not enter port property, photograph restricted infrastructure or assume that a commercial port tour is available.
+### 8. See the Central Railway Building and CRB area
 
-## How Long to Stay
+The Central Railway Building (CRB), associated with the historic Assam Bengal Railway, is one of Chattogram's notable colonial-era buildings. The surrounding CRB area has mature trees, green slopes and older railway buildings, offering a quieter contrast to the commercial centre.
 
-- **One day:** Choose two or three city attractions in the same general area, then visit a waterfront area if time and traffic allow.
-- **Two days:** A more comfortable stay for combining museums, historic landmarks, Foy's Lake or Batali Hill, and Patenga without rushing between distant parts of the city.
-- **Three days:** Suitable for travellers who prefer a slower pace, have business or family visits in the city, or want flexibility for weather and traffic.
+The building remains a working railway office, not a museum. Enjoy publicly accessible roads and open areas, respect office premises and do not enter restricted buildings. This is a good place for a relaxed walk if local access is open.
 
-Chattogram is spread out, and journey times can be unpredictable. Group attractions geographically instead of trying to cross the city repeatedly in one day.
+### 9. Understand the city's port and river identity
 
-## Best Time to Visit Chattogram
+Chattogram's history and economy are closely connected to the Karnaphuli River and its seaport. The port is a major working shipping facility, not a general visitor attraction. Access to operational areas is restricted, and visitors should not enter port property or photograph restricted infrastructure.
 
-**November to February** is generally a comfortable period for city sightseeing, with cooler conditions than the hotter months. This is a popular travel season, so reserve accommodation early if your dates coincide with public holidays or major events.
+You can appreciate the city's maritime character from lawful public areas, riverfront roads and viewpoints without attempting to enter the port.
 
-The monsoon season brings heavier rain and can affect road journeys, outdoor viewpoints and waterfront plans. Heat and humidity can make walking tiring at other times of year. Check the forecast shortly before travel and keep outdoor activities flexible.
+## How long should you stay in Chattogram?
 
-For a broader seasonal overview, see [Best Time to Visit Bangladesh](/plan-your-trip/best-time-to-visit/).
+- **One day:** Choose two or three attractions, such as the Ethnological Museum, the old city and Patenga, depending on opening times and traffic.
+- **Two days:** A more comfortable stay for combining cultural sites, the War Cemetery, Foy's Lake or CRB, and the waterfront.
+- **Three days:** Suitable for a slower visit, business or family commitments, or a flexible schedule that allows for weather and traffic delays.
 
-## How to Get to Chattogram
+Do not try to cover every attraction in one day. Chattogram is spread out, and travel between neighbourhoods can take longer than the map suggests.
 
-### By air
+## Best time to visit Chattogram
 
-Shah Amanat International Airport serves Chattogram, with domestic connections including Dhaka and selected international services depending on the current airline schedule. Flight routes and frequencies can change, so check the airline or booking platform for your dates. Search under both “Chattogram” and “Chittagong” if a platform does not return the expected results.
+**November to February** is generally the most comfortable season for city sightseeing. Temperatures are usually lower and rainfall is less frequent than during the monsoon, making outdoor visits and walking more pleasant.
 
-Before departure, review our [Dhaka Airport Arrival Guide](/plan-your-trip/dhaka-airport-arrival-guide/) if your journey connects through Dhaka, and check your airline's baggage and connection rules.
+March to May can be hot and humid. The monsoon months bring heavier rain, which may affect road journeys, hill viewpoints and waterfront plans. If visiting during the rainy season, keep outdoor activities flexible and check weather conditions before setting out.
+
+Public holidays and weekends can make popular places such as Patenga and Foy's Lake busier. For countrywide seasonal advice, see our [Best Time to Visit Bangladesh guide](/plan-your-trip/best-time-to-visit/).
+
+## How to get to Chattogram (Chittagong)
+
+Chattogram is well connected to Dhaka and other parts of Bangladesh by air, rail and road. When searching for tickets, try both city spellings if a booking system does not recognise one.
+
+### By air: Shah Amanat International Airport (CGP)
+
+Shah Amanat International Airport serves Chattogram with domestic flights, including connections to Dhaka, and international services depending on airline schedules. The airport is in the Patenga area, southwest of the city centre.
+
+The airport's IATA code is **CGP**. Search for both “Chattogram” and “Chittagong” when comparing flights, and confirm the airport code before paying. Flight routes and frequencies can change, so check the airline's current schedule.
+
+Official airport information: <a href="https://ops.caab.gov.bd/index.php/group-menu-content/12/96" target="_blank" rel="noopener noreferrer">Civil Aviation Authority of Bangladesh – Shah Amanat International Airport</a>.
+
+If you are connecting through the capital, read our [Dhaka Airport Arrival Guide](/plan-your-trip/dhaka-airport-arrival-guide/) before arranging your onward journey.
 
 ### By train
 
-Chattogram is connected to Dhaka and other destinations by rail. Journey times, train names, operating days, classes and ticket availability vary, so check the official [Bangladesh Railway website](https://railway.gov.bd/){target="_blank" rel="noopener noreferrer"} and its linked ticketing service before booking. Use the spelling accepted by the booking system, and buy tickets through official channels.
+Intercity trains connect Dhaka and Chattogram, and rail can be a comfortable option for travellers who prefer not to make the road journey. Services, departure times, classes and ticket availability can change. Check the official Bangladesh Railway ticketing service for your travel date rather than relying on old timetables.
 
-If you are travelling on a tight schedule, leave a buffer between your train's expected arrival and any onward flight or important appointment.
+Official booking: <a href="https://eticket.railway.gov.bd/" target="_blank" rel="noopener noreferrer">Bangladesh Railway e-ticketing</a>.
+
+Use the station and destination names shown by the booking system. If “Chattogram” does not appear in a third-party search, try “Chittagong”; always check the details on the official ticket before travel.
 
 ### By bus or private car
 
-Intercity buses and private vehicles connect Chattogram with other parts of Bangladesh. Travel time depends on the route, traffic, weather, roadworks and departure terminal. Confirm the operator's departure point and arrival point before booking: a city's bus terminals may be far from your hotel or next connection.
+Long-distance buses and private vehicles connect Chattogram with Dhaka and many other parts of Bangladesh. Journey time depends on traffic, weather, roadworks and the route used. Confirm the departure terminal and arrival point with the bus operator, as terminals may be some distance from your accommodation.
 
-For general advice on transport options and booking, see [Transport in Bangladesh](/plan-your-trip/transport-in-bangladesh/).
+For a wider overview of trains, buses, domestic flights and local transport, see our [Transport in Bangladesh guide](/plan-your-trip/transport-in-bangladesh/).
 
-## Getting Around Chattogram
+## Getting around Chattogram
 
-Local travel options include CNG auto-rickshaws, app-based rides where available, taxis and city buses. Availability, fares and journey times can vary by neighbourhood and time of day.
+Local transport includes CNG auto-rickshaws, app-based rides where available, taxis and city buses. The best option depends on distance, traffic, time of day and whether you are visiting several places.
 
-- Agree on the fare and destination before starting a trip in a vehicle without a metered fare.
-- For app-based rides, verify the vehicle and driver details before getting in.
+- Agree on the fare and destination before starting a journey in a vehicle without a meter or app fare.
+- For app-based rides, check the vehicle and driver details before getting in.
 - Allow extra time during commuter periods and around busy commercial areas.
-- For several sightseeing stops, compare the cost of separate rides with arranging a vehicle and waiting time in advance.
-- Avoid assuming that two attractions close together on a map are a quick walk apart; road layouts, crossings and hills can make a short distance inconvenient.
+- For several sightseeing stops, compare separate rides with arranging a vehicle and waiting time in advance.
+- Do not assume that two attractions close together on a map are an easy walk apart; hills, road layouts and crossings can make short distances inconvenient.
 
-Keep your accommodation address saved offline and, if possible, written in a form that a local driver can recognise. See [Money and Currency in Bangladesh](/plan-your-trip/money-and-currency/) for practical payment advice.
+Save your hotel address offline and keep it written in a form a local driver can understand. For payment advice, see our [Money and Currency in Bangladesh guide](/plan-your-trip/money-and-currency/).
 
-## Where to Stay in Chattogram
+## Where to stay in Chattogram
 
-The best area depends on the purpose of your visit. Staying near a central commercial area can be convenient for restaurants, shopping and business appointments, while accommodation closer to your planned attractions may reduce travel time. Properties near major roads can be easier to reach but may be noisy.
+Choose your accommodation according to the purpose of your visit. Staying in a central commercial area can be convenient for restaurants, shopping and business appointments. If you are visiting specific attractions, compare hotel locations with those places rather than choosing a property simply because it advertises itself as “central”.
 
-Before booking, check the exact address on a map, recent guest reviews, cancellation terms, whether breakfast is included, and how long it usually takes to reach the places you plan to visit. If you arrive late, confirm reception hours and arrange airport or station transport in advance.
+Before booking:
 
-Do not choose a hotel based only on its advertised distance from the city centre. Chattogram's traffic and road network can make actual journey time more useful than straight-line distance.
+- Check the exact address and location on a map.
+- Read recent guest reviews, especially comments about cleanliness, noise and transport.
+- Confirm reception hours if arriving late at night.
+- Check cancellation terms and whether breakfast is included.
+- Ask whether airport or railway-station transfers are available and what they cost.
+- Search both “Chattogram” and “Chittagong” on international booking platforms.
 
-## Food and Shopping
+Chattogram's traffic can make actual journey time more important than straight-line distance. Our [Accommodation Guide](/plan-your-trip/accommodation-in-bangladesh/) explains what to check when choosing hotels and guesthouses around Bangladesh.
 
-Chattogram has a broad range of restaurants, local eateries, bakeries and markets. If you want to try unfamiliar dishes, ask about ingredients and spice levels, particularly if you have allergies or dietary requirements. Choose food vendors with good turnover and handle drinking water carefully.
+## Food and shopping
 
-Markets and shopping areas can be busy. Keep wallets and phones secure, check prices before agreeing to a purchase or service, and use reputable shops for items where quality or authenticity matters.
+Chattogram has a wide range of restaurants, local eateries, bakeries and markets. The city is known for its regional food culture, so it can be a good place to try local dishes as well as familiar Bangladeshi meals.
 
-For practical advice on dishes, ordering and dietary choices, see our [Bangladesh Food Guide](/experiences/bangladesh-food-guide/) if available. For general customs and respectful behaviour, read [Cultural Etiquette in Bangladesh](/plan-your-trip/cultural-etiquette/).
+If you have allergies or dietary requirements, ask about ingredients and preparation methods. Choose food vendors with good turnover and take care with drinking water. Markets and shopping areas can be crowded, so keep phones and wallets secure and agree on prices before purchasing goods or services.
 
-## Practical Tips for International Visitors
+For customs and respectful behaviour in markets, restaurants and religious places, read our [Cultural Etiquette Guide](/plan-your-trip/cultural-etiquette/).
 
-- **Carry some cash:** Small shops, street vendors and some local transport providers may not accept cards. Do not carry more cash than you need for the day.
-- **Plan around traffic:** Put nearby attractions together and leave a buffer for airport, railway station and bus-terminal journeys.
+## Practical tips for international visitors
+
+- **Carry some cash:** Small shops, street vendors and some local transport providers may not accept cards. Keep a modest amount of Bangladeshi taka for everyday expenses.
+- **Plan around traffic:** Group nearby attractions and leave a buffer for airport, railway station and bus-terminal journeys.
 - **Dress appropriately:** Lightweight clothing is useful in warm weather. Dress modestly when visiting religious sites and memorials.
-- **Protect yourself from heat and rain:** Carry drinking water, sun protection and a compact umbrella or rain jacket as appropriate for the season.
-- **Keep valuables secure:** Use extra care in crowded markets, terminals and waterfront areas.
-- **Confirm opening arrangements:** Museum hours, entry conditions and attraction facilities can change. Check directly before making a special journey.
-- **Respect restricted areas:** The port and other operational facilities are not automatically open to visitors. Follow signs and instructions.
-- **Keep plans flexible:** Heavy rain, traffic and public events can disrupt an otherwise straightforward day.
+- **Prepare for heat and rain:** Carry drinking water, sun protection and a compact umbrella or rain jacket, depending on the season.
+- **Keep valuables secure:** Take extra care in crowded markets, terminals and waterfront areas.
+- **Check opening arrangements:** Museum hours, entry conditions and attraction facilities can change. Confirm directly before making a special journey.
+- **Respect restricted areas:** The port, railway offices and other operational facilities are not automatically open to visitors.
+- **Keep plans flexible:** Heavy rain, traffic and public events can disrupt a sightseeing day.
+- **Stay connected:** Download your hotel address and essential maps before travelling. See our [SIM Cards and eSIMs Guide](/plan-your-trip/sim-cards-and-esims/).
 
-Before your trip, review the [Bangladesh Visa Guide](/plan-your-trip/bangladesh-visa/), [Bangladesh Travel Health Guide](/bangladesh-travel-health/) and [Bangladesh Travel Safety Guide](/bangladesh-travel-safety/).
+Before your trip, review our [Bangladesh Visa Guide](/plan-your-trip/bangladesh-visa/), [Bangladesh Travel Health Guide](/bangladesh-travel-health/) and [Bangladesh Travel Safety Guide](/bangladesh-travel-safety/).
 
-## Suggested One-Day Chattogram Itinerary
+## Suggested one-day Chattogram itinerary
 
-**Morning:** Start with the Ethnological Museum if it is open on your chosen day. Check visiting hours in advance and allow time for the journey to Agrabad.
+This is a flexible outline. Check opening arrangements and travel times before setting out.
 
-**Late morning or midday:** Choose a nearby meal stop, then visit one historic city-centre landmark such as the Laldighi and Court Building area, respecting access rules around working government offices.
+**Morning – Ethnological Museum**
 
-**Afternoon:** Visit Foy's Lake or Batali Hill, depending on your interests, weather and local access. Avoid trying to fit both in if traffic is heavy.
+Start at the Ethnological Museum in Agrabad if it is open on your chosen day. Allow time to explore the exhibits and travel across the city.
 
-**Late afternoon:** If conditions and travel time allow, continue to Patenga for the waterfront atmosphere. Allow enough time to return to your accommodation.
+**Late morning – Old city**
 
-This is a flexible outline, not a guarantee that all sites will be open or reachable within the same day. Check conditions locally and remove a stop rather than rushing across the city.
+Continue to the Laldighi and Anderkilla area for a short look at the historic centre. Respect prayer times and access rules around religious and government buildings.
 
-## Frequently Asked Questions
+**Afternoon – Choose one attraction**
 
-### Is Chattogram the same as Chattogram?
+Visit Foy's Lake if you prefer a leisure complex, or the CRB area if you would rather take a relaxed walk among older railway buildings and trees. Batali Hill is another option if weather and access conditions are suitable.
 
-Yes. Chattogram is the city's official English name, while Chattogram remains widely used by international services, older references and some booking platforms. Try both spellings when searching for transport or accommodation.
+**Late afternoon – Patenga waterfront**
+
+If traffic and weather allow, finish at Patenga for the waterfront atmosphere. Allow enough time to return to your hotel.
+
+This route may be too ambitious during heavy traffic or if a museum is closed. It is better to remove a stop than rush across the city.
+
+## Frequently asked questions
+
+### Is Chattogram the same as Chittagong?
+
+Yes. Chattogram is the current official English spelling used by Bangladeshi authorities. Chittagong is the older spelling and remains common in international booking platforms, older guidebooks and search results. Both names refer to the same city.
+
+### Why do hotel and tour websites still say Chittagong?
+
+Many international travel platforms retain older destination labels in their databases, URLs and search categories. Search both “Chattogram” and “Chittagong” when comparing accommodation, flights and tours. Check the address and location carefully to make sure the result is for the city you intend to visit.
+
+### What is the airport code for Chattogram?
+
+Shah Amanat International Airport uses the IATA code **CGP**. The airport may appear under either Chattogram or Chittagong in different booking systems.
 
 ### Is Chattogram worth visiting for tourists?
 
-It can be worthwhile for visitors interested in urban history, museums, religious landmarks, local food and the life of a major port city. It is also a commercial hub, so the experience is more urban and busy than a dedicated nature retreat.
+It can be rewarding for travellers interested in museums, urban history, religious landmarks, local food and the life of a major port city. It is a busy commercial centre rather than a dedicated beach or nature destination.
 
 ### How many days should I spend in Chattogram?
 
@@ -182,25 +267,28 @@ One full day can cover a few selected attractions, but two days allow a more rel
 
 The port is an operational shipping facility, and access to restricted areas is not generally available to casual visitors. Do not enter port property without official authorisation; use only lawful public viewpoints.
 
-### What is the easiest way to get around the city?
+### Is Patenga Beach suitable for swimming?
 
-CNG auto-rickshaws, app-based rides where available, taxis and buses can all be useful. The best option depends on distance, traffic, time of day and whether you are making several stops. Confirm fares or ride details before travelling.
+Do not assume that swimming is safe. Conditions at the waterfront can change, and visitors should follow local warnings and safety signs. Patenga is best treated as an urban waterfront outing unless local authorities indicate otherwise.
 
-### What should I check before visiting the city's attractions?
+### Is Chattogram the gateway to the Chittagong Hill Tracts?
 
-Confirm opening days, hours, entry arrangements, photography rules and access conditions directly before you go. These details may change, and not every attraction is open every day.
+Chattogram is a major transport and commercial hub for southeastern Bangladesh, but the Chittagong Hill Tracts are a separate region with different destinations and travel considerations. Read our [Chattogram Hill Tracts Travel Guide](/destinations/chattogram-hill-tracts/) before planning a visit there.
 
-## Related Travel Guides
+## Related Bangladesh travel guides
 
-- [Destinations in Bangladesh](/destinations/)
+Use these guides to plan the rest of your trip:
+
+- [All Bangladesh destinations](/destinations/)
 - [Dhaka Travel Guide](/destinations/dhaka-travel-guide/)
-- [Sylhet Travel Guide](/destinations/sylhet-travel-guide/)
-- [Srimangal Travel Guide](/destinations/srimangal-travel-guide/)
+- [Cox's Bazar Travel Guide](/destinations/cox-s-bazar-travel-guide/)
+- [Sundarbans Travel Guide](/destinations/sundarbans-travel-guide/)
+- [Chattogram Hill Tracts Travel Guide](/destinations/chattogram-hill-tracts/)
+- [Historical Sites in Bangladesh](/destinations/historical-sites/)
 - [Plan Your Trip to Bangladesh](/plan-your-trip/)
-- [Bangladesh Visa Guide](/plan-your-trip/bangladesh-visa/)
-- [Dhaka Airport Arrival Guide](/plan-your-trip/dhaka-airport-arrival-guide/)
 - [Transport in Bangladesh](/plan-your-trip/transport-in-bangladesh/)
-- [Money and Currency in Bangladesh](/plan-your-trip/money-and-currency/)
 - [Best Time to Visit Bangladesh](/plan-your-trip/best-time-to-visit/)
-- [Bangladesh Travel Health Guide](/bangladesh-travel-health/)
+- [Accommodation Guide](/plan-your-trip/accommodation-in-bangladesh/)
 - [Bangladesh Travel Safety Guide](/bangladesh-travel-safety/)
+
+Before travelling, confirm transport schedules, attraction opening arrangements and local access conditions. Use both Chattogram and Chittagong when searching, but rely on the latest official information for tickets, airport details and visitor rules.

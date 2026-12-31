@@ -1,171 +1,251 @@
 ---
-title: "Chattogram Hill Tracts Travel Guide: Permits, Risks & Safety Advice"
-description: "Before you plan a trip to the Chattogram Hill Tracts (Bandarban, Rangamati, Khagrachhari): government travel advice, foreigner permits, security risks, floods, and safer alternatives."
+title: "Chattogram Hill Tracts Travel Guide: Safety, Risks & Foreign Visitor Permits"
+description: "Understand the risks and entry requirements before considering the Chattogram Hill Tracts. Covers Bandarban, Rangamati, Khagrachhari, official travel advice and foreign visitor permission."
 publishDate: 2026-10-18
+updatedDate: 2026-12-31
 draft: false
 category: "Destinations"
 region: "Southeastern Bangladesh (Chattogram Division)"
-bestTimeToVisit: "November to February"
+bestTimeToVisit: "November to February, if travel is officially permitted"
 featuredImage: "/images/destinations/chattogram-sajek-valley.webp"
-featuredImageAlt: "Forested hills and Sajek Valley in the Chattogram Hill Tracts of Bangladesh"
+featuredImageAlt: "Forested hills and cloud-covered ridges in Sajek Valley, Chattogram Hill Tracts"
 sources:
-  - title: "Bangladesh travel advice"
-    url: "https://www.gov.uk/foreign-travel-advice/bangladesh"
+  - title: "Bangladesh travel advice: Regional risks"
+    url: "https://www.gov.uk/foreign-travel-advice/bangladesh/regional-risks"
     publisher: "UK Foreign, Commonwealth & Development Office (FCDO)"
-    accessedDate: "2026-10-21"
+    accessedDate: "2026-12-31"
   - title: "Bangladesh Travel Advisory"
-    url: "https://travel.state.gov/en/international-travel/travel-advisories/bangladesh.html"
+    url: "https://travel.state.gov/en/international-travel/travel-advisories/destination.bgd.html"
     publisher: "U.S. Department of State"
-    accessedDate: "2026-10-21"
+    accessedDate: "2026-12-31"
   - title: "Foreign Tourist Permission System, Rangamati Hill District"
-    url: "https://foreigner.rangamati.gov.bd/home"
+    url: "https://foreigner.rangamati.gov.bd/"
     publisher: "Office of the Deputy Commissioner, Rangamati"
-    accessedDate: "2026-10-21"
-seoTitle: "Chattogram Hill Tracts Travel Guide: Is Bandarban Safe? Permits & Risks"
-seoDescription: "Is it safe to visit the Chattogram Hill Tracts? Government travel advice, permit requirements for foreigners, Bandarban, Rangamati and Khagrachhari risks, and alternatives."
+    accessedDate: "2026-12-31"
+  - title: "Foreigner Permission System, Khagrachhari Hill District"
+    url: "https://foreigner.dc-khagrachhari.gov.bd/"
+    publisher: "Office of the Deputy Commissioner, Khagrachhari"
+    accessedDate: "2026-12-31"
+  - title: "Notification on registering guided tour operators for foreign visitors"
+    url: "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bandarban/2024/12/3e9c5c3d0ff440cf82fd2ca7452d2bc0.pdf"
+    publisher: "Office of the Deputy Commissioner, Bandarban"
+    accessedDate: "2026-12-31"
+  - title: "Chittagong Hill Tracts Accord"
+    url: "https://peacemaker.un.org/sites/default/files/document/files/2024/05/bd971202chittagong20hill20tracts20peace20accord.pdf"
+    publisher: "United Nations Peacemaker"
+    accessedDate: "2026-12-31"
+  - title: "Many Tracts One Community: UNICEF's Work in the Chittagong Hill Tracts"
+    url: "https://www.unicef.org/bangladesh/en/reports/many-tracts-one-community"
+    publisher: "UNICEF Bangladesh"
+    accessedDate: "2026-12-31"
+seoTitle: "Chattogram Hill Tracts Travel Guide: Is It Safe? Permits & Risks"
+seoDescription: "Is the Chattogram Hill Tracts safe for foreign tourists? Read current UK and US travel warnings, understand the long-term security context, and check permission requirements for Bandarban, Rangamati and Khagrachhari."
 ---
 
-The **Chattogram** (also widely known internationally by its former English name **Chittagong**) Hill Tracts (CHT) cover the districts of Bandarban, Rangamati, and Khagrachhari in southeastern Bangladesh. The region has forested ridges, Kaptai Lake, waterfalls, trekking routes, and communities with their own languages and traditions, which makes it one of the most scenic parts of the country. It is also the part of Bangladesh that foreign governments warn against most strongly. Read the risks and permit requirements below before you add it to an itinerary, and treat the rest of this guide as planning information rather than encouragement to go.
+The **Chattogram Hill Tracts (CHT)** are a mountainous region in southeastern Bangladesh, comprising **Bandarban, Rangamati and Khagrachhari**. Forested ridges, waterfalls, rivers, Kaptai Lake and culturally distinct communities make the region geographically and culturally different from the country's plains.
 
-## Find a Hotel Near the Chattogram Hill Tracts
+However, the Hill Tracts are also subject to serious and longstanding security concerns. The UK advises against all but essential travel to the entire region, while the United States advises its citizens not to travel there at all. Foreign visitors must also deal with advance government permission and district-specific procedures. This is not a routine destination where a hotel reservation or a local guide alone makes travel safe or authorised.
 
-Most routes into the hills start in Chattogram, so many travellers base themselves there or in Cox's Bazar and decide on a hill-district day trip only after checking current conditions. A hotel booking is not a travel permit and does not mean a district is open to foreign visitors. Compare locations, guest reviews, and cancellation terms, and choose flexible rates, because trips to this region are cancelled or rerouted more often than elsewhere.
+**Read the safety and permission information first.** The descriptions of places below are for geographical and planning context; they should not be taken as a recommendation to visit while official travel warnings remain in place.
 
-## Government Travel Advice: Read This First
+## Is the Chattogram Hill Tracts Safe to Visit?
 
-At the time of writing (October 2026), the main official advice for the region is:
+The most useful starting point is the current advice issued by your own government. As checked on 31 December 2026:
 
-- **United Kingdom:** The FCDO advises against all but essential travel to the Chattogram Hill Tracts, covering Rangamati, Khagrachhari, and Bandarban. It warns that travel insurance can be invalidated if you travel against FCDO advice.
-- **United States:** The State Department rates Bangladesh overall at Level 2 (exercise increased caution) but advises Level 4, do not travel, for the Chattogram Hill Tracts, citing unrest, crime, terrorism, and kidnapping. The US Embassy also notes that U.S. government employees need permission from the Government of Bangladesh to travel there.
+- **United Kingdom:** The Foreign, Commonwealth & Development Office (FCDO) advises against all but essential travel to Rangamati, Khagrachhari and Bandarban. It says security is a concern, with regular reports of violence and other criminal activity, particularly in remote areas. It also says travellers planning to visit must give the Bangladesh authorities **10 days' notice**.
+- **United States:** The U.S. Department of State classifies the Hill Tracts as **Level 4 – Do Not Travel** because of unrest, crime, terrorism and kidnapping. It identifies the same three districts and says prior approval from Bangladesh's Ministry of Home Affairs is required.
+- **Canada:** Canada's travel advice also identifies the Hill Tracts as a region to avoid because of politically motivated violence, kidnappings and sporadic ethnic clashes.
 
-Check your own government's current advice before you plan, because it can change quickly. If you travel against official advice, your insurer may refuse a claim and your embassy's ability to help may be very limited. Read the <a href="https://www.gov.uk/foreign-travel-advice/bangladesh" target="_blank" rel="noopener noreferrer">FCDO advice</a> and the <a href="https://travel.state.gov/en/international-travel/travel-advisories/bangladesh.html" target="_blank" rel="noopener noreferrer">U.S. State Department advisory</a> directly, and see our [Bangladesh Travel Safety Guide](/bangladesh-travel-safety/) for general precautions.
+These are regional warnings, not warnings about every part of southeastern Bangladesh. The FCDO explicitly states that **Chattogram city and other districts of Chattogram Division are not included** in its Hill Tracts warning. Read the actual advisory for your nationality and check it again immediately before making travel arrangements.
 
-## Risks to Consider Before Visiting
+Official advice:
+- <a href="https://www.gov.uk/foreign-travel-advice/bangladesh/regional-risks" target="_blank" rel="noopener noreferrer">UK FCDO: Regional risks in Bangladesh</a>
+- <a href="https://travel.state.gov/en/international-travel/travel-advisories/destination.bgd.html" target="_blank" rel="noopener noreferrer">U.S. Department of State: Bangladesh Travel Advisory</a>
+- <a href="https://travel.gc.ca/destinations/bangladesh" target="_blank" rel="noopener noreferrer">Government of Canada: Bangladesh travel advice</a>
 
-### Security and political risk
+### What do these warnings mean in practical terms?
 
-The US advisory cites kidnappings, some linked to family disputes and others targeting religious minorities, as well as separatist groups, political violence, and past incidents involving explosive devices and shootings. Armed groups operate in parts of the hills, and rivalry between regional political groups has led to blockades and local tension. Remote border areas carry the highest risk.
+They do not mean that every town, road or tourist site is continuously experiencing violence. Nor do they mean that every visitor will necessarily encounter an incident. They mean that governments consider the overall risk serious enough to advise against ordinary leisure travel, and that the risks may be difficult for a visitor to assess or manage independently.
 
-### Sudden closures and blockades
+The concerns include:
 
-Access in this region can change with little notice.
+- **Political and armed-group tensions:** Rivalries and disputes involving regional political organisations and armed groups have contributed to violence and insecurity in parts of the region.
+- **Kidnapping and other serious crime:** Foreign-government advisories specifically identify kidnapping as a risk. Incidents have different backgrounds and should not be reduced to the assumption that tourists are routinely targeted.
+- **Unpredictable movement restrictions:** Authorities may restrict access to particular districts, sub-districts, roads or tourist sites when they consider the security situation unsuitable. A place being open on one day does not guarantee access on the next.
+- **Limited emergency support:** Remote terrain, patchy communications and limited medical facilities can make it difficult to obtain prompt help or evacuate someone after an incident.
+- **Insurance and consular limitations:** An insurer may exclude claims if you travel against its stated conditions or official advice. Embassies may also have limited ability to provide assistance in restricted or remote areas.
 
-- In October 2024, authorities asked tourists to avoid all three hill districts for more than three weeks after unrest.
-- Parts of Bandarban, including Ruma and Thanchi, were closed to tourists for more than a year because of security operations before the restrictions were lifted in 2024.
-- In October 2026, Rangamati's administration suspended tourism at Sajek Valley on 11 October amid a blockade linked to rivalry between regional groups, and reopened it on 16 October. Around 1,500 tourists had been stranded by the roadblock.
+A permit is an administrative authorisation, **not a safety guarantee**. A guide, hotel booking, police check-in or approval letter does not remove the underlying security risks.
 
-Roads, rivers, and trekking routes can be blocked by strikes or by announced "blockades", so build slack into your schedule and avoid fixed onward flights or trains on the same day you leave the hills.
+### Why are the risks longstanding?
 
-### Permits, checkpoints and restrictions
+The Hill Tracts have a distinct political and administrative history. The region is home to several Indigenous communities with their own languages, cultural practices and religious traditions, alongside Bengali residents. Disputes over land, political representation, identity, local governance and the region's relationship with the central state have shaped its modern history.
 
-Foreign visitors need official permission to travel in the region (see the permit section below). Expect police, army, or Border Guard Bangladesh (BGB) checkpoints. Carry your passport, visa, and permit documents at all times, follow instructions from security personnel, and do not photograph military installations or checkpoints.
+An armed conflict developed in the decades after Bangladesh's independence. The Government of Bangladesh and the Parbatya Chattagram Jana Samhati Samiti (PCJSS) signed the **Chittagong Hill Tracts Accord on 2 December 1997**, intended to address political, social, cultural and land-related issues and establish a framework for regional governance. The accord was an important step, but it did not make all underlying tensions disappear. The region's political and security situation remains complex.
 
-### Floods, landslides and difficult terrain
+This background helps explain why the risks cannot be understood only by looking at short-lived tourist closures or isolated news reports. It is also why visitors should avoid treating local communities, political organisations or the region's history as a sightseeing spectacle. For background, see the <a href="https://peacemaker.un.org/sites/default/files/document/files/2024/05/bd971202chittagong20hill20tracts20peace20accord.pdf" target="_blank" rel="noopener noreferrer">1997 Accord hosted by the United Nations</a> and <a href="https://www.unicef.org/bangladesh/en/reports/many-tracts-one-community" target="_blank" rel="noopener noreferrer">UNICEF's overview of communities in the Hill Tracts</a>.
 
-Flash floods and landslides affect the hill districts during heavy rain, especially from June to October. Roads can be cut, boats can be suspended, and trekking trails become dangerous. Many treks, such as those around Boga Lake, Keokradong, and Nafakhum, pass through remote forest with little mobile coverage and no quick road access for evacuation.
+## Foreign Visitor Permits and Government Permission
 
-### Health and emergency access
+Foreign nationals should not assume they can enter the Hill Tracts simply by travelling to a district headquarters or booking a tour. Bangladesh has advance permission and notification requirements for foreign visitors, and the process is administered through district-specific arrangements as well as central government authorities.
 
-Healthcare facilities in the hills are limited, and serious cases are usually moved to Chattogram or Dhaka. Malaria transmission occurs in parts of the hill districts, so ask a travel-health clinic about prevention before you go. See our [Bangladesh Travel Health guide](/bangladesh-travel-health/). Mobile signal is patchy or absent in many areas. Tell your hotel or operator your route, and consider travelling only with a licensed guide who can call for help.
+The three districts do **not** present one identical online application process:
 
-### Insurance and consular support
+### Rangamati
 
-Check whether your policy covers the Chattogram Hill Tracts, adventure activities such as trekking, and emergency evacuation. If your government advises against travel, standard policies may not pay out.
+The Rangamati Deputy Commissioner's Office operates an official <a href="https://foreigner.rangamati.gov.bd/" target="_blank" rel="noopener noreferrer">Foreign Tourist Permission System</a>. Its tourist application asks for personal details, a photograph, passport and visa scans, a visitor itinerary, tour-operator details, arrival and departure dates, and accommodation information.
 
-## Permits and Entry Rules for Foreign Visitors
-
-Foreign nationals have needed government approval to visit the Chattogram Hill Tracts for many years, and the process has changed over time. An earlier government order required foreigners to apply to the Home Ministry about a month before travel, with approval depending on security clearance. Today, the district administration of Rangamati runs an official <a href="https://foreigner.rangamati.gov.bd/home" target="_blank" rel="noopener noreferrer">online permission system for foreign tourists</a>. Its application asks for passport and visa copies, an itinerary, accommodation details, and the name of the licensed tour operator. Bandarban and Khagrachhari have their own district procedures.
-
-Because rules, offices, and processing times change, do not rely on a hotel, driver, or social-media post to confirm that you are allowed in. Instead:
-
-- Apply well before your trip, since permits are not issued on the spot and can be refused.
-- Use a licensed tour operator that can show you written confirmation of permission for each district on your itinerary.
-- Keep digital and printed copies of the permit, passport, and visa with you.
-- Do not enter the hills as an informal guest of local residents without permission, which can create problems for both you and your hosts.
-- Confirm that your permit covers specific sites and trekking routes, since some areas have separate restrictions.
-
-Researchers, journalists, and aid workers usually need approval from the relevant ministries, not just the district office. Past orders have also required foreigners to speak with community members only in the presence of officials, so ask your operator whether any such condition applies on your dates.
-
-## When to Visit the Chattogram Hill Tracts
-
-If you decide to go and conditions allow it, November to February is generally the most comfortable and driest period, with cooler mornings and clearer views. March to May is hot and humid. From roughly June to October, heavy rain increases the risk of landslides, floods, swollen rivers, and cancelled boat and road services. Even in the dry season, closures and blockades can occur, so confirm conditions with your operator immediately before departure. See our [Best Time to Visit Bangladesh guide](/plan-your-trip/best-time-to-visit/) for seasonal planning across the country.
-
-## Main Places in the Chattogram Hill Tracts
-
-Listing a place here is not a statement that it is currently open to foreign visitors. Access depends on current security and permit conditions.
-
-### Rangamati and Kaptai Lake
-
-Rangamati is built around Kaptai Lake, a large reservoir created by a dam on the Karnaphuli River. Boat trips are the usual way to see the lake, the Hanging Bridge, and nearby Buddhist temples. It is generally considered one of the more accessible hill towns, and it is where the district administration operates its foreign tourist permission system.
-
-### Sajek Valley
-
-Sajek, in Baghaichhari upazila of Rangamati District, is known for hilltop viewpoints, clouds at sunrise, and cottage-style stays. It is reached by road from Khagrachhari, often in open-top jeeps locally called Chander Gari. It has recently been affected by blockades and short-notice closures, so check its status the day before you travel.
-
-### Bandarban
-
-Bandarban is the base for the hills' most remote and demanding trips, including the Nilgiri and Nilachal viewpoints, the Buddha Dhatu Jadi (Golden Temple), and trekking routes to Boga Lake, Keokradong, and Nafakhum. Travel to parts of the district has been restricted repeatedly for security operations, and its remote areas are the highest-risk part of the region for foreign visitors.
+The portal's published conditions also state that visitors must follow their submitted itinerary, register at the entry-point check post, obtain prior approval for meetings with ethnic communities, and maintain contact with the local administration and law-enforcement agencies during movements within the district.
 
 ### Khagrachhari
 
-Khagrachhari offers viewpoints, waterfalls such as Richhang, the Alutila cave, and routes towards Sajek. It is the least visited of the three districts by foreign tourists, and the same permit and security checks apply.
+The district administration operates a separate <a href="https://foreigner.dc-khagrachhari.gov.bd/" target="_blank" rel="noopener noreferrer">Khagrachhari Foreigner Permission System</a>. Its website states that applications must be submitted **at least seven days before arrival**. The application requests passport and visa information, a photograph, itinerary details, travel dates and accommodation information.
 
-## How to Get to the Chattogram Hill Tracts
+Treat the seven-day period as the portal's stated minimum, not as a promise that approval will be granted within that time.
 
-The three hill districts are reached by road from Chattogram, which is the usual gateway. Journeys of roughly 75 to 100 km or more can take several hours, depending on traffic, road works, and weather, and routes into the hills have checkpoints. Intercity buses also connect Dhaka with Bandarban, Rangamati, and Khagrachhari, but foreign visitors should arrange transport and permission through a licensed operator rather than turning up at a bus station.
+### Bandarban
 
-To reach Chattogram from Dhaka, you can fly, take an intercity train, or travel by road. Confirm schedules through airlines and the official <a href="https://railway.gov.bd/" target="_blank" rel="noopener noreferrer">Bangladesh Railway website</a>, as services change. Our [Transport in Bangladesh guide](/plan-your-trip/transport-in-bangladesh/) explains the options, and our [Dhaka Airport Arrival Guide](/plan-your-trip/dhaka-airport-arrival-guide/) covers connections for international arrivals.
+Bandarban has its own district-level arrangements. A Bandarban Deputy Commissioner's Office notification explains that foreign tourists are to apply through a guided tour operator, with the district administration considering the application after checking the security situation. The official document also sets out a separate process for some visitors travelling independently or for research and other purposes.
 
-## Safety Practices if You Do Go
+Before making plans, contact the Bandarban district administration and confirm the current official application channel and the tour operator's registration. Do not rely on an old application link, an agent's verbal assurance or a permit issued for a different district.
 
-- Travel only with a licensed operator and a local guide, and share your itinerary with someone at home.
-- Check current news, your embassy's advice, and your operator's information the day before departure, not only when you book.
-- Avoid travel near the Myanmar and India borders, and avoid travelling at night.
-- Do not trek independently. Use registered guides, and carry water, a first-aid kit, and a charged phone or power bank.
-- Stay away from political rallies, strikes, and blockades, and follow instructions from police and the army.
-- Do not discuss land disputes, politics, or the region's conflict history with strangers, and do not take photographs of people without their consent.
-- Cancel or change plans if heavy rain, a landslide warning, or a closure notice is issued. Use the <a href="https://ffwc.gov.bd/" target="_blank" rel="noopener noreferrer">Bangladesh Flood Forecasting and Warning Centre</a> and local forecasts to check river conditions.
+### Important points for all three districts
+
+1. **Confirm the current rules with each district separately.** If your proposed itinerary crosses district boundaries, ask the relevant administrations what approvals are required for every district and stop.
+2. **Allow substantial lead time.** The FCDO says to give Bangladesh authorities 10 days' notice. The Khagrachhari portal states a seven-day minimum, while other procedures may require additional checks. Apply earlier rather than planning around the shortest published period.
+3. **Use the official government systems and a properly registered operator where required.** Rangamati's portal requires tour-operator details for tourist applications; Bandarban's published notification also describes applications through guided tour operators.
+4. **Wait for written approval before travelling.** An application receipt, submitted itinerary or hotel confirmation is not permission.
+5. **Follow the approved itinerary and local instructions.** Do not assume you can add a village, trekking route, overnight stop or meeting with community members after approval.
+6. **Carry your documents.** Keep your passport, visa, approval letter and itinerary available in printed and offline digital copies.
+7. **Do not attempt to bypass checkpoints or restrictions.** If permission is refused or an area is closed, change your plans.
+
+The requirements can change, and online systems may be updated. Check the current instructions directly:
+- <a href="https://foreigner.rangamati.gov.bd/" target="_blank" rel="noopener noreferrer">Rangamati official permission portal</a>
+- <a href="https://foreigner.dc-khagrachhari.gov.bd/" target="_blank" rel="noopener noreferrer">Khagrachhari official permission portal</a>
+- <a href="https://www.bandarban.gov.bd/" target="_blank" rel="noopener noreferrer">Bandarban District Administration</a>
+
+## Understanding the Three Hill Districts
+
+The following overview explains the region's geography and well-known places. It is **not a list of places currently cleared for foreign visitors**. Security restrictions, local instructions and permit conditions take precedence over any general destination description.
+
+### Rangamati and Kaptai Lake
+
+Rangamati is associated with **Kaptai Lake**, a large reservoir formed by the Kaptai hydroelectric project on the Karnaphuli River. The lake's wide water channels, wooded slopes and scattered settlements create a landscape unlike the densely populated plains. The Hanging Bridge and Buddhist religious sites are among the district's best-known landmarks.
+
+The lake is also part of a much more complicated local history: the reservoir's creation displaced communities and submerged settlements and agricultural land. Visitors should understand that the landscape is not simply a recreational lake; it is also part of the region's social history.
+
+### Bandarban
+
+Bandarban is known for steep ridges, forested valleys, waterfalls and highland viewpoints. Places often mentioned in travel material include Nilachal, Nilgiri, Boga Lake, Keokradong and Nafakhum. Some routes involve long journeys, trekking, river crossings or remote overnight stays.
+
+The remoteness that makes these landscapes attractive also increases practical risks. Mobile coverage, road access, medical facilities and evacuation options can be limited. Access to particular areas may be restricted independently of the general district-level permission process.
+
+### Khagrachhari and Sajek Valley
+
+Khagrachhari is known for hill scenery, caves and waterfalls. Alutila Cave, Richhang Waterfall and several viewpoints are among the places commonly included in local itineraries.
+
+**Sajek Valley is an important geographical distinction:** although visitors generally reach it by road from Khagrachhari, Sajek is in Baghaichhari Upazila of Rangamati District. Do not assume that permission to enter Khagrachhari automatically authorises travel to Sajek. Confirm the district jurisdiction, required approvals, route status and any additional restrictions before making arrangements.
+
+## Weather, Terrain and Natural Hazards
+
+Even when security conditions permit travel, the terrain and weather require careful planning.
+
+- **November to February:** Usually the most comfortable period for hill travel, with relatively lower rainfall and cooler conditions. This is a seasonal observation, not a recommendation to travel against an official advisory.
+- **March to May:** Temperatures and humidity rise. Exposed roads and strenuous walks can become tiring, and pre-monsoon storms are possible.
+- **June to October:** The monsoon brings heavy rain, swollen streams and rivers, slippery trails, possible flash flooding and landslide risk. Road journeys and boat services can be disrupted.
+
+Landslides are a particular concern on steep slopes and roads during or after heavy rain. Avoid trekking during severe weather, never cross a flooded stream, and follow local closure notices. The U.S. travel advisory also notes that landslides can occur in the Hill Tracts, particularly in Bandarban.
+
+## Health, Communications and Emergency Access
+
+The region's remote settlements and difficult terrain mean that emergency response may take longer than in major cities.
+
+- **Medical care:** Facilities in smaller hill towns and remote areas are limited. Serious injuries or illnesses may require transfer to a larger centre, and evacuation can be difficult when roads are blocked.
+- **Mobile connectivity:** Signal quality varies substantially. Do not assume that you will be able to call for help from a trekking route or remote village.
+- **Mosquito-borne disease:** Use insect repellent and suitable clothing. Ask a travel-health professional about health precautions relevant to your route and season before travelling.
+- **Trekking:** Remote walks should never be treated as casual, self-guided excursions. If travel is authorised, follow the approved route and local guidance.
+- **Insurance:** Obtain written confirmation from your insurer that the exact districts, activities and evacuation arrangements are covered. Ask specifically how its policy treats official government travel warnings.
+
+See our [Bangladesh Travel Health Guide](/bangladesh-travel-health/) for broader health preparation and [Bangladesh Travel Safety Guide](/bangladesh-travel-safety/) for general precautions.
 
 ## Respecting Local Communities
 
-The hills are home to many ethnic communities, including the Chakma, Marma, Tripura, Bawm, and others, with their own languages, religions, and customs. Visit as a guest, not as a spectator. Ask permission before photographing people, homes, and religious sites, dress modestly, remove shoes where required, and buy from local businesses. Read our [Cultural Etiquette Guide](/plan-your-trip/cultural-etiquette/) before you go.
+The Hill Tracts are home to multiple Indigenous communities, including Chakma, Marma, Tripura, Bawm, Mro, Tanchangya, and others. Their languages, religious practices, customary institutions and community life should not be treated as tourist attractions.
 
-## Safer Alternatives for Hills, Lakes and Nature
+If you are lawfully visiting an area and have the necessary permission:
 
-If your government advises against travel to the hills, or you do not want the added risk and paperwork, you can see similar scenery elsewhere in Bangladesh:
+- Ask before photographing people, homes, ceremonies or community spaces.
+- Follow local guidance at monasteries, temples, churches and other religious sites.
+- Do not enter a village, home, farm or community forest without an invitation.
+- Do not arrange interviews, research, donations or meetings with community members unless the relevant permissions have been obtained.
+- Buy from local businesses where appropriate, and avoid activities that exploit people or present their culture as a performance for visitors.
 
-- **Tea hills and forests:** [Sylhet](/destinations/sylhet-travel-guide/), [Srimangal](/destinations/srimangal-travel-guide/) and [Chattogram hill tarcts](/destinations/chattogram-hill-tracts/) offer tea estates, rivers, and swamp forest.
-- **Coastline:** The [Cox's Bazar Travel Guide](/destinations/cox-s-bazar-travel-guide/) covers beaches, Himchari, and Marine Drive.
-- **Mangrove wilderness:** The [Sundarbans Travel Guide](/destinations/sundarbans-travel-guide/) covers boat safaris and wildlife.
+Read our [Cultural Etiquette Guide](/plan-your-trip/cultural-etiquette/) before travelling elsewhere in Bangladesh.
 
-## Common Questions
+## Should You Book a Hotel or Tour in Advance?
 
-### Is it safe to visit the Chattogram Hill Tracts?
+Do not make non-refundable bookings in the Hill Tracts while your travel eligibility, government permission and the security situation remain uncertain. A hotel reservation does not establish that a district or attraction is open to foreign visitors.
 
-The risk is higher than in most of Bangladesh. The UK advises against all but essential travel and the US advises against all travel to the region, citing unrest, crime, terrorism, and kidnapping. Some visits take place without problems, but conditions can change quickly, and remote areas carry the most risk.
+If the relevant authorities permit your visit and your government advice allows it, use accommodation and transport providers that can confirm the exact approved itinerary and cancellation terms. Ask who is responsible for checking restrictions and what happens if permission is delayed, refused or withdrawn.
 
-### Do foreigners need a permit for Bandarban, Rangamati and Khagrachhari?
+For trips elsewhere in the country, see our [Accommodation in Bangladesh Guide](/plan-your-trip/accommodation-in-bangladesh/).
 
-Yes, foreign nationals need official permission to visit. The procedure and the authority involved have changed over time, so confirm current requirements with a licensed tour operator and the relevant district administration, and keep written proof of approval with you.
+## Alternatives for Hills, Forests and Nature
 
-### Is Bandarban safe for tourists?
+If the official warnings make the Hill Tracts unsuitable for your trip, Bangladesh has other landscapes that can be explored without entering this particular high-risk region. They are not identical substitutes, but they offer different kinds of nature and outdoor experiences:
 
-Bandarban is part of the area covered by the UK and US advice. Parts of the district have been closed to tourists for security operations in recent years, and trekking areas are remote, with limited signal and medical access. Check current conditions before you plan.
+- **Tea gardens and forest walks:** [Srimangal](/destinations/srimangal-travel-guide/) and [Sylhet](/destinations/sylhet-travel-guide/) offer tea-growing landscapes, wetlands, rivers and forest experiences. Check local access and safety advice for individual sites.
+- **Coastal scenery:** The [Cox's Bazar Travel Guide](/destinations/cox-s-bazar-travel-guide/) covers beaches, Himchari and the coastal road.
+- **Mangrove wilderness:** The [Sundarbans Travel Guide](/destinations/sundarbans-travel-guide/) explains boat-based nature trips and the rules for visiting the world's largest mangrove forest.
+- **Urban culture and history:** [Chattogram city](/destinations/chattogram-travel-guide/) is outside the FCDO's specific Chittagong Hill Tracts warning. It is a separate urban destination, not part of the Hill Tracts.
 
-### What is the best time to visit?
+Always check the latest national and regional advice for any alternative destination.
 
-November to February is usually the driest and most comfortable period. The monsoon, from roughly June to October, increases the risk of floods and landslides.
+## Frequently Asked Questions
+
+### Are the Chattogram Hill Tracts safe for foreign tourists?
+
+The UK advises against all but essential travel to the three hill districts, and the US advises against all travel there. The warnings reflect concerns including violence, criminal activity, kidnapping and limited emergency support. A visit may take place without incident, but that does not make the region low-risk or remove the need to follow official advice.
+
+### Which districts are included in the Chattogram Hill Tracts?
+
+The region consists of **Bandarban, Rangamati and Khagrachhari**. It does not include Chattogram city or every district in Chattogram Division.
+
+### Do foreign nationals need permission to visit the Hill Tracts?
+
+Foreign visitors should expect to obtain advance government permission and comply with notification requirements. The district procedures differ. Rangamati and Khagrachhari have separate official online systems, while Bandarban has its own district arrangements. Confirm the current process with each district administration before making plans.
+
+### Is a permit enough to make the trip safe?
+
+No. Permission is an administrative requirement, not a security guarantee. It does not override your government's travel advice, ensure that every route is safe, or guarantee emergency assistance.
+
+### Is Sajek Valley in Khagrachhari or Rangamati?
+
+Sajek Valley is administratively in **Rangamati District**, in Baghaichhari Upazila. The usual road approach is through Khagrachhari, which can cause confusion. Confirm the permissions required for both the route and destination.
+
+### Is Chattogram city included in the Hill Tracts travel warning?
+
+No. The FCDO specifically states that Chattogram city and other districts of Chattogram Division are not included in its Chittagong Hill Tracts warning. However, check the full country advice for other risks that may affect the city.
+
+### When is the best season for the Hill Tracts?
+
+November to February is generally more comfortable and less rainy than the monsoon period. However, favourable weather does not remove security risks or permit requirements. Do not use the season alone as a reason to travel.
 
 ## Plan the Rest of Your Bangladesh Trip
 
-These guides can help you plan a trip that avoids or adds to the hills:
+For destinations and practical travel information elsewhere in the country, explore:
 
+- [All Destinations in Bangladesh](/destinations/)
+- [Chattogram Travel Guide](/destinations/chattogram-travel-guide/)
 - [Dhaka Travel Guide](/destinations/dhaka-travel-guide/)
 - [Sylhet Travel Guide](/destinations/sylhet-travel-guide/)
 - [Srimangal Travel Guide](/destinations/srimangal-travel-guide/)
+- [Cox's Bazar Travel Guide](/destinations/cox-s-bazar-travel-guide/)
 - [Sundarbans Travel Guide](/destinations/sundarbans-travel-guide/)
-- [All Bangladesh destinations](/destinations/)
-- [Plan your trip to Bangladesh](/plan-your-trip/)
-- [Bangladesh Travel Safety Advice](/bangladesh-travel-safety/)
+- [Plan Your Trip to Bangladesh](/plan-your-trip/)
+- [Bangladesh Visa Guide](/plan-your-trip/bangladesh-visa/)
+- [Transport in Bangladesh](/plan-your-trip/transport-in-bangladesh/)
+- [Bangladesh Travel Safety Guide](/bangladesh-travel-safety/)
+- [Bangladesh Travel Health Guide](/bangladesh-travel-health/)
 
-Before departure, check your government's current travel advice, permit requirements, weather, and local closure notices. Official notices and on-the-ground instructions should take priority over older travel information.
+**Before considering a visit to the Hill Tracts, read your government's latest regional advice, confirm the current requirements with the relevant district administrations, and obtain written permission before travelling. If the advice is against travel, choose another destination rather than treating a permit or a tour booking as an exception.**

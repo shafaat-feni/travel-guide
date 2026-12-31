@@ -1,141 +1,242 @@
 ---
-title: "Sylhet Travel Guide: Tea Gardens, Shrines, Ratargul & Jaflong"
-description: "Plan a trip to Sylhet, Bangladesh: Hazrat Shah Jalal Shrine, Ratargul Swamp Forest, Jaflong, Lalakhal, tea estates, the best season, transport from Dhaka, and safety advice."
+title: "Sylhet Travel Guide: Ratargul, Jaflong, Lalakhal & Tea Gardens"
+description: "Plan a trip to Sylhet, Bangladesh. Discover Ratargul Swamp Forest, Jaflong, Bisnakandi, Lalakhal, tea gardens and shrines, with seasonal advice, transport options, safety tips and a practical itinerary."
 publishDate: 2026-10-18
+updatedDate: 2026-12-31
 draft: false
 category: "Destinations"
 region: "Northeastern Bangladesh (Sylhet Division)"
-bestTimeToVisit: "October to March"
+bestTimeToVisit: "November to March for clear rivers; June to September for flooded forests and hill streams"
 featuredImage: "/images/destinations/sylhet-jaflong.webp"
-featuredImageAlt: "Hills and clear river water at Jaflong in Sylhet Division"
+featuredImageAlt: "The river and green hills of Jaflong in Sylhet, Bangladesh"
 sources:
-  - title: "Sylhet District Portal"
-    url: "https://www.sylhet.gov.bd/"
-    publisher: "Sylhet District Administration"
-    accessedDate: "2026-10-21"
-  - title: "Bangladesh Forest Department"
-    url: "https://bforest.gov.bd/"
-    publisher: "Ministry of Environment, Forest and Climate Change"
-    accessedDate: "2026-10-21"
+  - title: "Visit Sylhet: Places to Visit"
+    url: "https://visitsylhet.bd/en/places"
+    publisher: "Visit Sylhet"
+    accessedDate: "2026-12-31"
+  - title: "Visit Sylhet: When to Go"
+    url: "https://visitsylhet.bd/en/when-to-go"
+    publisher: "Visit Sylhet"
+    accessedDate: "2026-12-31"
+  - title: "Ratargul Swamp Forest"
+    url: "https://beautifulbangladesh.gov.bd/district-destination/sylhet/green-zone/25"
+    publisher: "Bangladesh Tourism Board"
+    accessedDate: "2026-12-31"
+  - title: "Osmani International Airport, Sylhet"
+    url: "https://new.caab.gov.bd/airports/osmani.html"
+    publisher: "Civil Aviation Authority of Bangladesh"
+    accessedDate: "2026-12-31"
   - title: "Bangladesh Railway"
     url: "https://railway.gov.bd/"
     publisher: "Ministry of Railways, Government of Bangladesh"
-    accessedDate: "2026-10-21"
-seoTitle: "Sylhet Travel Guide: Ratargul, Jaflong, Tea Gardens & Transport"
-seoDescription: "Plan your Sylhet trip with advice on Ratargul Swamp Forest, Jaflong, Lalakhal, tea estates, Shah Jalal Shrine, trains and flights from Dhaka, and safety."
+    accessedDate: "2026-12-31"
+  - title: "Bangladesh Railway E-Ticketing Service"
+    url: "https://eticket.railway.gov.bd/"
+    publisher: "Bangladesh Railway"
+    accessedDate: "2026-12-31"
+  - title: "Bangladesh Travel Advice: Safety and Security"
+    url: "https://www.gov.uk/foreign-travel-advice/bangladesh/safety-and-security"
+    publisher: "UK Foreign, Commonwealth & Development Office"
+    accessedDate: "2026-12-31"
+seoTitle: "Sylhet Travel Guide: Ratargul, Jaflong, Lalakhal & More"
+seoDescription: "Explore Sylhet, Bangladesh: Ratargul Swamp Forest, Jaflong, Bisnakandi, Lalakhal, tea gardens and shrines. Find the best time to visit, how to get there and practical travel advice."
 ---
 
-Sylhet, in northeastern Bangladesh, combines tea estates, hill-fed rivers, wetlands, and one of the country's most important Sufi shrines. Many of its best-known sights sit close to the Meghalaya border in India, which gives the region its blue-green rivers and its stone-bedded streams. Most visitors base themselves in Sylhet city and make day trips, so the main planning decisions are the season, the order of the trips, and how to arrange boats and transport.
+Sylhet is one of Bangladesh's most scenic regions, known for tea gardens, rivers flowing from the Meghalaya hills, freshwater wetlands and important Sufi shrines. Most travellers stay in Sylhet city and explore the surrounding attractions on day trips. The best places to visit depend strongly on the season: winter brings clearer rivers around Jaflong and Lalakhal, while the monsoon transforms Ratargul and the hill streams.
 
-## Find a Hotel in Sylhet
+This guide focuses on the main attractions around Sylhet city and explains how to plan them efficiently. It also points out where conditions have changed, so you can make decisions using realistic expectations rather than relying on outdated travel photos.
 
-Sylhet city is the practical base for most itineraries, since Ratargul, Bisnakandi, Lalakhal, and Jaflong are all day trips from it. Compare locations, guest reviews, and cancellation terms before booking. A hotel near the railway station or the main city sights saves time on early starts. Resorts closer to the tea estates and the Tamabil road suit travellers who want a quieter stay, but check how you will reach them after dark.
+## Where to Stay in Sylhet
 
-## When to Visit Sylhet
+Sylhet city is the most convenient base for a first visit. It offers the widest choice of hotels, restaurants, transport and access to day-trip routes. Staying near the city centre, Zindabazar or the main transport links makes it easier to arrange early departures.
 
-October to March is the most comfortable period for general sightseeing, with lower rainfall, firmer paths, and easier road and boat access. December and January are cooler and popular with domestic visitors, so book hotels and cars early around holidays and weekends.
+If you prefer a quieter stay, consider a resort near the tea estates or along the Sylhet–Tamabil road. These properties can be attractive for a slower trip, but check the distance to restaurants, transport availability after dark and whether the property can arrange reliable transfers.
 
-The monsoon (roughly June to October) changes the region significantly. Ratargul is at its most striking when the swamp is flooded and boats move between half-submerged trees, which is why many visitors time it for the high-water months. The trade-off is heavier rain, swollen rivers, and a real risk of flooding. Severe floods have disrupted Sylhet, including road and rail links, in recent years. In the drier months, water levels in the swamp and the border streams drop, and boat routes can become shorter or restricted.
+Compare locations, recent guest reviews, cancellation terms and the total price before booking. For more advice on hotel types, booking and choosing a suitable area, see our [Bangladesh Accommodation Guide](/plan-your-trip/accommodation-in-bangladesh/).
 
-Check the forecast and local conditions before committing to a date, and keep your schedule flexible. See our [Best Time to Visit Bangladesh guide](/plan-your-trip/best-time-to-visit/) for seasonal planning across the country.
+## Best Time to Visit Sylhet
+
+There is no single best season for every attraction in Sylhet. The dry season and monsoon offer quite different experiences.
+
+### November to March: Clear Rivers and Easier Travel
+
+This is generally the most comfortable period for sightseeing. Rainfall is lower, roads and trails are usually easier to manage, and the water at Jaflong and Lalakhal is more likely to appear clear or turquoise. December and January are popular domestic travel months, so accommodation and private transport can be in higher demand during weekends and holidays.
+
+### June to September: Monsoon Landscapes
+
+The monsoon brings heavy rain, fuller rivers and the most dramatic conditions at Ratargul Swamp Forest, Bisnakandi and some of the waterfalls near the border. Ratargul is particularly known for boat journeys among trees standing in floodwater.
+
+However, heavy rainfall can also cause flash floods, strong currents, road disruption and sudden changes in river conditions. Do not assume that a high water level automatically means a safe visit. Check local conditions before travelling and follow instructions from boat operators and authorities.
+
+### October and the Shoulder Months
+
+October can offer a useful balance: rainfall often begins to ease while rivers and wetlands may still hold substantial water. April and May are hot and humid, with thunderstorms and the possibility of early flash flooding near the hills.
+
+The best timing varies by destination. Check the <a href="https://visitsylhet.bd/en/when-to-go" target="_blank" rel="noopener noreferrer">Visit Sylhet month-by-month guide</a> before finalising your itinerary, and read our [Best Time to Visit Bangladesh guide](/plan-your-trip/best-time-to-visit/).
 
 ## Best Places to Visit in Sylhet
 
-### Hazrat Shah Jalal Shrine
+### Hazrat Shahjalal Shrine
 
-The shrine of Hazrat Shah Jalal, the 14th-century Sufi saint associated with the spread of Islam in the region, is in the city and is one of the most visited religious sites in Bangladesh. It is an active place of worship. Dress modestly, covering shoulders and legs, and women should carry a scarf for the head. Remove shoes at the entrance, keep your voice low, and ask before photographing people at prayer. Our [Cultural Etiquette Guide](/plan-your-trip/cultural-etiquette/) explains what to expect.
+The shrine of Hazrat Shahjalal, a 14th-century Sufi saint closely associated with the spread of Islam in the region, is one of Sylhet's most important religious sites. It is an active place of worship and a major destination for pilgrims.
 
-The shrine of Hazrat Shah Paran, on the outskirts of the city, is another important pilgrimage site and can be combined with a half-day of city sightseeing.
+Dress modestly, covering your shoulders and legs. Remove your shoes where required, keep your voice low and ask permission before photographing worshippers. Women may find it useful to carry a scarf. Read our [Cultural Etiquette Guide](/plan-your-trip/cultural-etiquette/) for more advice on visiting religious places in Bangladesh.
 
-### Sylhet City Landmarks
+### Hazrat Shah Paran Shrine
 
-Keane Bridge over the Surma River, Chandni Ghat, Ali Amjad's Clock, and Khadimnagar National Park are among the other places that can be covered in a half-day in and around the city. They are useful for the first afternoon, or for a day when rain makes the outlying sights impractical.
+Located on the eastern side of Sylhet city, the shrine of Hazrat Shah Paran is another important pilgrimage site. It can be combined with other city visits if you have a half-day available.
 
-### Tea Estates Around Sylhet
+### Keane Bridge and Ali Amjad's Clock
 
-Tea is a defining part of the Sylhet landscape. Malnicherra and Lakkatura are two of the best-known estates close to the city, and several others, including Khadim and Tarapur, can be reached with a short ride. These are working estates, so access conditions vary. Stay on paths, do not pick leaves, ask before photographing workers, and respect any signs or instructions at gates. Early morning and late afternoon give the best light and the most comfortable temperatures.
+Keane Bridge crosses the Surma River and is one of Sylhet's best-known landmarks. Nearby, Ali Amjad's Clock is a historic clock tower on the riverfront. The area around the bridge and Chandni Ghat offers a glimpse of everyday city life and is convenient for a short visit between longer excursions.
 
-For a longer tea-country trip, read our [Srimangal Travel Guide](/destinations/srimangal-travel-guide/).
+### Tea Gardens Near Sylhet City
+
+Tea estates are a defining feature of the Sylhet landscape. Malnicherra, often described as Bangladesh's oldest commercial tea garden, and Lakkatura are among the best-known estates close to the city.
+
+These are working agricultural properties, not necessarily public parks. Access may be restricted or may require permission, so do not assume that every plantation road or factory is open to visitors. Follow signs and staff instructions, stay on permitted paths, do not pick tea leaves and ask before photographing workers. Early morning and late afternoon are usually more comfortable times to explore.
+
+For a longer stay among rolling tea gardens, forest trails and tea-country attractions, continue to our [Srimangal Travel Guide](/destinations/srimangal-travel-guide/).
 
 ### Ratargul Swamp Forest
 
-Ratargul, in Gowainghat Upazila about 16 km from Sylhet city, is widely described as Bangladesh's only freshwater swamp forest. Small wooden boats take visitors along channels through the trees, and the experience depends heavily on water level and the time of day. Early in the day is usually quieter and better for birds.
+Ratargul, in Gowainghat Upazila, is a freshwater swamp forest protected by the Bangladesh Forest Department. It is one of Sylhet's most distinctive natural attractions. During the rainy season, water rises among the trees and visitors explore the flooded forest by small wooden boat.
 
-Foreign visitors normally pay higher entry and boat fees than Bangladeshi nationals, and the amounts can change, so confirm current costs at the forest office before paying. Use boats that carry life jackets, keep your group within the recommended boat capacity, and do not leave litter. The forest is under pressure from visitor numbers, encroachment, and pollution, so avoid single-use plastics and keep noise to a minimum.
+The experience changes considerably with water level. From roughly June to September, the forest is usually at its most recognisable as a flooded woodland. During drier months, water levels fall and boat routes may be shorter or limited. An early visit can be quieter and offers better opportunities to observe birds.
 
-### Bisnakandi and Sada Pathor
+You normally arrange a boat at one of the local landing points. Confirm the boat fare and any entry charge before setting off, as fees and arrangements can change. Small boats have limited capacity: do not overload them, sit low and remain seated. Ask for a properly fitting life jacket before boarding. The forest's watchtower has been reported closed as unsafe, so do not assume it is open.
 
-Bisnakandi (also written Bichanakandi), roughly 25 km from the city, is known for clear streams running over stone beds below the Khasi hills, with views towards Meghalaya. Sada Pathor, nearby, is a similar landscape. Water level and weather determine how the area looks and whether boat access is practical.
+Keep noise low, take all rubbish back with you and avoid disturbing wildlife. For official background, see the <a href="https://beautifulbangladesh.gov.bd/district-destination/sylhet/green-zone/25" target="_blank" rel="noopener noreferrer">Bangladesh Tourism Board’s Ratargul information</a>.
 
-### Lalakhal
+### Bisnakandi (Bichanakandi)
 
-Lalakhal is a river channel in Kanaighat Upazila, known for blue-green water framed by tea-covered hills. It is usually seen by boat, and the surrounding area is humid and insect-heavy, so bring repellent. Boats are commonly arranged at the Sharighat landing, and a local boatman who knows the channels is worth having.
+Bisnakandi, also written Bichanakandi, is in Gowainghat near the Meghalaya hills. It is known for streams flowing over stone beds beneath layered hills, with waterfalls and misty scenery during the rainy season.
+
+The usual route from Sylhet city is by road to Hadarpar, followed by a local boat journey to the main viewing area. The appearance of the river and the practicality of the boat trip depend on rainfall and water levels. During heavy rain, currents can become dangerous; do not enter the water or walk across slippery rocks without local safety guidance.
+
+Bisnakandi is a border-area destination. Stay on the Bangladesh side and follow instructions from the Border Guard Bangladesh (BGB).
 
 ### Jaflong
 
-Jaflong lies at the foot of the Khasi hills on the Piyain River, about 55 to 60 km from Sylhet city. It is known for stone-bedded streams, views across the Indian border, and nearby tea gardens. It is also a heavily visited domestic destination, and weekends and holidays can be crowded. Quarrying has affected parts of the surrounding area, so the best viewpoints and boat trips are those organised through local operators at the main landing points.
+Jaflong lies beside the Piyain River, around 60 km from Sylhet city, with the Khasi hills of Meghalaya visible across the border. It is one of the region's best-known destinations for river scenery, hill views and boat trips.
 
-The Tamabil border crossing is nearby. Treat the border as a restricted area, follow instructions from the Border Guard Bangladesh (BGB), and never cross a marked boundary line, even by boat or on foot.
+The dry months, particularly November to February, are generally better for clearer water and calmer boat journeys. During the monsoon, the river becomes fuller and may turn brown, while waterfalls become more visible on the hills.
+
+An important point for visitors: years of stone extraction have reduced parts of the river's former stone beds. Some photographs circulating online show a more extensive landscape of stones than visitors may find today. Weekends and public holidays can also be crowded, so leave early if you are travelling from Sylhet city.
+
+Jaflong is close to the international border. Remain within Bangladesh, obey BGB instructions and never cross marked boundaries. The destination guidance states that swimming is prohibited in the area; treat the river as hazardous, especially after rain. Wear a life jacket on boats and leave the exposed riverbed immediately if water levels rise or the current becomes stronger.
+
+### Lalakhal
+
+Lalakhal, in Jaintiapur Upazila, is known for the Sari River, whose water can appear strikingly blue-green in the dry season. Tea gardens and small settlements line parts of the river, and boat trips are the main reason to visit.
+
+Boats are commonly arranged from the Sharighat area. Agree on the total fare, route and expected duration before boarding. The distinctive river colour is most likely to be seen from November to March; heavy rain can make the water cloudy or brown. Lalakhal and Jaflong lie along the same general road corridor, so they can sometimes be combined into a long day trip.
+
+### Sada Pathor, Bholaganj
+
+Sada Pathor is a river landscape at Bholaganj in Companiganj Upazila, where water from the Meghalaya hills flows across a broad riverbed. It was widely photographed for its white stones and clear water.
+
+The landscape has changed significantly. Large-scale stone removal in 2024 and 2025 stripped much of the riverbed, and the remaining stones and water depth can vary. Recovered stones have reportedly been returned only in part. Do not rely on older photographs when deciding whether to visit; check recent local images or ask a reliable local contact about current conditions.
+
+The usual route is by road to the Bholaganj 10 No. Ghat, followed by a short boat ride. Avoid entering the water where the riverbed has been excavated, as depth can change suddenly. Strong currents are possible after heavy rain, so wear a life jacket and follow local instructions.
+
+Sada Pathor is in a different direction from Jaflong and Lalakhal. It is better planned as a separate half-day trip rather than squeezed into the same day.
+
+### Other Places in the Wider Sylhet Region
+
+If you have additional time, the wider Sylhet Division offers several attractions beyond the city and its most popular day trips:
+
+- **Madhabkunda Waterfall:** A major waterfall in Moulvibazar District, best considered as a separate excursion.
+- **Hakaluki Haor:** A large wetland spanning parts of Moulvibazar and Sylhet districts. Winter is a good time for birdwatching, while the monsoon turns the wetland into a vast expanse of water.
+- **Lawachara National Park:** A protected forest near Srimangal, known for its biodiversity and walking trails. Combine it with a visit to the tea gardens around Srimangal.
+- **Tanguar Haor:** A major wetland in Sunamganj District, known for its seasonal water landscapes and birdlife. It requires separate planning and should not be treated as a quick trip from Sylhet city.
+
+For tea gardens and forest attractions around Srimangal, see our [Srimangal Travel Guide](/destinations/srimangal-travel-guide/).
 
 ## How to Get to Sylhet
 
-### By train
+### By Train from Dhaka
 
-Bangladesh Railway runs several intercity services between Dhaka and Sylhet, including the Parabat, Jayantika, Kalni, and Upaban Express trains. Trains depart from Dhaka's Kamalapur Railway Station, and some stop at Biman Bandar (the airport station). Seat classes, operating days, and timings change, and services can be suspended during floods, so confirm details on the official <a href="https://railway.gov.bd/" target="_blank" rel="nopener noreferrer">Bangladesh Railway website</a> and its e-ticketing service before you travel. Book early during peak season and festival weeks.
+Bangladesh Railway operates intercity services between Dhaka and Sylhet. The established services have included Parabat Express, Jayantika Express, Kalni Express and Upaban Express, although operating days, departure times, seat availability and service arrangements can change.
 
-### By air
+The journey usually takes several hours, so compare the current timetable and seat classes before choosing a train. Book through the official <a href="https://eticket.railway.gov.bd/" target="_blank" rel="noopener noreferrer">Bangladesh Railway e-ticketing service</a> or check railway notices at <a href="https://railway.gov.bd/" target="_blank" rel="noopener noreferrer">Bangladesh Railway</a>. Do not rely on an old timetable copied from a travel blog, particularly around public holidays or periods of disruption.
 
-Osmani International Airport (ZYL) in Sylhet has domestic services from Dhaka. Airlines and schedules vary by date and season, so check directly with carriers before finalising your plan. Allow time for the road transfer from the airport to the city, especially in the rainy months.
+Some services may stop at Biman Bandar railway station near Dhaka's airport. Confirm the current stopping pattern when booking if you are connecting from an international flight.
 
-If you are arriving from abroad and connecting to a domestic flight or train, read our [Dhaka Airport Arrival Guide](/plan-your-trip/dhaka-airport-arrival-guide/) first.
+### By Air
 
-### By bus or private car
+Osmani International Airport (ZYL) serves Sylhet and is located approximately 15 km northeast of the city. Domestic flights connect Sylhet with Dhaka, while international services may also operate depending on the airline and route.
 
-Intercity buses and private cars run between Dhaka and Sylhet. The road distance is roughly 240 km, but journey time depends on traffic, road works, and the season. A hired car with a driver gives flexibility for stops, although it is not guaranteed to be faster than the train.
+Flight frequency and schedules can change, so check directly with the airline before making onward arrangements. For airport information, visit the <a href="https://new.caab.gov.bd/airports/osmani.html" target="_blank" rel="noopener noreferrer">Civil Aviation Authority of Bangladesh’s Osmani Airport page</a>.
 
-For a wider overview of transport options, read our [Transport in Bangladesh guide](/plan-your-trip/transport-in-bangladesh/).
+If you are arriving in Bangladesh through Dhaka and then connecting to Sylhet, read our [Dhaka Airport Arrival Guide](/plan-your-trip/dhaka-airport-arrival-guide/).
 
-### Getting around Sylhet
+### By Bus or Private Car
 
-Within the city, CNG auto-rickshaws and taxis are the usual options. For day trips to Ratargul, Bisnakandi, Lalakhal, and Jaflong, many visitors hire a car with a driver or share a CNG for the day. Agree the fare, the route, and the waiting time before departure, and settle boat prices at the landing point before you board. Public buses run to Jaflong and are the cheapest option, but they are less convenient for combining several stops.
+Intercity buses operate between Dhaka and Sylhet. A private car with a driver offers flexibility for stops along the way, but road travel time depends on traffic, road conditions and weather. During the monsoon, flooding or heavy rain can disrupt routes.
 
-## Safety in Sylhet
+For a comparison of trains, buses, domestic flights and local transport, see our [Transport in Bangladesh Guide](/plan-your-trip/transport-in-bangladesh/).
 
-- Wear a life jacket on every boat, including small wooden boats, and do not overload them.
-- Treat rivers and streams with caution. Currents can be strong after rain, and stones are slippery. Swim only where local people confirm it is safe, and never alone.
-- Avoid travelling to the border areas in heavy rain or flood conditions, and follow instructions from police and BGB personnel.
-- Carry your passport or a clear copy, since border-area roads may have checkpoints.
-- Keep to marked paths in tea estates and forest areas, and use insect repellent, particularly at Lalakhal and Ratargul.
-- Check road and train conditions during the monsoon, as floods can cut routes at short notice.
+## Getting Around Sylhet
 
-For general precautions and emergency contacts, read our [Bangladesh Travel Safety Guide](/bangladesh-travel-safety/). For vaccinations, water safety, and insect protection, see [Bangladesh Travel Health](/bangladesh-travel-health/).
+CNG auto-rickshaws, taxis and app-based ride-hailing services are useful for getting around Sylhet city, subject to local availability. For attractions outside the city, many visitors hire a car with a driver for the day. This is often the simplest way to combine several stops, but agree the route, total fare, waiting time and any additional charges before departure.
 
-## Food, Money and Practical Tips
+Local buses and shared CNGs can be cheaper for individual routes, but they may not be convenient when visiting several attractions in one day. At boat landing points, confirm the fare, journey duration and return arrangements before boarding. Avoid paying the full amount to an unverified person who approaches you away from the official or commonly used ghat.
 
-- **Local food:** Sylhet is known for its distinctive regional cooking, including seven-colour tea (a layered tea drink, usually associated with nearby Srimangal), shatkora-flavoured dishes, and a wide range of fish dishes. Choose busy restaurants and ask about ingredients if you have allergies.
-- **Cash:** Carry Bangladeshi taka for boats, entrance fees, and small purchases. Cards are unlikely to be accepted at landing points or small stalls. See our [Money and Currency Guide](/plan-your-trip/money-and-currency/).
-- **Connectivity:** Mobile signal can be patchy near the border and in hill areas. Download maps before leaving the city and review our [SIM Cards and eSIMs Guide](/plan-your-trip/sim-cards-and-esims/).
-- **What to pack:** Light, quick-drying clothing, a rain jacket, sturdy sandals or shoes with grip, sun protection, insect repellent, and a waterproof bag for phones and cameras.
-- **Respect for local communities:** Parts of the region are home to Khasi and other communities. Ask permission before taking photographs of people or homes.
+## Safety Tips for Sylhet
 
-## Suggested Three-Day Plan
+Sylhet's main travel risks are often related to rivers, weather, road conditions and its proximity to the international border. Keep these precautions in mind:
 
-**Day 1:** Arrive in Sylhet, visit the Shah Jalal Shrine and nearby city landmarks, then spend the late afternoon at a tea estate close to the city.
+- **Wear a life jacket on every boat.** Do not board an overloaded boat or one without suitable safety equipment.
+- **Do not swim in fast-flowing rivers.** Currents can become dangerous after rainfall, even when the water looks calm near the bank.
+- **Treat border areas carefully.** Jaflong, Bisnakandi and other places near the India–Bangladesh border require you to stay within Bangladesh and follow BGB instructions. Never cross a marked boundary.
+- **Check weather and river conditions.** Flash floods and rising water can make roads, boat routes and riverbanks unsafe at short notice.
+- **Avoid exposed rocks and riverbeds during rising water.** Leave immediately if the current strengthens or water levels change.
+- **Use authorised or locally recognised boat services.** Agree fares before departure and confirm the return plan.
+- **Protect yourself from insects and sun.** Carry repellent, drinking water, sun protection and suitable footwear.
+- **Keep valuables secure.** Use reputable transport, especially after dark, and avoid isolated places alone.
 
-**Day 2:** Leave early for Ratargul and take a boat through the swamp forest in the morning. Continue towards Jaflong in the afternoon, and plan the return before dark.
+For wider guidance, emergency contacts and current country-level advice, read our [Bangladesh Travel Safety Guide](/bangladesh-travel-safety/). For health precautions, see [Bangladesh Travel Health](/bangladesh-travel-health/). International visitors should also review their government's latest travel advice before departure; the <a href="https://www.gov.uk/foreign-travel-advice/bangladesh/safety-and-security" target="_blank" rel="noopener noreferrer">UK Foreign, Commonwealth & Development Office’s Bangladesh advice</a> is one official reference.
 
-**Day 3:** Spend the morning at Lalakhal and Bisnakandi, which lie in the same general direction as Jaflong, or continue by train to Srimangal and the tea country.
+## Food, Money and What to Pack
 
-The exact order depends on water levels, weather, and boat availability. Allow slack in the schedule, particularly in the monsoon.
+- **Try Sylheti food:** Look for dishes flavoured with shatkora, a distinctive citrus fruit used in regional cooking, as well as local fish preparations and traditional Bengali meals. Seven-colour tea is more closely associated with nearby Srimangal, but it is often offered on wider Sylhet itineraries.
+- **Carry cash:** Keep Bangladeshi taka for CNG rides, boat fares, small shops and local entrance fees. Do not assume that card payments are available at rural landing points. See our [Money and Currency Guide](/plan-your-trip/money-and-currency/).
+- **Download maps:** Mobile coverage may be weaker in remote river and border areas. Download maps before leaving the city and review our [SIM Cards and eSIMs Guide](/plan-your-trip/sim-cards-and-esims/).
+- **Pack for the season:** Bring light clothing, a rain jacket during the wet months, shoes or sandals with good grip, insect repellent, sun protection and a waterproof bag for electronics.
+- **Respect local communities:** Ask permission before photographing people, homes or religious activities. Be considerate when visiting tea gardens and villages.
+
+## Suggested Three-Day Sylhet Itinerary
+
+Three full days allow you to see the city and several of the best-known natural attractions without trying to cover the entire division.
+
+### Day 1: Sylhet City and Tea Gardens
+
+Visit Hazrat Shahjalal Shrine, then explore Keane Bridge, Ali Amjad's Clock and the Surma riverfront. If access is permitted, spend part of the afternoon at a tea estate near the city. Visit Shah Paran Shrine if time allows.
+
+### Day 2: Ratargul and the Gowainghat Area
+
+Leave early for Ratargul Swamp Forest and take a boat trip if water levels and local conditions allow. You can consider adding Bisnakandi if weather, road access and boat conditions make the longer day practical. Do not force both stops into the schedule during heavy rain.
+
+### Day 3: Choose One Route
+
+- **Jaflong and Lalakhal:** A good combination for river scenery, hill views and boat trips along the Sylhet–Tamabil corridor. Start early, especially on weekends and public holidays.
+- **Sada Pathor:** Choose this as a separate trip towards Bholaganj. Check the current riverbed condition before travelling, as the landscape has changed considerably.
+
+If you have a fourth day, consider a separate excursion to Srimangal, Madhabkunda or Hakaluki Haor rather than trying to cover them as add-ons to a packed Sylhet itinerary.
+
+The best order depends on the season, water levels, weather and local access. Keep some flexibility in your plan, especially from May to September.
 
 ## Plan the Rest of Your Bangladesh Trip
 
-Sylhet fits easily into a wider trip that starts in Dhaka and continues to other regions. These guides can help you connect the pieces:
+Sylhet works well as part of a wider Bangladesh itinerary, whether you travel onward to the tea country of Srimangal, return to Dhaka or continue to the coast. These guides will help you plan the next stage:
 
 - [Dhaka Travel Guide](/destinations/dhaka-travel-guide/)
-- [All Bangladesh destinations](/destinations/)
-- [Plan your trip to Bangladesh](/plan-your-trip/)
-- [Cultural Etiquette & Dress Code](/plan-your-trip/cultural-etiquette/)
-- [Transport & Train Booking Guide](/plan-your-trip/transport-in-bangladesh/)
+- [Srimangal Travel Guide](/destinations/srimangal-travel-guide/)
+- [All Bangladesh Destinations](/destinations/)
+- [Plan Your Trip to Bangladesh](/plan-your-trip/)
+- [Bangladesh Accommodation Guide](/plan-your-trip/accommodation-in-bangladesh/)
+- [Best Time to Visit Bangladesh](/plan-your-trip/best-time-to-visit/)
+- [Transport in Bangladesh](/plan-your-trip/transport-in-bangladesh/)
 
-Before departure, check current train schedules, weather, river conditions, and local restrictions. Official notices and on-the-ground instructions should take priority over older travel information.
+Before setting out, recheck train schedules, weather forecasts, river conditions, boat availability and any local restrictions. Conditions in Sylhet can change quickly, so current local instructions should take priority over older travel information.

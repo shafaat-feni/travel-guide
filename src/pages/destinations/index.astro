@@ -1,3 +1,4 @@
+
 ---
 import BaseLayout from '@layouts/BaseLayout.astro';
 import Breadcrumbs from '@components/Breadcrumbs.astro';
@@ -5,16 +6,18 @@ import ArticleCard from '@components/ArticleCard.astro';
 import { getCollection } from 'astro:content';
 
 const destinations = await getCollection('destinations', ({ data }) => !data.draft);
-const sortedDestinations = destinations.sort((a, b) => a.data.title.localeCompare(b.data.title));
+const sortedDestinations = destinations.sort((a, b) =>
+  a.data.title.localeCompare(b.data.title)
+);
 
 const breadcrumbs = [
   { name: 'Destinations', path: '/destinations/' }
 ];
 ---
 
-<BaseLayout 
-  title="Bangladesh Destination Guides — Dhaka, Sylhet, Cox's Bazar & More"
-  description="Comprehensive travel guides to major destinations across Bangladesh, including historic sites, natural wonders, tea gardens, and coastal regions."
+<BaseLayout
+  title="Bangladesh Destinations: Travel Guides & Places to Visit"
+  description="Explore the best places to visit in Bangladesh with practical destination guides covering cities, beaches, natural attractions, heritage sites, transport and travel tips."
 >
   <div class="container section">
     <Breadcrumbs items={breadcrumbs} />
@@ -22,37 +25,83 @@ const breadcrumbs = [
     <header class="hub-header">
       <h1 class="hub-title">Destinations in Bangladesh</h1>
       <p class="hub-subtitle">
-        Explore detailed guides for major cities, coastal beaches, ancient heritage sites, and mangrove forests.
+        Discover where to go in Bangladesh, from historic cities and
+        tropical beaches to tea gardens, river landscapes and natural
+        wonders. Explore our destination guides to plan your visit.
       </p>
     </header>
 
-    {sortedDestinations.length > 0 ? (
-      <div class="cards-grid">
-        {sortedDestinations.map((dest) => (
-          <ArticleCard 
-            title={dest.data.title}
-            description={dest.data.description}
-            url={`/destinations/${dest.slug}/`}
-            category={dest.data.category}
-            image={dest.data.featuredImage}
-            imageAlt={dest.data.featuredImageAlt}
-			updatedDate={dest.data.updatedDate}
-          />
-        ))}
+    <aside class="travel-warning" aria-label="Important travel advisory">
+      <h2>Important Travel Advisory: Chattogram Hill Tracts</h2>
+      <p>
+        International travel advisories currently warn of security risks
+        in the Chattogram Hill Tracts, comprising Rangamati, Khagrachari
+        and Bandarban. Some governments advise against non-essential
+        travel or recommend reconsidering visits to this region.
+        Before making plans, check your government's latest travel
+        advice and confirm any local travel restrictions or permission
+        requirements with the relevant Bangladeshi authorities.
+      </p>
+      <p class="advisory-links">
+        Check official guidance:
+        <a
+          href="https://www.gov.uk/foreign-travel-advice/bangladesh/regional-risks"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          UK Foreign Travel Advice
+        </a>
+        <span aria-hidden="true">·</span>
+        <a
+          href="https://www.smartraveller.gov.au/destinations/asia/bangladesh"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Australian Travel Advice
+        </a>
+      </p>
+    </aside>
+
+    <section class="destinations-section" aria-labelledby="destinations-heading">
+      <div class="section-heading">
+        <h2 id="destinations-heading">Explore Bangladesh's Destinations</h2>
+        <p>
+          Select a destination below to discover its main attractions,
+          how to get there, where to stay and practical travel advice.
+        </p>
       </div>
-    ) : (
-      <div class="editorial-notice">
-        <p>Our destination guides are currently being prepared. Check back shortly for complete guides to Dhaka, Sylhet, Cox's Bazar, and the Sundarbans.</p>
-      </div>
-    )}
+
+      {sortedDestinations.length > 0 ? (
+        <div class="cards-grid">
+          {sortedDestinations.map((dest) => (
+            <ArticleCard
+              title={dest.data.title}
+              description={dest.data.description}
+              url={`/destinations/${dest.slug}/`}
+              category={dest.data.category}
+              image={dest.data.featuredImage}
+              imageAlt={dest.data.featuredImageAlt}
+              updatedDate={dest.data.updatedDate}
+            />
+          ))}
+        </div>
+      ) : (
+        <div class="editorial-notice">
+          <p>
+            Destination guides are currently being updated.
+            Please check back soon.
+          </p>
+        </div>
+      )}
+    </section>
   </div>
 </BaseLayout>
 
 <style>
   .hub-header {
-    margin-bottom: var(--spacing-2xl);
+    margin-bottom: var(--spacing-xl);
     text-align: center;
-    max-width: 720px;
+    max-width: 760px;
     margin-left: auto;
     margin-right: auto;
   }
@@ -61,11 +110,70 @@ const breadcrumbs = [
     font-family: var(--font-heading);
     font-size: 2.25rem;
     color: var(--color-primary-dark);
-    margin-bottom: var(--spacing-xs);
+    margin-bottom: var(--spacing-sm);
   }
 
   .hub-subtitle {
-    font-size: 1.125rem;
+    font-size: 1.075rem;
+    color: var(--color-text-muted);
+    line-height: 1.7;
+  }
+
+  .travel-warning {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-left: 4px solid #b7791f;
+    border-radius: var(--radius-md);
+    padding: var(--spacing-lg);
+    margin-bottom: var(--spacing-2xl);
+  }
+
+  .travel-warning h2 {
+    font-size: 1.15rem;
+    color: var(--color-primary-dark);
+    margin-bottom: var(--spacing-sm);
+  }
+
+  .travel-warning p {
+    line-height: 1.7;
+    margin-bottom: var(--spacing-sm);
+  }
+
+  .advisory-links {
+    font-size: 0.95rem;
+    margin-bottom: 0;
+  }
+
+  .advisory-links a {
+    color: var(--color-primary-dark);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .advisory-links a:hover {
+    text-decoration-thickness: 2px;
+  }
+
+  .advisory-links span {
+    margin: 0 0.35rem;
+  }
+
+  .destinations-section {
+    margin-top: var(--spacing-xl);
+  }
+
+  .section-heading {
+    margin-bottom: var(--spacing-lg);
+  }
+
+  .section-heading h2 {
+    font-family: var(--font-heading);
+    font-size: 1.65rem;
+    color: var(--color-primary-dark);
+    margin-bottom: var(--spacing-xs);
+  }
+
+  .section-heading p {
     color: var(--color-text-muted);
     line-height: 1.6;
   }

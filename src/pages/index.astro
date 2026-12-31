@@ -8,7 +8,14 @@ import { getCollection } from 'astro:content';
 const allDestinations = await getCollection('destinations', ({ data }) => !data.draft);
 const allGuides = await getCollection('guides', ({ data }) => !data.draft);
 
-const featuredDestinations = allDestinations.slice(0, 3);
+const featuredDestinations = allDestinations
+  .sort((a, b) => {
+    const dateB = (b.data.updatedDate ?? b.data.publishDate).getTime();
+    const dateA = (a.data.updatedDate ?? a.data.publishDate).getTime();
+    return dateB - dateA;
+  })
+  .slice(0, 3);
+
 const recentGuides = allGuides
   .sort((a, b) => {
     const dateB = (b.data.updatedDate ?? b.data.publishDate).getTime();
@@ -48,17 +55,20 @@ const recentGuides = allGuides
       </div>
       <div class="editorial-prose">
         <p>
-          Bangladesh packs remarkable geographical variety into a compact landscape. Much of the country is shaped by the extensive Ganges–Brahmaputra–Meghna delta system, where wide waterways, wetlands, and fertile plains define daily life and regional transit. Along the southern coast lie long sandy beaches and the Sundarbans mangrove forest, while the northeast is known for tea-growing landscapes and seasonal haor wetlands. In the southeast, forested hills rise above the coastal plain, and scattered across the country are archaeological ruins, mosques, temples, and heritage towns that reflect centuries of South Asian history.
+          Bangladesh packs remarkable geographical variety into a compact landscape. Much of the country is shaped by the extensive Ganges–Brahmaputra–Meghna delta system, where wide waterways, wetlands, and fertile plains define daily life and regional transit.
+		</p>
+        <p>		
+		  Along the southern coast lie long sandy beaches and the Sundarbans mangrove forest, while the northeast is known for tea-growing landscapes and seasonal haor wetlands. In the southeast, forested hills rise above the coastal plain, and scattered across the country are archaeological ruins, mosques, temples, and heritage towns that reflect centuries of South Asian history.
         </p>
         <p>
-          Travelling in major cities feels very different from exploring rural or coastal regions. Dense urban centres offer wider access to ride-sharing apps, international hotels, ATMs, and railway hubs, though traffic congestion frequently extends journey times. Once you leave primary urban corridors for remote wetlands, hill tracts, or river islands, infrastructure becomes more basic, English is less commonly spoken, and advance planning for transport and accommodation matters far more.
+          Travelling in major cities feels very different from exploring rural or coastal regions. Dense urban centres offer wider access to ride-sharing apps, international hotels, ATMs, and railway hubs, though traffic congestion frequently extends journey times.
         </p>
         <p>
-          Understanding local transport options is central to building a realistic itinerary. Depending on the route, visitors combine domestic flights, intercity trains, long-distance buses, and river launches. Road conditions and travel durations can change quickly, especially during the monsoon season when heavy rainfall, humidity, and seasonal flooding affect low-lying roads, ferry crossings, and outdoor excursions. Conversely, the cooler winter months generally offer easier transit and more comfortable sightseeing conditions.
-        </p>
-        <p>
-          Visitors can make their journeys more comfortable by learning about local customs and everyday social practices before arrival. Clothing expectations may vary between cities, religious sites, and beach destinations, so it is sensible to dress appropriately for each setting. Photography should be approached respectfully, particularly around individuals, religious buildings, and private property. Visitors should also consider how major religious observances and public holidays may affect business hours, transport arrangements, and access to certain services.
-        </p>
+		Visitors can make their journeys more comfortable by learning about local customs and everyday social practices before arrival. Clothing expectations may vary between cities, religious sites, and beach destinations, so it is sensible to dress appropriately for each setting.
+		</p>
+		<p>
+		Photography should be approached respectfully, particularly around individuals, religious buildings, and private property. Visitors should also consider how major religious observances and public holidays may affect business hours, transport arrangements, and access to certain services.
+		</p>
       </div>
     </div>
   </section>
